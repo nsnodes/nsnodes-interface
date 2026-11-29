@@ -301,7 +301,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
           {/* Layer tiles */}
           <div className="border-t-2 border-border p-3 space-y-2">
             <p className="font-mono text-xs sm:text-sm font-bold text-center">Select a layer to see it on the map</p>
-            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 xl:grid-cols-11 gap-1.5">
+            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-1.5">
               {LAYERS.map((l, i) => (
                 <button
                   key={l.id}
@@ -310,7 +310,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                   aria-pressed={l.id === layer.id}
                   title={l.label}
                   className={cn(
-                    'border-2 border-border px-1.5 py-2 font-mono text-[11px] leading-tight text-left min-h-14 break-words hyphens-auto flex flex-col justify-between transition-colors',
+                    'border-2 border-border px-1.5 py-2 font-mono text-[11px] leading-tight text-left min-h-14 flex flex-col justify-between transition-colors',
                     l.id === layer.id ? 'bg-primary text-primary-foreground' : 'bg-background hover:bg-muted'
                   )}
                 >
