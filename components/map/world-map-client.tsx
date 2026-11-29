@@ -119,7 +119,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
         </p>
       </header>
 
-      <div className="grid grid-cols-1 lg:grid-cols-[320px_1fr] gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-[320px_1fr] lg:items-start gap-4">
         {/* Side panel */}
         <aside className={cn(panel, 'order-2 lg:order-1 flex flex-col divide-y-2 divide-border')}>
           <div className="p-4 space-y-1">
@@ -259,7 +259,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                   if (!p) return null;
                   const r = 5 + Math.sqrt(list.length) * 2.2;
                   return (
-                    <g key={iso3} transform={`translate(${p[0]},${p[1]})`}>
+                    <g key={iso3} transform={`translate(${Math.min(shapes.width - r - 1, Math.max(r + 1, p[0]))},${p[1]})`}>
                       <circle r={r} fill="var(--foreground)" stroke="var(--background)" strokeWidth={1} />
                       <text
                         textAnchor="middle"
@@ -310,7 +310,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                   aria-pressed={l.id === layer.id}
                   title={l.label}
                   className={cn(
-                    'border-2 border-border px-1.5 py-2 font-mono text-[11px] leading-tight text-left min-h-14 flex flex-col justify-between transition-colors',
+                    'border-2 border-border px-1.5 py-2 font-mono text-[11px] leading-tight text-left min-h-14 break-words hyphens-auto flex flex-col justify-between transition-colors',
                     l.id === layer.id ? 'bg-primary text-primary-foreground' : 'bg-background hover:bg-muted'
                   )}
                 >

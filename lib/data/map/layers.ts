@@ -176,9 +176,9 @@ export const INDICATORS_GENERATED_AT = indicators.generatedAt;
 
 /** Five sequential shades, mixed into the page background so they work in light and dark mode. */
 export const RAMP = [28, 46, 64, 82, 100].map(
-  (p) => `color-mix(in oklch, var(--palette-2) ${p}%, var(--background))`
+  (p) => `color-mix(in srgb, var(--palette-2) ${p}%, var(--background))`
 );
-export const NO_DATA = 'color-mix(in oklch, var(--foreground) 10%, var(--background))';
+export const NO_DATA = 'color-mix(in srgb, var(--foreground) 10%, var(--background))';
 
 /** Quintile breaks: returns the four upper bounds of the first four classes. */
 export function quintileBreaks(values: number[]): number[] {
