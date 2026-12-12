@@ -425,3 +425,156 @@
     overscroll-behavior-y: auto;
   }
 }
+
+/* ---- Atlas map (/map/atlas) ---------------------------------- */
+.atlas-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    radial-gradient(ellipse at center, transparent 55%, rgba(2, 6, 23, 0.55) 100%);
+  background-size: 48px 48px, 48px 48px, 100% 100%;
+}
+
+.atlas-donut {
+  cursor: pointer;
+  transition: transform 0.18s ease, filter 0.18s ease;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.6));
+}
+.atlas-donut:hover,
+.atlas-donut:focus-visible {
+  transform: scale(1.12);
+  filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.45));
+  outline: none;
+}
+.atlas-donut text {
+  fill: #f8fafc;
+  font: 600 12px var(--font-mono), ui-monospace, monospace;
+}
+
+.atlas-reticle {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  pointer-events: none;
+}
+.atlas-reticle .ring {
+  position: absolute;
+  inset: 8px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--c);
+  box-shadow: 0 0 12px var(--c);
+}
+.atlas-reticle .ring.r2 {
+  inset: 8px;
+  animation: atlas-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+.atlas-reticle .tick {
+  position: absolute;
+  background: #f8fafc;
+}
+.atlas-reticle .t,
+.atlas-reticle .b {
+  left: 50%;
+  width: 1.5px;
+  height: 7px;
+  margin-left: -0.75px;
+}
+.atlas-reticle .t { top: -4px; }
+.atlas-reticle .b { bottom: -4px; }
+.atlas-reticle .l,
+.atlas-reticle .r {
+  top: 50%;
+  height: 1.5px;
+  width: 7px;
+  margin-top: -0.75px;
+}
+.atlas-reticle .l { left: -4px; }
+.atlas-reticle .r { right: -4px; }
+.atlas-reticle {
+  animation: atlas-lock 0.45s ease-out;
+}
+
+@keyframes atlas-ping {
+  0% { transform: scale(1); opacity: 0.9; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes atlas-lock {
+  0% { transform: scale(2.2) rotate(45deg); opacity: 0; }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-reticle,
+  .atlas-reticle .ring.r2 { animation: none; }
+}
+
+.atlas-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  background: transparent;
+  cursor: pointer;
+}
+.atlas-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: #334155;
+  border-radius: 2px;
+}
+.atlas-range::-moz-range-track {
+  height: 2px;
+  background: #334155;
+}
+.atlas-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+}
+.atlas-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 9999px;
+  background: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+}
+.atlas-range:focus-visible { outline: none; }
+.atlas-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.5); }
+
+.atlas-scroll { scrollbar-width: thin; scrollbar-color: #334155 transparent; }
+.atlas-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.atlas-scroll::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+
+.kbd {
+  display: inline-block;
+  min-width: 1.3em;
+  margin-right: 2px;
+  padding: 0 4px;
+  border: 1px solid #334155;
+  border-radius: 3px;
+  background: #0f172a;
+  color: #94a3b8;
+  text-align: center;
+}
+
+/* MapLibre controls, dark */
+.atlas-map .maplibregl-ctrl-group {
+  background: #0f172a;
+  border: 1px solid #334155;
+  box-shadow: none;
+}
+.atlas-map .maplibregl-ctrl-group button + button { border-top-color: #334155; }
+.atlas-map .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(0.8); }
+.atlas-map .maplibregl-ctrl-scale {
+  background: rgba(2, 6, 23, 0.7);
+  border-color: #64748b;
+  color: #94a3b8;
+  font: 10px var(--font-mono), ui-monospace, monospace;
+}
+.atlas-map .maplibregl-ctrl-attrib { background: rgba(2, 6, 23, 0.7); color: #64748b; }
+.atlas-map .maplibregl-ctrl-attrib a { color: #94a3b8; }
+
+/* Event pins and mode toggle (nsnodes additions) */
+.atlas-map .atlas-seg button[aria-pressed="true"] { background: #f59e0b; color: #020617; }

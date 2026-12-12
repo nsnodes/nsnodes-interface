@@ -6,6 +6,7 @@ import { DatabaseEvent, UIEvent, PopupCity } from '@/lib/types/events'
 import { normalizeSocietyName } from '@/lib/utils/society-matcher'
 import { manualPopupEvents } from '@/lib/data/manual-popup-events'
 import { argentinaPopupEvents } from '@/lib/data/argentina-popup-events'
+import type { MapEventRaw } from '@/lib/map/atlas-data'
 
 /**
  * Parse network state from organizers field
@@ -824,4 +825,48 @@ export async function getPopupCities(pageFilter?: string): Promise<PopupCity[]> 
   }
 
   return allEvents
+}
+
+/**
+ * Upcoming events and popup cities for /map/atlas, as one flat list.
+ * Coordinates are left as the database has them (often null); the map decides
+ * where to pin an event (see buildAtlasEvents in lib/map/atlas-data.ts).
+ */
+export async function getMapEvents(): Promise<MapEventRaw[]> {
+  const now = Date.now()
+  const [events, popups] = await Promise.all([getAllEvents(), getPopupCities()])
+
+  const single: MapEventRaw[] = events
+    .filter((e) => e.status !== 'cancelled' && Date.parse(e.end_at) >= now)
+    .map((e) => ({
+      key: `e:${e.url}:${e.start_at}`,
+      title: e.title,
+      start: e.start_at,
+      end: e.end_at,
+      lat: e.lat,
+      lng: e.lng,
+      location: e.location,
+      country: e.country,
+      networkState: e.networkState,
+      url: e.url,
+      tags: e.tags ?? [],
+      kind: 'event' as const,
+    }))
+
+  const popup: MapEventRaw[] = popups.map((p) => ({
+    key: `p:${p.title}:${p.date}`,
+    title: p.title,
+    start: `${p.date}T00:00:00Z`,
+    end: `${p.endDate}T23:59:59Z`,
+    lat: null,
+    lng: null,
+    location: p.location,
+    country: p.location.split(',').pop()?.trim() ?? '',
+    networkState: p.networkState,
+    url: p.url,
+    tags: ['popup-city'],
+    kind: 'popup' as const,
+  }))
+
+  return [...single, ...popup]
 }
