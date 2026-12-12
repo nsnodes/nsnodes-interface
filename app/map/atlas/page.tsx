@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'See where network societies are based and what is happening there. Switch between societies and upcoming events, and see the host country at a glance.',
 };
 
-const MODES: Mode[] = ['events', 'societies', 'both'];
+const MODES: Mode[] = ['events', 'societies', 'network'];
 const WINDOWS: EventWindow[] = ['7d', '30d', '90d', 'all'];
 
 /** The country layers from /map, as short label/value pairs for the panel. */
@@ -41,32 +41,48 @@ function contextFor(iso3: string[]): Record<string, ContextChip[]> {
 
 async function loadAtlasData() {
   const [societies, rawEvents] = await Promise.all([getSocieties(), getMapEvents()]);
-  const { pinned, unpinned } = buildAtlasSocieties(societies);
-  const { events, virtual, noLocation } = buildAtlasEvents(rawEvents, pinned);
+  const { societies: all, unpinned, issues } = buildAtlasSocieties(societies);
+  const { events, virtual, noLocation } = buildAtlasEvents(rawEvents, all);
   // One timestamp for the whole page, so server and client agree on what is "upcoming".
-  return { pinned, unpinned, events, virtual, noLocation, now: Date.now() };
+  return { all, unpinned, issues, events, virtual, noLocation, now: Date.now() };
 }
 
 export default async function AtlasPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const one = (k: string) => (Array.isArray(sp[k]) ? sp[k]![0] : sp[k]);
 
-  const { pinned, unpinned, events, virtual, noLocation, now } = await loadAtlasData();
+  const { all, unpinned, issues, events, virtual, noLocation, now } = await loadAtlasData();
 
   const mode = MODES.find((m) => m === one('mode')) ?? 'events';
   const win = WINDOWS.find((w) => w === one('when')) ?? '30d';
 
+  const showIssues = one('issues') === '1';
+
   return (
+    <>
     <div className="relative bg-slate-950" style={{ height: 'calc(100dvh - 11rem)', minHeight: 560 }}>
       <AtlasMapLoader
-        societies={pinned}
+        societies={all}
         unpinned={unpinned}
         events={events}
         hiddenEvents={{ virtual, noLocation }}
         now={now}
-        countryContext={contextFor(pinned.flatMap((p) => p.iso3))}
+        countryContext={contextFor(all.flatMap((p) => p.iso3))}
         initial={{ mode, win, society: one('society') ?? null }}
       />
     </div>
+    {showIssues && (
+      <section className="mx-auto max-w-5xl px-4 py-8 text-sm text-slate-300">
+        <h2 className="mb-3 font-mono text-xs uppercase tracking-widest text-amber-400">Data to fix in the societies table ({issues.length})</h2>
+        <ul className="space-y-1">
+          {issues.map((i, n) => (
+            <li key={n}>
+              <span className="text-white">{i.name}</span> <span className="text-slate-500">· {i.issue}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    </>
   );
 }

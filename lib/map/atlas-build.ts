@@ -9,7 +9,7 @@ import { parseSocietyLocation } from '@/lib/data/map/society-locations';
 import { SOCIETY_COORDINATES, type SocietyCoordinate } from '@/lib/data/map/society-coordinates';
 import { societyNameToSlug } from '@/lib/utils/slug';
 import type { SocietyDatabase } from '@/lib/data/societies-database';
-import { categoryColor, type AtlasEvent, type AtlasSociety, type MapEventRaw, type UnpinnedSociety } from './atlas-data';
+import { categoryColor, type AtlasEvent, type AtlasSociety, type DataIssue, type Lens, type MapEventRaw, type UnpinnedSociety } from './atlas-data';
 
 // The country a pin sits in comes from its coordinates, not from the free-text location
 // (the database says Network School is in Kazakhstan; the pin says Malaysia).
@@ -43,17 +43,48 @@ function placeOf(location: string, country: string): string {
   return isCountry ? parts.slice(0, -1).join(', ') : '';
 }
 
+/** Scores are stored 0-1. A 50/50 pair is the default for an unscored society, so it is not plotted. */
+function radarScores(a: number | null | undefined, sc: number | null | undefined): { autonomy: number | null; scalability: number | null } {
+  if (a == null || sc == null) return { autonomy: null, scalability: null };
+  const to100 = (v: number) => Math.round(v <= 1 ? v * 100 : v);
+  const [x, y] = [to100(a), to100(sc)];
+  return x === 50 && y === 50 ? { autonomy: null, scalability: null } : { autonomy: x, scalability: y };
+}
+
+const clean = (v: string | null | undefined) => (v ?? '').replace(/\s+/g, ' ').trim();
+
+/**
+ * Every society, cleaned, with the lens that decides which view it belongs to.
+ * The table has stray spaces and line breaks ("Special Zone ", "Destiny\n") and some
+ * contradictory type/category pairs; the cleaned values are used and each problem is
+ * returned in `issues` so it can be fixed at the source.
+ */
 export function buildAtlasSocieties(societies: SocietyDatabase[]): {
-  pinned: AtlasSociety[];
+  societies: AtlasSociety[];
   unpinned: UnpinnedSociety[];
+  issues: DataIssue[];
 } {
-  const pinned: AtlasSociety[] = [];
+  const out: AtlasSociety[] = [];
   const unpinned: UnpinnedSociety[] = [];
+  const issues: DataIssue[] = [];
   // Two societies can share a slug ("Our World" in Tanzania and in the UK). Pin one only if its own location agrees with the coordinates.
   const slugCount = new Map<string, number>();
   for (const s of societies) slugCount.set(societyNameToSlug(s.name), (slugCount.get(societyNameToSlug(s.name)) ?? 0) + 1);
+
   for (const s of societies) {
+    const name = clean(s.name);
     const slug = societyNameToSlug(s.name);
+    const location = clean(s.location);
+    const rawCategory = clean(s.category);
+    const category = categoryColor[rawCategory] ? rawCategory : 'Unclassified';
+    const type = clean(s.type) || 'Unclassified';
+    const flag = (issue: string) => issues.push({ name, slug, issue });
+
+    if (name !== s.name) flag('Name has stray spaces or a line break');
+    if (s.category && rawCategory !== s.category) flag('Category has stray spaces');
+    if ((slugCount.get(slug) ?? 0) > 1) flag('Another society has the same name');
+    if (!categoryColor[rawCategory]) flag(rawCategory ? `Unknown category "${rawCategory}"` : 'No category');
+
     let c: SocietyCoordinate | undefined = SOCIETY_COORDINATES[slug];
     if (c && (slugCount.get(slug) ?? 0) > 1) {
       const named = parseSocietyLocation(s.location).countries;
@@ -61,37 +92,49 @@ export function buildAtlasSocieties(societies: SocietyDatabase[]): {
       const agrees = atPin ? named.includes(atPin) : pinNearCountries(c.lng, c.lat, named);
       if (!agrees) c = undefined;
     }
-    if (!c) {
-      unpinned.push({ slug, name: s.name, location: s.location ?? '' });
-      continue;
-    }
+    const pinned = !!c;
+    if (!pinned) unpinned.push({ slug, name, location });
+    if (!pinned && type === 'Physical') flag('Physical, but no place set (location is "' + (location || 'empty') + '")');
+    if (category === 'Popup City' && type !== 'Popup') flag(`Category is Popup City but type is ${type}`);
+
     // Country from the pin; fall back to the location text for places the 110m map lacks.
-    const atPin = iso3At(c.lng, c.lat);
-    const countries = atPin ? [atPin] : parseSocietyLocation(s.location).countries;
+    const atPin = c ? iso3At(c.lng, c.lat) : undefined;
+    const countries = c ? (atPin ? [atPin] : parseSocietyLocation(s.location).countries) : [];
     const country = countries[0] ? (countryNames[countries[0]]?.name ?? '') : '';
     const year = s.founded ? Number(s.founded.match(/\d{4}/)?.[0]) || undefined : undefined;
-    pinned.push({
-      id: pinned.length,
+
+    // Temporary things are known through their events; online and placeless ones have no map.
+    const lens: Lens = !pinned || type === 'Online' || type === 'Decentralized' ? 'network' : type === 'Popup' || category === 'Popup City' ? 'popup' : 'visit';
+
+    const score = radarScores(s.autonomy, s.scalability);
+    if (!score.autonomy) flag('Radar score is the 50/50 default (not scored yet)');
+
+    out.push({
+      id: 0,
+      lens,
+      pinned,
+      autonomy: score.autonomy,
+      scalability: score.scalability,
       slug,
-      name: s.name,
-      category: s.category && categoryColor[s.category] ? s.category : 'Unclassified',
-      kind: s.type || 'Unclassified',
-      location: s.location ?? '',
-      lat: c.lat,
-      lng: c.lng,
-      approximate: !!c.approximate,
+      name,
+      category,
+      kind: type,
+      location,
+      lat: c?.lat ?? 0,
+      lng: c?.lng ?? 0,
+      approximate: !!c?.approximate,
       year,
       country,
-      place: c.approximate ? '' : placeOf(s.location ?? '', country),
+      place: c && !c.approximate ? placeOf(location, country) : '',
       url: s.url,
       mission: s.mission,
       iso3: countries,
     });
   }
-  pinned.sort((a, b) => a.name.localeCompare(b.name));
-  pinned.forEach((p, i) => (p.id = i));
+  out.sort((a, b) => a.name.localeCompare(b.name));
+  out.forEach((p, i) => (p.id = i));
   unpinned.sort((a, b) => a.name.localeCompare(b.name));
-  return { pinned, unpinned };
+  return { societies: out, unpinned, issues };
 }
 
 /** Placeholders the events pipeline uses when there is no physical place. */
@@ -121,7 +164,7 @@ export function buildAtlasEvents(
         virtual++;
         continue;
       }
-      if (!society) {
+      if (!society || !society.pinned) {
         noLocation++;
         continue;
       }

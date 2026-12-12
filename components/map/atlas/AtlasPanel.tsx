@@ -56,25 +56,40 @@ function groupByCountry(list: AtlasSociety[]) {
   return [...m].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
 }
 
+const KIND_TITLE: Record<string, string> = { Online: 'Online', Decentralized: 'Spread out', Popup: 'Pop-up', Physical: 'Permanent, no place set' };
+
+function groupByKind(list: AtlasSociety[]) {
+  const order = ['Online', 'Decentralized', 'Popup', 'Physical'];
+  const m = new Map<string, AtlasSociety[]>();
+  for (const p of list) m.set(KIND_TITLE[p.kind] ?? p.kind, [...(m.get(KIND_TITLE[p.kind] ?? p.kind) ?? []), p]);
+  return [...m].sort((a, b) => order.findIndex((k) => KIND_TITLE[k] === a[0]) - order.findIndex((k) => KIND_TITLE[k] === b[0]));
+}
+
 function InView(p: Props) {
+  const network = p.mode === 'network';
   const showS = p.mode !== 'events';
-  const showE = p.mode !== 'societies';
+  const showE = p.mode === 'events';
   const countS = useTicker(p.societiesInView.length);
   const countE = useTicker(p.eventsInView.length);
-  const groups = useMemo(() => groupByCountry(p.societiesInView), [p.societiesInView]);
+  const groups = useMemo(() => (network ? groupByKind(p.societiesInView) : groupByCountry(p.societiesInView)), [network, p.societiesInView]);
   const [openUnpinned, setOpenUnpinned] = useState(false);
 
   return (
     <div className="atlas-scroll min-h-0 flex-1 overflow-y-auto">
       <header className="sticky top-0 z-10 border-b border-slate-800 bg-slate-950/95 px-4 py-3 backdrop-blur">
-        <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-500">On screen</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-500">{network ? 'Network projects' : 'On screen'}</p>
         <p className="mt-0.5 text-sm text-white">
-          {showS && (
+          {network && (
+            <>
+              <span className="font-mono tabular-nums text-amber-400">{p.societiesInView.length}</span> without a fixed place
+            </>
+          )}
+          {showS && !network && (
             <>
               <span className="font-mono tabular-nums text-amber-400">{countS}</span> of {p.societiesShown} societies
             </>
           )}
-          {showS && showE && <span className="text-slate-600"> · </span>}
+          {showS && !network && showE && <span className="text-slate-600"> · </span>}
           {showE && (
             <>
               <span className="font-mono tabular-nums text-amber-300">{countE}</span> of {p.eventsShown} events
@@ -125,20 +140,20 @@ function InView(p: Props) {
 
       {showS && (
         <section className="px-4 pb-4 pt-3">
-          <h3 className="font-mono text-[10px] uppercase tracking-[0.18em] text-amber-400">Societies</h3>
+          <h3 className="font-mono text-[10px] uppercase tracking-[0.18em] text-amber-400">{network ? 'Projects' : 'Places to visit'}</h3>
           {groups.length === 0 && <p className="mt-2 text-sm text-slate-500">No societies in this view.</p>}
           {groups.map(([country, list]) => (
             <div key={country} className="mt-2">
               <button
                 type="button"
-                onClick={() => p.onFitArea(list)}
+                onClick={() => !network && p.onFitArea(list)}
                 className="group flex w-full items-center justify-between py-1 text-left"
                 title={`Fit ${country}`}
               >
                 <span className="text-sm font-semibold text-white">{country}</span>
                 <span className="flex items-center gap-1.5 font-mono text-[10px] text-slate-500 group-hover:text-slate-300">
                   {list.length}
-                  <Focus className="h-3 w-3" />
+                  {!network && <Focus className="h-3 w-3" />}
                 </span>
               </button>
               <ul>
@@ -153,7 +168,7 @@ function InView(p: Props) {
                     >
                       <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: colorOf(s.category) }} />
                       <span className="min-w-0 flex-1 truncate text-sm text-slate-200">{s.name}</span>
-                      <span className="shrink-0 font-mono text-[10px] text-slate-600">{s.place || s.category}</span>
+                      <span className="shrink-0 font-mono text-[10px] text-slate-600">{network ? s.category : s.place || s.category}</span>
                     </button>
                   </li>
                 ))}
@@ -161,7 +176,7 @@ function InView(p: Props) {
             </div>
           ))}
 
-          {p.unpinned.length > 0 && (
+          {p.unpinned.length > 0 && !network && (
             <div className="mt-4 border-t border-slate-900 pt-3">
               <button
                 type="button"
@@ -245,12 +260,14 @@ function Detail({ selection, ...p }: Props & { selection: NonNullable<Selection>
               {society.year ? ` · ${society.year}` : ''}
             </p>
             <h2 className="mt-1 text-lg font-semibold leading-tight text-white">{society.name}</h2>
-            <p className="text-sm text-slate-400">{society.location || society.country}</p>
+            <p className="text-sm text-slate-400">{society.pinned ? [society.place, society.country].filter(Boolean).join(', ') || society.location : society.location || 'Global'}</p>
             {society.mission && <p className="mt-2 text-sm leading-relaxed text-slate-300">{society.mission}</p>}
-            <p className="mt-2 font-mono text-[10px] tabular-nums text-slate-600">
-              {formatCoord(society.lat, society.lng, 2)}
-              {society.approximate && ' · approximate'}
-            </p>
+            {society.pinned && (
+              <p className="mt-2 font-mono text-[10px] tabular-nums text-slate-600">
+                {formatCoord(society.lat, society.lng, 2)}
+                {society.approximate && ' · approximate'}
+              </p>
+            )}
             <div className="mt-3 flex flex-wrap gap-2">
               <Link
                 href={`/societies/${society.slug}`}

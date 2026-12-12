@@ -545,6 +545,8 @@
 
 .atlas-scroll { scrollbar-width: thin; scrollbar-color: #334155 transparent; }
 .atlas-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.atlas-scroll-hide { scrollbar-width: none; }
+.atlas-scroll-hide::-webkit-scrollbar { display: none; }
 .atlas-scroll::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
 
 .kbd {

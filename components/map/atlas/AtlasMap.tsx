@@ -1,5 +1,6 @@
 'use client';
 
+import SpectrumChart from './SpectrumChart';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import maplibregl, { type GeoJSONSource } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -27,11 +28,11 @@ import YearScrubber from './YearScrubber';
 // Societies are filled dots (clusters are donuts by category). Events are rings
 // (clusters are counted rings); orange rings are multi-week pop-up cities.
 
-export type Mode = 'societies' | 'events' | 'both';
-const MODES: { id: Mode; label: string }[] = [
-  { id: 'events', label: 'Events' },
-  { id: 'societies', label: 'Societies' },
-  { id: 'both', label: 'Both' },
+export type Mode = 'societies' | 'events' | 'network';
+const MODES: { id: Mode; label: string; hint: string }[] = [
+  { id: 'events', label: 'Events', hint: 'Pop-ups and meetups, happening soon' },
+  { id: 'societies', label: 'Places to visit', hint: 'Permanent places you can go to' },
+  { id: 'network', label: 'Network', hint: 'Online and spread-out projects' },
 ];
 const WINDOWS: EventWindow[] = ['7d', '30d', '90d', 'all'];
 
@@ -154,7 +155,11 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
   const clearClustersRef = useRef<() => void>(() => {});
   const [ready, setReady] = useState(false);
 
-  const timeline = useMemo(() => buildTimeline(societies), [societies]);
+  // Only permanent places go on the map; online and spread-out projects live in the Network view.
+  const visitable = useMemo(() => societies.filter((s) => s.lens === 'visit'), [societies]);
+  const networked = useMemo(() => societies.filter((s) => s.lens === 'network'), [societies]);
+  const pinnedSocieties = useMemo(() => societies.filter((s) => s.pinned), [societies]);
+  const timeline = useMemo(() => buildTimeline(visitable), [visitable]);
   const societyBySlug = useMemo(() => new Map(societies.map((s) => [s.slug, s])), [societies]);
 
   const [mode, setMode] = useState<Mode>(events.length === 0 && initial.mode === 'events' ? 'societies' : initial.mode);
@@ -175,12 +180,12 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
 
   const shownSocieties = useMemo(
     () =>
-      mode === 'events'
+      mode !== 'societies'
         ? []
-        : societies.filter((p) => !hiddenCats.has(p.category) && (mode === 'both' ? true : p.year ? p.year <= yearMax : showUndated)),
-    [mode, societies, hiddenCats, yearMax, showUndated]
+        : visitable.filter((p) => !hiddenCats.has(p.category) && (p.year ? p.year <= yearMax : showUndated)),
+    [mode, visitable, hiddenCats, yearMax, showUndated]
   );
-  const shownEvents = useMemo(() => (mode === 'societies' ? [] : events.filter((e) => inWindow(e, win, now))), [mode, events, win, now]);
+  const shownEvents = useMemo(() => (mode !== 'events' ? [] : events.filter((e) => inWindow(e, win, now))), [mode, events, win, now]);
   const shownSocietiesRef = useRef(shownSocieties);
   const shownEventsRef = useRef(shownEvents);
 
@@ -475,7 +480,7 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
   useEffect(() => {
     const map = mapRef.current;
     if (!ready || !map) return;
-    const lines = mode === 'both' ? lineFeatures(shownEvents, societyBySlug, focusSlug) : lineFeatures([], societyBySlug, null);
+    const lines = lineFeatures([], societyBySlug, null);
     (map.getSource('lines') as GeoJSONSource | undefined)?.setData(lines);
   }, [mode, shownEvents, societyBySlug, focusSlug, ready]);
 
@@ -516,7 +521,7 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
   useEffect(() => {
     const p = new URLSearchParams();
     p.set('mode', mode);
-    if (mode !== 'societies') p.set('when', win);
+    if (mode === 'events') p.set('when', win);
     if (selection?.t === 's') p.set('society', selection.society.slug);
     window.history.replaceState(null, '', `${window.location.pathname}?${p.toString()}`);
   }, [mode, win, selection]);
@@ -592,9 +597,10 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
 
   const catCounts = useMemo(() => {
     const m = new Map<string, number>();
-    for (const p of societies) m.set(p.category, (m.get(p.category) ?? 0) + 1);
+    for (const p of visitable) m.set(p.category, (m.get(p.category) ?? 0) + 1);
     return m;
-  }, [societies]);
+  }, [visitable]);
+  const [netHover, setNetHover] = useState<number | null>(null);
   const upcomingTotal = useMemo(() => events.filter((e) => inWindow(e, win, now)).length, [events, win, now]);
 
   const tipSociety = tip?.key.startsWith('s:') ? societies[Number(tip.key.slice(2))] : null;
@@ -604,10 +610,23 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
   return (
     <div className="atlas-map absolute inset-0 flex flex-col md:flex-row">
       <div className="relative min-h-0 flex-1">
-        <div className="absolute inset-0">
+        <div className={`absolute inset-0 ${mode === 'network' ? 'pointer-events-none opacity-0' : ''}`}>
           <div ref={container} className="h-full w-full" />
         </div>
-        <div className="atlas-grid pointer-events-none absolute inset-0" aria-hidden />
+        <div className={`atlas-grid pointer-events-none absolute inset-0 ${mode === 'network' ? 'hidden' : ''}`} aria-hidden />
+        {mode === 'network' && (
+          <div className="absolute inset-0 bg-slate-950 pt-[60px]">
+            <div className="relative h-full">
+              <SpectrumChart
+                societies={networked}
+                selectedId={sel?.t === 's' ? sel.id : null}
+                hoverId={netHover}
+                onSelect={(id) => setSel({ t: 's', id })}
+                onHover={setNetHover}
+              />
+            </div>
+          </div>
+        )}
 
         {/* Top: mode toggle + search, then category chips */}
         <div className="pointer-events-none absolute left-3 right-14 top-3 z-10 flex flex-col gap-2">
@@ -622,7 +641,8 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
                   key={m.id}
                   type="button"
                   aria-pressed={mode === m.id}
-                  disabled={m.id !== 'societies' && events.length === 0}
+                  disabled={m.id === 'events' && events.length === 0}
+                  title={m.hint}
                   onClick={() => setMode(m.id)}
                   className="px-3 py-2.5 transition-colors hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-40"
                 >
@@ -632,15 +652,19 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
             </div>
             <AtlasSearch
               ref={searchRef}
-              societies={societies}
+              societies={pinnedSocieties}
               events={events.filter((e) => e.endMs >= now)}
               onPickArea={fitArea}
-              onPickSociety={(id) => setSel({ t: 's', id })}
+              onPickSociety={(id) => {
+                setSel({ t: 's', id });
+                const lens = societies[id]?.lens;
+                if (lens === 'visit') setMode('societies');
+              }}
               onPickEvent={(id) => setSel({ t: 'e', id })}
             />
           </div>
-          {mode !== 'events' && (
-            <div className="atlas-scroll pointer-events-auto -mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1">
+          {mode === 'societies' && (
+            <div className="atlas-scroll atlas-scroll-hide pointer-events-auto -mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1">
               {categories
                 .filter((c) => catCounts.get(c))
                 .map((c) => {
@@ -685,6 +709,7 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
 
         <button
           type="button"
+          hidden={mode === 'network'}
           onClick={fitAll}
           aria-label="Fit everything on screen"
           title="Fit all (0)"
@@ -724,7 +749,7 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
         )}
 
         {/* Bottom: year scrubber (societies) or event window (events, both) */}
-        <div className="pointer-events-none absolute bottom-9 left-3 right-3 z-10 flex justify-center md:bottom-10">
+        <div className={`pointer-events-none absolute bottom-9 left-3 right-3 z-10 flex justify-center md:bottom-10 ${mode === 'network' ? 'hidden' : ''}`}>
           <div className="w-full max-w-xl">
             {mode === 'societies' ? (
               <YearScrubber
@@ -767,7 +792,11 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
             )}
           </div>
         </div>
-        <div className="pointer-events-none absolute bottom-2 left-[110px] z-10 hidden font-mono text-[10px] tabular-nums tracking-wider text-slate-500 sm:block">
+        <div
+          className={`pointer-events-none absolute bottom-2 left-[110px] z-10 font-mono text-[10px] tabular-nums tracking-wider text-slate-500 ${
+            mode === 'network' ? 'hidden' : 'hidden sm:block'
+          }`}
+        >
           {cursor ? formatCoord(cursor.lat, cursor.lng, 3) : '—'}
           <span className="ml-3 text-slate-600">Z {zoom.toFixed(1)}</span>
         </div>
@@ -776,7 +805,7 @@ export default function AtlasMap({ societies, unpinned, events, hiddenEvents, no
       <div className="h-[42%] shrink-0 border-t border-slate-800 md:h-auto md:w-[360px] md:border-l md:border-t-0 lg:w-[380px]">
         <AtlasPanel
           mode={mode}
-          societiesInView={inView.s.map((id) => societies[id]).filter(Boolean)}
+          societiesInView={mode === 'network' ? networked : inView.s.map((id) => societies[id]).filter(Boolean)}
           eventsInView={inView.e.map((id) => events[id]).filter(Boolean)}
           societiesShown={shownSocieties.length}
           eventsShown={shownEvents.length}

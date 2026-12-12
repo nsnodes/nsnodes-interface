@@ -18,8 +18,22 @@ export const categoryColor: Record<string, string> = {
 export const categories = Object.keys(categoryColor);
 export const colorOf = (category: string) => categoryColor[category] ?? categoryColor.Unclassified;
 
+/**
+ * How a society is shown:
+ * - visit: a permanent place you can go to (on the Visit map)
+ * - popup: temporary, so it is known through its events (on the Events map)
+ * - network: online, distributed or placeless (on the Network spectrum)
+ */
+export type Lens = 'visit' | 'popup' | 'network';
+
 export interface AtlasSociety {
   id: number;
+  lens: Lens;
+  /** False when there is no known place: lat/lng are 0 and the society is not drawn on any map. */
+  pinned: boolean;
+  /** Radar scores, 0-100 (AI-scored, adjusted by quiz votes). */
+  autonomy: number | null;
+  scalability: number | null;
   slug: string;
   name: string;
   category: string;
@@ -44,6 +58,13 @@ export interface UnpinnedSociety {
   slug: string;
   name: string;
   location: string;
+}
+
+/** A problem in the societies table that the map had to work around. */
+export interface DataIssue {
+  name: string;
+  slug: string;
+  issue: string;
 }
 
 // ---- Events ---------------------------------------------------------------
