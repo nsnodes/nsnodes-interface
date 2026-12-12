@@ -11,12 +11,12 @@ import type { Mode } from '@/components/map/atlas/AtlasMap';
 export const metadata: Metadata = {
   // Unlinked while the team reviews it: reachable by URL only
   robots: { index: false, follow: false },
-  title: 'Network Society Atlas | nsnodes.com',
+  title: 'Explore Network Societies | nsnodes.com',
   description:
     'See where network societies are based and what is happening there. Switch between societies and upcoming events, and see the host country at a glance.',
 };
 
-const MODES: Mode[] = ['events', 'societies', 'network'];
+const MODES: Mode[] = ['societies', 'events', 'network'];
 const WINDOWS: EventWindow[] = ['7d', '30d', '90d', 'all'];
 
 /** The country layers from /map, as short label/value pairs for the panel. */
@@ -47,13 +47,13 @@ async function loadAtlasData() {
   return { all, unpinned, issues, events, virtual, noLocation, now: Date.now() };
 }
 
-export default async function AtlasPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+export default async function ExplorePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const one = (k: string) => (Array.isArray(sp[k]) ? sp[k]![0] : sp[k]);
 
   const { all, unpinned, issues, events, virtual, noLocation, now } = await loadAtlasData();
 
-  const mode = MODES.find((m) => m === one('mode')) ?? 'events';
+  const mode = MODES.find((m) => m === one('mode')) ?? 'societies';
   const win = WINDOWS.find((w) => w === one('when')) ?? '30d';
 
   const showIssues = one('issues') === '1';

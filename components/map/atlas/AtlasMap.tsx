@@ -24,14 +24,14 @@ import AtlasPanel, { type ContextChip, type Selection } from './AtlasPanel';
 import AtlasSearch, { type Area } from './AtlasSearch';
 import YearScrubber from './YearScrubber';
 
-// /map/atlas: a point map of network societies and their events.
+// /map/explore: a point map of network societies and their events.
 // Societies are filled dots (clusters are donuts by category). Events are rings
 // (clusters are counted rings); orange rings are multi-week pop-up cities.
 
 export type Mode = 'societies' | 'events' | 'network';
 const MODES: { id: Mode; label: string; hint: string }[] = [
-  { id: 'events', label: 'Events', hint: 'Pop-ups and meetups, happening soon' },
   { id: 'societies', label: 'Places to visit', hint: 'Permanent places you can go to' },
+  { id: 'events', label: 'Events', hint: 'Pop-ups and meetups, happening soon' },
   { id: 'network', label: 'Network', hint: 'Online and spread-out projects' },
 ];
 const WINDOWS: EventWindow[] = ['7d', '30d', '90d', 'all'];
