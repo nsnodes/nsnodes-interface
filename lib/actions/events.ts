@@ -740,7 +740,9 @@ function transformPopupCity(dbEvent: DatabaseEvent): PopupCity {
     title: dbEvent.title,
     location,
     networkState,
-    url: dbEvent.source_url
+    url: dbEvent.source_url,
+    lat: dbEvent.lat,
+    lng: dbEvent.lng
   }
 }
 
@@ -858,8 +860,8 @@ export async function getMapEvents(): Promise<MapEventRaw[]> {
     title: p.title,
     start: `${p.date}T00:00:00Z`,
     end: `${p.endDate}T23:59:59Z`,
-    lat: null,
-    lng: null,
+    lat: p.lat ?? null,
+    lng: p.lng ?? null,
     location: p.location,
     country: p.location.split(',').pop()?.trim() ?? '',
     networkState: p.networkState,

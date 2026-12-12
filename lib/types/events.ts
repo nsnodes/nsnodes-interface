@@ -59,5 +59,7 @@ export interface PopupCity {
   location: string
   networkState: string
   url: string
+  lat?: number | null // From the database when the event has coordinates; manual events have none
+  lng?: number | null
   showInPages?: string[] // Optional: array of page names where this event should appear (e.g., ['argentina', 'ns']). If omitted, event appears on all pages.
 }
