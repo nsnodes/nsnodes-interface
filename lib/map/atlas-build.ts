@@ -12,7 +12,6 @@ import type { SocietyDatabase } from '@/lib/data/societies-database';
 import { categoryColor, type AtlasEvent, type AtlasSociety, type DataIssue, type Lens, type MapEventRaw, type UnpinnedSociety } from './atlas-data';
 
 // The country a pin sits in comes from its coordinates, not from the free-text location
-// (the database says Network School is in Kazakhstan; the pin says Malaysia).
 const iso3ByNumeric = new Map(
   Object.entries((shapes as { countries: Record<string, { numeric: string }> }).countries).map(([iso3, c]) => [String(Number(c.numeric)), iso3])
 );

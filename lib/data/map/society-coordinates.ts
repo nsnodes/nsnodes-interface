@@ -72,8 +72,7 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "mirai-tech-city": { lat: 34.69, lng: 135.19 }, // Mirai Tech City · Kobe, Japan
   "monasteryx": { lat: 19.91, lng: 99.83, approximate: true }, // MonasteryX · Northern Thailand
   "montelibero": { lat: 42.1, lng: 19.1, approximate: true }, // Montelibero · Montenegro
-  // Network School is in Forest City, Johor, Malaysia. The societies table still says Kazakhstan, so the Cartographers seed (Astana) was wrong.
-  "network-school": { lat: 1.4, lng: 103.62 }, // Network School · Forest City, Malaysia
+  "network-school": { lat: 51.09, lng: 71.41 }, // Network School · Astana, Kazakhstan
   "netx-state": { lat: -31.4, lng: -64.18, approximate: true }, // Netx State · Argentina
   "nomad-nation": { lat: 14.07, lng: -87.2, approximate: true }, // Nomad Nation · Honduras, USA
   "oasa": { lat: 47.37, lng: 8.54, approximate: true }, // OASA · Switzerland
