@@ -27,7 +27,7 @@ import {
   characterName,
   describeCode,
   matchScore,
-  scoreSocieties,
+  type Scores,
 } from '@/lib/data/map/characters';
 import { cn } from '@/lib/utils';
 
@@ -40,11 +40,8 @@ export interface MapSociety {
   regions: string[];
   type: string;
   category: string;
-  scalability?: number;
-  autonomy?: number;
-  qol?: number;
-  belonging?: number;
-  economic?: number;
+  /** Where the society sits on the four character sliders, worked out on the server. */
+  sliders: Scores | null;
 }
 
 interface Shape {
@@ -172,28 +169,21 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
     [active]
   );
 
-  // Every society placed on the four character sliders, once
-  const sliderScores = useMemo(() => {
-    const scored = scoreSocieties(societies);
-    return new Map(societies.map((s, i) => [s.slug, scored[i]]));
-  }, [societies]);
-
   // Match per society for the chosen character
   const matches = useMemo(() => {
     const bySlug = new Map<string, number>();
     if (!character) return { bySlug, top: [] as { society: MapSociety; match: number }[], countries: new Set<string>() };
     const ranked: { society: MapSociety; match: number }[] = [];
     for (const s of active) {
-      const scores = sliderScores.get(s.slug);
-      if (!scores) continue;
-      const match = matchScore(character, scores);
+      if (!s.sliders) continue;
+      const match = matchScore(character, s.sliders);
       bySlug.set(s.slug, match);
       ranked.push({ society: s, match });
     }
     ranked.sort((a, b) => b.match - a.match || a.society.name.localeCompare(b.society.name));
     const top = ranked.slice(0, TOP_MATCHES);
     return { bySlug, top, countries: new Set(top.flatMap((m) => m.society.countries)) };
-  }, [character, active, sliderScores]);
+  }, [character, active]);
 
   const view = useMemo(() => buildView(layer, societiesByCountry, mode), [layer, societiesByCountry, mode]);
 

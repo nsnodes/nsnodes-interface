@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { getSocieties } from '@/lib/actions/societies';
 import { parseSocietyLocation } from '@/lib/data/map/society-locations';
 import { societyNameToSlug } from '@/lib/utils/slug';
+import { scoreSocieties } from '@/lib/data/map/characters';
 import { WorldMapClient, type MapSociety } from '@/components/map/world-map-client';
 
 export const metadata: Metadata = {
@@ -17,7 +18,10 @@ export const revalidate = 3600;
 export default async function MapPage() {
   const societies = await getSocieties();
 
-  const mapSocieties: MapSociety[] = societies.map((s) => {
+  // Worked out here so the raw community scores stay on the server
+  const sliders = scoreSocieties(societies);
+
+  const mapSocieties: MapSociety[] = societies.map((s, i) => {
     const { countries, regions } = parseSocietyLocation(s.location);
     return {
       name: s.name,
@@ -28,11 +32,7 @@ export default async function MapPage() {
       regions,
       type: s.type,
       category: (s.category ?? '').trim() || 'Uncategorised',
-      scalability: s.scalability,
-      autonomy: s.autonomy,
-      qol: s.qol,
-      belonging: s.belonging,
-      economic: s.economic,
+      sliders: sliders[i],
     };
   });
 
