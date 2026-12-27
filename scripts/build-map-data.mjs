@@ -163,6 +163,43 @@ await worldBank('regulatory', 'GOV_WGI_RQ.EST');
 // The World Bank republishes these two from the UN Population Division
 await worldBank('lifeExpectancy', 'SP.DYN.LE00.IN'); // World Population Prospects
 await worldBank('urban', 'SP.URB.TOTL.IN.ZS'); // World Urbanization Prospects
+await worldBank('population', 'SP.POP.TOTL');
+await worldBank('density', 'EN.POP.DNST');
+await worldBank('landArea', 'AG.LND.TOTL.K2');
+await worldBank('forest', 'AG.LND.FRST.ZS');
+await worldBank('homicide', 'VC.IHR.PSRC.P5');
+await worldBank('inflation', 'FP.CPI.TOTL.ZG');
+await worldBank('unemployment', 'SL.UEM.TOTL.ZS');
+await worldBank('rainfall', 'AG.LND.PRCP.MM');
+
+// Price level against the United States (= 100): the purchasing power parity rate for
+// household consumption divided by the market exchange rate, both in local currency per
+// dollar. The World Bank no longer publishes the ratio itself, so it is worked out here
+// from the most recent year that has both.
+{
+  const series = async (code) => {
+    const [, rows] = await getJson(
+      `https://api.worldbank.org/v2/country/all/indicator/${code}?format=json&date=2018:2030&per_page=5000`
+    );
+    const byCountryYear = new Map();
+    for (const r of rows ?? []) {
+      if (r.value != null && known(r.countryiso3code)) byCountryYear.set(r.countryiso3code + r.date, r.value);
+    }
+    return byCountryYear;
+  };
+  const ppp = await series('PA.NUS.PRVT.PP');
+  const rate = await series('PA.NUS.FCRF');
+  const values = {};
+  for (const [key, p] of ppp) {
+    const iso3 = key.slice(0, 3);
+    const year = key.slice(3);
+    const fx = rate.get(key);
+    if (!fx || (values[iso3] && +values[iso3].y > +year)) continue;
+    values[iso3] = { v: Math.round((p / fx) * 100), y: year };
+  }
+  indicators.priceLevel = values;
+  console.log(`priceLevel: ${Object.keys(values).length}`);
+}
 
 // Human Development Index (UNDP), via Our World in Data
 {
@@ -277,8 +314,25 @@ async function wikitext(page) {
   console.log(`nomadVisa: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
 }
 
+// Average yearly temperature in degrees Celsius: Wikipedia. Rows use country-code templates
+// such as {{FRA}}, a few of which are not ISO codes.
+{
+  const page = 'List_of_countries_by_average_yearly_temperature';
+  const w = await wikitext(page);
+  const NOT_ISO = { BUR: 'BFA', GRE: 'GRC' };
+  const values = {};
+  const unmatched = [];
+  for (const m of w.matchAll(/\{\{([A-Za-z]{2,3})\}\}[^\n]*?\{\{convert\|\s*(-?[\d.]+)\s*\|C\b/g)) {
+    const iso3 = NOT_ISO[m[1]] ?? m[1].toUpperCase();
+    if (!known(iso3)) { unmatched.push(m[1]); continue; }
+    values[iso3] = +(+m[2]).toFixed(1);
+  }
+  indicators.temperature = values;
+  indicators.temperatureSource = `https://en.wikipedia.org/wiki/${page}`;
+  console.log(`temperature: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
+}
+
 // Average elevation in metres: Wikipedia "List of countries by average elevation".
-// Only used to tint the land on the terrain view of the map, not as a data layer.
 {
   const page = 'List_of_countries_by_average_elevation';
   const w = await wikitext(page);

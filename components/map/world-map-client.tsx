@@ -5,18 +5,14 @@ import Link from 'next/link';
 import { PanelLeftClose, PanelLeftOpen, Pin, X } from 'lucide-react';
 import shapes from '@/lib/data/map/world-shapes.json';
 import {
-  ALTITUDE,
-  ALTITUDE_BREAKS,
-  ALTITUDE_LABELS,
   DATA_ORANGE,
-  ELEVATION,
-  ELEVATION_SOURCE_URL,
   INDICATORS_GENERATED_AT,
   LAYERS,
   LAYER_GROUPS,
   LEVEL_COLORS,
   NO_DATA,
   SCORE_RAMP,
+  TERRAIN_IMAGE,
   classOf,
   quintileBreaks,
   type MapLayer,
@@ -57,7 +53,7 @@ interface Dot {
   y: number;
 }
 
-/** terrain: land tinted by altitude, data in orange on top. score: the fill is the data. */
+/** terrain: a relief picture of the Earth, data in orange on top. score: the fill is the data. */
 type ColourMode = 'terrain' | 'score';
 
 const SHAPES = shapes.shapes as Shape[];
@@ -130,7 +126,6 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
   const [types, setTypes] = useState<Set<string>>(new Set()); // empty = every type
   const [noun, setNoun] = useState<string | null>(null);
   const [adjective, setAdjective] = useState<string | null>(null);
-  const [pickerOpen, setPickerOpen] = useState(true);
 
   const layer = LAYERS.find((l) => l.id === layerId) ?? LAYERS[0];
   const character = noun && adjective ? noun + adjective : null;
@@ -189,6 +184,9 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
 
   // The panel follows the pointer, and falls back to the pinned country
   const focus = hovered ?? selected;
+  const terrain = mode === 'terrain';
+  // Outlines and rings: white over the terrain picture, the text colour over the score fills
+  const line = terrain ? '#fff' : 'var(--foreground)';
   const showCounts = layer.kind === 'societies' || (mode === 'score' && showMarkers);
 
   function toggleType(name: string) {
@@ -202,96 +200,74 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
 
   return (
     <div className="space-y-4">
-      <header className="space-y-2">
-        <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-mono">[ NETWORK SOCIETY MAP ]</h1>
-        <p className="text-muted-foreground font-mono text-sm sm:text-base">
+      <header className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <h1 className="text-xl sm:text-2xl font-bold font-mono">[ NETWORK SOCIETY MAP ]</h1>
+        <p className="text-muted-foreground font-mono text-xs sm:text-sm">
           Find the right place for you. {mapped.length} of {active.length} projects name a country.
         </p>
       </header>
 
-      {/* Choose your character */}
-      <section className={cn(panel, 'p-3 sm:p-4 space-y-3')}>
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="font-mono text-sm sm:text-base font-bold">
+      {/* Choose your character: kept to one row so the map sits high on the page */}
+      <section className={cn(panel, 'px-3 py-2 space-y-2')}>
+        <div className="flex flex-wrap items-center gap-1.5">
+          <h2 className="font-mono text-sm font-bold mr-1.5">
             {character ? `You are: ${characterName(character)}` : 'Choose your character'}
           </h2>
-          <div className="flex items-center gap-2">
-            {noun || adjective ? (
-              <button
-                type="button"
-                onClick={() => {
-                  setNoun(null);
-                  setAdjective(null);
-                }}
-                className="font-mono text-xs underline hover:no-underline"
-              >
-                Clear
-              </button>
-            ) : null}
+          {TYPE_NOUNS.map((n) => (
+            <CharacterButton
+              key={n.code}
+              name={n.name}
+              detail={describeCode(n.code)}
+              pressed={noun === n.code}
+              onClick={() => setNoun(noun === n.code ? null : n.code)}
+            />
+          ))}
+          <span className="font-mono text-sm text-muted-foreground px-0.5" aria-hidden>
+            +
+          </span>
+          {TYPE_ADJECTIVES.map((a) => (
+            <CharacterButton
+              key={a.code}
+              name={a.name}
+              detail={describeCode(a.code)}
+              pressed={adjective === a.code}
+              onClick={() => setAdjective(adjective === a.code ? null : a.code)}
+            />
+          ))}
+          {noun || adjective ? (
             <button
               type="button"
-              onClick={() => setPickerOpen((o) => !o)}
-              aria-expanded={pickerOpen}
-              className="border-2 border-border px-2 py-0.5 font-mono text-xs hover:bg-muted"
+              onClick={() => {
+                setNoun(null);
+                setAdjective(null);
+              }}
+              className="font-mono text-xs underline hover:no-underline ml-1"
             >
-              {pickerOpen ? 'Hide' : 'Show'}
+              Clear
             </button>
-          </div>
+          ) : null}
         </div>
 
-        {pickerOpen ? (
-          <>
-            <div className="space-y-1.5">
-              <p className="font-mono text-xs text-muted-foreground">1. Where you live, and what matters most</p>
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-1.5">
-                {TYPE_NOUNS.map((n) => (
-                  <CharacterButton
-                    key={n.code}
-                    name={n.name}
-                    detail={describeCode(n.code)}
-                    pressed={noun === n.code}
-                    onClick={() => setNoun(noun === n.code ? null : n.code)}
-                  />
-                ))}
-              </div>
-            </div>
-            <div className="space-y-1.5">
-              <p className="font-mono text-xs text-muted-foreground">2. What you do there, and how finished it should be</p>
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-1.5">
-                {TYPE_ADJECTIVES.map((a) => (
-                  <CharacterButton
-                    key={a.code}
-                    name={a.name}
-                    detail={describeCode(a.code)}
-                    pressed={adjective === a.code}
-                    onClick={() => setAdjective(adjective === a.code ? null : a.code)}
-                  />
-                ))}
-              </div>
-            </div>
-          </>
-        ) : null}
-
         {character ? (
-          <div className="space-y-1.5">
-            <p className="font-mono text-xs">
-              <span className="font-bold">Closest matches</span>{' '}
-              <span className="text-muted-foreground">
-                · experimental, worked out from each society&apos;s type and community scores. Ringed on the map.
-              </span>
+          <div className="flex items-center gap-2">
+            <p
+              className="font-mono text-xs font-bold shrink-0"
+              title="Experimental: worked out from each society's type and community scores. Ringed on the map."
+            >
+              Closest matches <span className="font-normal text-muted-foreground">· experimental</span>
             </p>
-            <ol className="flex flex-wrap gap-1.5">
+            <ol className="flex gap-1.5 overflow-x-auto [scrollbar-width:none]">
               {matches.top.map(({ society, match }) => (
-                <li key={society.slug}>
+                <li key={society.slug} className="shrink-0">
                   <Link
                     href={`/societies/${society.slug}`}
-                    className="inline-flex items-baseline gap-1.5 border-2 border-border px-2 py-1 font-mono text-xs hover:bg-muted"
+                    title={society.location}
+                    className="inline-flex items-baseline gap-1.5 border-2 border-border px-2 py-0.5 font-mono text-xs whitespace-nowrap hover:bg-muted"
                   >
                     <span className="font-bold">{society.name}</span>
                     <span className="tabular-nums" style={{ color: DATA_ORANGE }}>
                       {match}%
                     </span>
-                    {society.location ? <span className="text-muted-foreground">{society.location}</span> : null}
                   </Link>
                 </li>
               ))}
@@ -301,14 +277,14 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
       </section>
 
       {/* Type filter */}
-      <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by type">
-        <span className="font-mono text-xs text-muted-foreground mr-1">Type</span>
+      <div className="flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none]" role="group" aria-label="Filter by type">
+        <span className="font-mono text-xs text-muted-foreground mr-1 shrink-0">Type</span>
         <button
           type="button"
           onClick={() => setTypes(new Set())}
           aria-pressed={types.size === 0}
           className={cn(
-            'border-2 border-border px-2 py-1 font-mono text-xs',
+            'shrink-0 whitespace-nowrap border-2 border-border px-2 py-0.5 font-mono text-xs',
             types.size === 0 ? 'bg-primary text-primary-foreground' : 'bg-background hover:bg-muted'
           )}
         >
@@ -321,7 +297,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
             onClick={() => toggleType(t.name)}
             aria-pressed={types.has(t.name)}
             className={cn(
-              'inline-flex items-center gap-1.5 border-2 border-border px-2 py-1 font-mono text-xs',
+              'shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 border-2 border-border px-2 py-0.5 font-mono text-xs',
               types.has(t.name) ? 'bg-primary text-primary-foreground' : 'bg-background hover:bg-muted'
             )}
           >
@@ -371,22 +347,6 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                   </li>
                 ))}
               </ul>
-              {mode === 'terrain' ? (
-                <div className="pt-1 space-y-1">
-                  <div className="flex" title={ALTITUDE_LABELS.join(' · ')}>
-                    {ALTITUDE.map((c) => (
-                      <span key={c} className="h-2 flex-1 border-y border-border first:border-l last:border-r" style={{ background: c }} />
-                    ))}
-                  </div>
-                  <p className="font-mono text-[11px] text-muted-foreground">
-                    Land colour:{' '}
-                    <a href={ELEVATION_SOURCE_URL} target="_blank" rel="noopener noreferrer" className="underline">
-                      average elevation
-                    </a>
-                    , low to high
-                  </p>
-                </div>
-              ) : null}
             </div>
 
             <details className="p-3">
@@ -455,11 +415,30 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                   Society counts
                 </label>
               ) : null}
+              <label className="flex items-center gap-1.5 font-mono text-xs">
+                <span className="text-muted-foreground">{terrain ? 'Data' : 'Rank by'}</span>
+                <select
+                  value={layer.id}
+                  onChange={(e) => setLayerId(e.target.value)}
+                  className="bg-background border-2 border-border px-1.5 py-1 font-mono text-xs"
+                >
+                  <option value="societies">Network societies</option>
+                  {LAYER_GROUPS.map((group) => (
+                    <optgroup key={group} label={group}>
+                      {LAYERS.filter((l) => l.group === group).map((l) => (
+                        <option key={l.id} value={l.id}>
+                          {l.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                  ))}
+                </select>
+              </label>
               <div className="flex" role="group" aria-label="Map colours">
                 {(
                   [
-                    ['terrain', 'Terrain + orange data'],
-                    ['score', 'Green to brown score'],
+                    ['terrain', 'Terrain'],
+                    ['score', 'Score colours'],
                   ] as const
                 ).map(([id, label]) => (
                   <button
@@ -486,10 +465,21 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
             aria-label={`World map: ${layer.label}`}
             onMouseLeave={() => setHovered(null)}
           >
+            {terrain ? (
+              <image href={TERRAIN_IMAGE} width={shapes.width} height={shapes.height} preserveAspectRatio="none" />
+            ) : null}
             <g>
               {SHAPES.map((s, i) => {
                 const iso3 = s.iso3;
-                const fill = iso3 ? view.fill.get(iso3) ?? NO_DATA : NO_DATA;
+                const isLit = iso3 !== null && (iso3 === selected || iso3 === hovered);
+                // On the terrain view the picture shows through, and the country under the pointer lights up
+                const fill = terrain
+                  ? isLit
+                    ? 'rgba(255,255,255,0.22)'
+                    : 'transparent'
+                  : iso3
+                    ? view.fill.get(iso3) ?? NO_DATA
+                    : NO_DATA;
                 const isSelected = iso3 !== null && iso3 === selected;
                 const isHovered = iso3 !== null && iso3 === hovered;
                 return (
@@ -497,7 +487,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                     key={iso3 ?? `x${i}`}
                     d={s.d}
                     fill={fill}
-                    stroke={isSelected || isHovered ? 'var(--foreground)' : 'var(--background)'}
+                    stroke={isSelected || isHovered ? line : terrain ? 'rgba(255,255,255,0.55)' : 'var(--background)'}
                     strokeWidth={isSelected ? 1.75 : isHovered ? 1 : 0.5}
                     className={cn(iso3 && 'cursor-pointer')}
                     onClick={() => iso3 && setSelected(iso3 === selected ? null : iso3)}
@@ -517,8 +507,8 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                     cx={d.x}
                     cy={d.y}
                     r={3}
-                    fill={view.fill.get(d.iso3) ?? NO_DATA}
-                    stroke={lit ? 'var(--foreground)' : 'var(--background)'}
+                    fill={terrain ? 'rgba(255,255,255,0.35)' : view.fill.get(d.iso3) ?? NO_DATA}
+                    stroke={lit ? line : terrain ? 'rgba(255,255,255,0.7)' : 'var(--background)'}
                     strokeWidth={lit ? 1.25 : 0.75}
                     className="cursor-pointer"
                     onClick={() => setSelected(d.iso3 === selected ? null : d.iso3)}
@@ -591,7 +581,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
                       cy={p[1]}
                       r={r}
                       fill="none"
-                      stroke="var(--foreground)"
+                      stroke={line}
                       strokeWidth={1.75}
                       strokeDasharray="3 2"
                     />
@@ -604,7 +594,7 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
           {/* Layer tiles */}
           <div className="border-t-2 border-border p-3 space-y-2">
             <p className="font-mono text-xs sm:text-sm font-bold text-center">Select a layer to see it on the map</p>
-            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-1.5">
+            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-9 gap-1.5">
               {LAYERS.map((l, i) => (
                 <button
                   key={l.id}
@@ -654,7 +644,11 @@ export function WorldMapClient({ societies }: { societies: MapSociety[] }) {
       </section>
 
       <p className="font-mono text-xs text-muted-foreground">
-        Country data last fetched {INDICATORS_GENERATED_AT}. Borders: Natural Earth via world-atlas.
+        Country data last fetched {INDICATORS_GENERATED_AT}. Terrain and borders:{' '}
+        <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer" className="underline">
+          Natural Earth
+        </a>
+        .
       </p>
     </div>
   );
@@ -676,13 +670,13 @@ function CharacterButton({
       type="button"
       onClick={onClick}
       aria-pressed={pressed}
+      title={detail}
       className={cn(
-        'border-2 border-border px-2 py-1.5 text-left font-mono transition-colors',
+        'border-2 border-border px-2 py-0.5 font-mono text-xs font-bold whitespace-nowrap transition-colors',
         pressed ? 'bg-primary text-primary-foreground' : 'bg-background hover:bg-muted'
       )}
     >
-      <span className="block text-xs sm:text-sm font-bold">{name}</span>
-      <span className="block text-[11px] opacity-70">{detail}</span>
+      {name}
     </button>
   );
 }
@@ -731,7 +725,7 @@ interface LayerView {
 const dotRadius = (cls: number) => 1.6 + cls * 1.05;
 /** Category marks on the terrain view: closed, middle, open */
 const LEVEL_MARKS: Omit<Mark, 'iso3'>[] = [
-  { r: 3.2, color: 'var(--foreground)' },
+  { r: 3.2, color: '#111', stroke: '#fff' },
   { r: 3.2, color: DATA_ORANGE, opacity: 0.35, stroke: DATA_ORANGE },
   { r: 3.2, color: DATA_ORANGE },
 ];
@@ -742,10 +736,6 @@ function buildView(layer: MapLayer, societiesByCountry: Map<string, MapSociety[]
   const marks: Mark[] = [];
   const terrain = mode === 'terrain';
   const hosts = [...societiesByCountry.keys()];
-
-  if (terrain) {
-    for (const [iso3, metres] of Object.entries(ELEVATION)) fill.set(iso3, ALTITUDE[classOf(metres, ALTITUDE_BREAKS)]);
-  }
 
   if (layer.kind === 'societies') {
     for (const [iso3, list] of societiesByCountry) {

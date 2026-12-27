@@ -15,8 +15,8 @@ interface BaseLayer {
   group?: LayerGroup;
 }
 
-export type LayerGroup = 'Governance' | 'Living' | 'Practical';
-export const LAYER_GROUPS: LayerGroup[] = ['Governance', 'Living', 'Practical'];
+export type LayerGroup = 'Governance' | 'Living' | 'Economy' | 'Practical' | 'Size' | 'Nature';
+export const LAYER_GROUPS: LayerGroup[] = ['Governance', 'Living', 'Economy', 'Practical', 'Size', 'Nature'];
 
 export interface NumericLayer extends BaseLayer {
   kind: 'numeric';
@@ -38,6 +38,10 @@ export interface SocietiesLayer extends BaseLayer {
 }
 
 export type MapLayer = NumericLayer | CategoryLayer | SocietiesLayer;
+
+/** Sources that give one long-run figure per country, with no year attached */
+const undated = (values: Record<string, number>): NumericValues =>
+  Object.fromEntries(Object.entries(values).map(([iso3, v]) => [iso3, { v, y: '' }]));
 
 const wgi = (v: number) => (v > 0 ? `+${v.toFixed(2)}` : v.toFixed(2));
 const WGI_URL = 'https://www.worldbank.org/en/publication/worldwide-governance-indicators';
@@ -223,25 +227,150 @@ export const LAYERS: MapLayer[] = [
     categories: [{ value: 'yes', label: 'Has a nomad visa', level: 2 }],
     missingLabel: 'Not listed',
   },
+  {
+    id: 'priceLevel',
+    group: 'Economy',
+    kind: 'numeric',
+    label: 'Price level',
+    tile: 'Cost of living',
+    description:
+      'How expensive everyday household spending is compared with the United States, which is 100. Worked out from the purchasing power parity rate for household consumption divided by the market exchange rate.',
+    source: 'World Bank, International Comparison Program',
+    sourceUrl: 'https://data.worldbank.org/indicator/PA.NUS.PRVT.PP',
+    values: indicators.priceLevel as NumericValues,
+    format: (v) => String(Math.round(v)),
+  },
+  {
+    id: 'inflation',
+    group: 'Economy',
+    kind: 'numeric',
+    label: 'Inflation',
+    tile: 'Inflation',
+    description: 'Yearly change in consumer prices.',
+    source: 'World Bank, World Development Indicators',
+    sourceUrl: 'https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG',
+    values: indicators.inflation as NumericValues,
+    format: (v) => `${v.toFixed(1)}%`,
+  },
+  {
+    id: 'unemployment',
+    group: 'Economy',
+    kind: 'numeric',
+    label: 'Unemployment',
+    tile: 'Unemployment',
+    description: 'Share of the labour force without work but available for and seeking it, as modelled by the ILO.',
+    source: 'ILO, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS',
+    values: indicators.unemployment as NumericValues,
+    format: (v) => `${v.toFixed(1)}%`,
+  },
+  {
+    id: 'homicide',
+    group: 'Living',
+    kind: 'numeric',
+    label: 'Homicide rate',
+    tile: 'Homicides',
+    description: 'Intentional homicides per 100,000 people in a year. Lower is safer.',
+    source: 'UN Office on Drugs and Crime, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/VC.IHR.PSRC.P5',
+    values: indicators.homicide as NumericValues,
+    format: (v) => v.toFixed(1),
+  },
+  {
+    id: 'population',
+    group: 'Size',
+    kind: 'numeric',
+    label: 'Population',
+    tile: 'Population',
+    description: 'Number of people living in the country.',
+    source: 'World Bank, World Development Indicators',
+    sourceUrl: 'https://data.worldbank.org/indicator/SP.POP.TOTL',
+    values: indicators.population as NumericValues,
+    format: (v) => (v >= 1e6 ? `${(v / 1e6).toFixed(1)} M` : `${Math.round(v / 1e3)} k`),
+  },
+  {
+    id: 'density',
+    group: 'Size',
+    kind: 'numeric',
+    label: 'Population density',
+    tile: 'Density',
+    description: 'People per square kilometre of land.',
+    source: 'World Bank, World Development Indicators',
+    sourceUrl: 'https://data.worldbank.org/indicator/EN.POP.DNST',
+    values: indicators.density as NumericValues,
+    format: (v) => `${Math.round(v).toLocaleString('en-US')} /km²`,
+  },
+  {
+    id: 'landArea',
+    group: 'Size',
+    kind: 'numeric',
+    label: 'Land area',
+    tile: 'Land area',
+    description: 'Area of the country without inland water, in square kilometres.',
+    source: 'FAO, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/AG.LND.TOTL.K2',
+    values: indicators.landArea as NumericValues,
+    format: (v) => `${Math.round(v).toLocaleString('en-US')} km²`,
+  },
+  {
+    id: 'forest',
+    group: 'Nature',
+    kind: 'numeric',
+    label: 'Forest cover',
+    tile: 'Forest',
+    description: 'Share of the land covered by forest.',
+    source: 'FAO, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/AG.LND.FRST.ZS',
+    values: indicators.forest as NumericValues,
+    format: (v) => `${Math.round(v)}%`,
+  },
+  {
+    id: 'temperature',
+    group: 'Nature',
+    kind: 'numeric',
+    label: 'Average temperature',
+    tile: 'Temperature',
+    description: 'Average temperature over the year and across the whole country, in degrees Celsius.',
+    source: 'Wikipedia, List of countries by average yearly temperature',
+    sourceUrl: indicators.temperatureSource,
+    values: undated(indicators.temperature as Record<string, number>),
+    format: (v) => `${v.toFixed(1)} °C`,
+  },
+  {
+    id: 'rainfall',
+    group: 'Nature',
+    kind: 'numeric',
+    label: 'Average rainfall',
+    tile: 'Rainfall',
+    description: 'Long-run average depth of rain and snow falling on the country in a year, in millimetres.',
+    source: 'FAO, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/AG.LND.PRCP.MM',
+    values: indicators.rainfall as NumericValues,
+    format: (v) => `${Math.round(v).toLocaleString('en-US')} mm`,
+  },
+  {
+    id: 'elevation',
+    group: 'Nature',
+    kind: 'numeric',
+    label: 'Average elevation',
+    tile: 'Elevation',
+    description: 'Mean height of the land above sea level, in metres.',
+    source: 'Wikipedia, List of countries by average elevation',
+    sourceUrl: indicators.elevationSource,
+    values: undated(indicators.elevation as Record<string, number>),
+    format: (v) => `${Math.round(v).toLocaleString('en-US')} m`,
+  },
 ];
 
 export const INDICATORS_GENERATED_AT = indicators.generatedAt;
 
-/**
- * Altitude colours, low to high. Fixed colours, like a printed relief map, so they
- * read the same in light and dark mode.
- */
-export const ALTITUDE = ['#6fa85a', '#a8c686', '#dccf94', '#bd8f62', '#8a5a3c'];
-/** Upper bounds in metres of the first four altitude classes. */
-export const ALTITUDE_BREAKS = [200, 500, 1000, 2000];
-export const ALTITUDE_LABELS = ['Under 200 m', '200 – 500 m', '500 – 1,000 m', '1,000 – 2,000 m', 'Over 2,000 m'];
-export const ELEVATION = indicators.elevation as Record<string, number>;
-export const ELEVATION_SOURCE_URL = indicators.elevationSource;
-
-/** The same colours read as a score: brown for the low end of a layer, green for the high end. */
-export const SCORE_RAMP = [...ALTITUDE].reverse();
+/** Score colours: brown for the low end of a layer, green for the high end. Fixed, so they read the same in light and dark mode. */
+export const SCORE_RAMP = ['#8a5a3c', '#bd8f62', '#dccf94', '#a8c686', '#6fa85a'];
 /** Three steps for category layers: closed, middle, open. */
 export const LEVEL_COLORS = [SCORE_RAMP[0], SCORE_RAMP[2], SCORE_RAMP[4]];
+
+/** Relief picture behind the terrain view, drawn in the same projection as the country outlines. */
+export const TERRAIN_IMAGE = '/map/terrain-equal-earth.webp';
 
 /** Data drawn on top of the terrain view. */
 export const DATA_ORANGE = 'var(--palette-4)';
