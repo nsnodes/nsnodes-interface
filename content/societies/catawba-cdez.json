@@ -1,0 +1,117 @@
+{
+  "overview": [
+    {
+      "title": "What is Catawba (CDEZ)?",
+      "text": "Catawba (CDEZ) is a digital economic zone enabled by the Catawba Indian Nation, where founders can register an LLC online under the zone's rules.",
+      "sources": [
+        "https://catawbadigital.zone/",
+        "https://zoneauthority.io/"
+      ]
+    },
+    {
+      "title": "Who registers in Catawba (CDEZ)?",
+      "text": "The zone is aimed at digital entrepreneurs, freelancers and companies working in FinTech, digital assets and Web3. It is a place to incorporate a business rather than a residential community.\n\nA Zone Authority FAQ says that, for now, only individuals can register companies, because each applicant has to clear identity and anti-money-laundering checks.",
+      "sources": [
+        "https://catawbadigital.zone/",
+        "https://bsb.lgu.mybluehost.me/zoneauthority.io/faq/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Catawba (CDEZ) began with a February 2022 vote by the Catawba tribal legislature to create the zone, [as reported by Mother Jones](https://www.motherjones.com/politics/2025/06/tech-crypto-native-american-musk-balaji-network-state/). Early documents also use the name Green Earth Zone.\n\nThe Zone Authority then published its own rules. These included a digital assets regulation in July 2022 and [amendments to the Uniform Commercial Code](https://catawbadez.substack.com/p/pr005-catawba-digital-economic-zone) for emerging technologies in August 2022.\n\nIn February 2023 the zone [announced a DAO regulation](https://catawbadez.substack.com/p/pr008-dao-regulation) that lets decentralized autonomous organizations register as legal entities. A banking and financial services regulation followed, dated April 2023.",
+    "milestones": [
+      {
+        "label": "Zone Created",
+        "detail": "Tribal legislature vote, February 2022"
+      },
+      {
+        "label": "Digital Assets Regulation",
+        "detail": "Dated July 2022"
+      },
+      {
+        "label": "UCC Amendments",
+        "detail": "Zone Authority resolution, August 2022"
+      },
+      {
+        "label": "DAO Regulation",
+        "detail": "Dated December 2022, announced February 2023"
+      },
+      {
+        "label": "Banking Regulation",
+        "detail": "Dated April 2023"
+      }
+    ],
+    "sources": [
+      "https://www.motherjones.com/politics/2025/06/tech-crypto-native-american-musk-balaji-network-state/",
+      "https://www.indigenouscop.org/data-technology/catawba-digital-economic-zone-",
+      "https://bsb.lgu.mybluehost.me/zoneauthority.io/2022/07/06/digital-assets-regulation/",
+      "https://bsb.lgu.mybluehost.me/zoneauthority.io/2022/08/12/resolution-adopting-amendments-to-the-uniform-commercial-code-to-accommodate-emerging-technologies/",
+      "https://bsb.lgu.mybluehost.me/zoneauthority.io/2022/12/28/cdez-dao-regulation/",
+      "https://bsb.lgu.mybluehost.me/zoneauthority.io/2023/04/25/financial-services-regulation/",
+      "https://catawbadez.substack.com/p/pr005-catawba-digital-economic-zone",
+      "https://catawbadez.substack.com/p/pr008-dao-regulation"
+    ]
+  },
+  "location": "Catawba (CDEZ) is tied to the reservation territory of the Catawba Indian Nation in the Carolinas, in the United States. The official website gives its address as the Catawba Reservation, South Carolina and North Carolina, and the [Zone Authority](https://zoneauthority.io/) refers to sites in both states.\n\nThe zone's incorporation guide says registered entities are domiciled in the Nation's reservation territory in North Carolina. Registration is handled online, and the official pages do not describe coworking or housing facilities for members.",
+  "duration": "Catawba (CDEZ) is not a cohort or stay-based program, and its official pages describe no length of stay. The website says an LLC can be created in less than one day, while an undated Zone Authority FAQ gives a processing time of within 24 business hours.",
+  "amenities": [
+    "Online LLC formation",
+    "No paper filings",
+    "No mandatory in-person hearings",
+    "Certificate of Organization issued through the platform",
+    "Digital assets regulation",
+    "DAO regulation covering DAO LLCs",
+    "Uniform Commercial Code amendments for emerging technologies"
+  ],
+  "howToEnter": {
+    "text": "An undated Zone Authority incorporation guide lists three steps: create a user profile, pass a background check, then create your company. The last step covers entering the entity details, choosing a registered agent, paying the filing fees and receiving a Certificate of Organization.\n\nThe Zone Authority FAQ says applicants provide their name, address, ID and a selfie. The official website currently offers a [contact and registration form](https://catawbadigital.zone/#Create-Company), so confirm the current process with the zone.",
+    "linkText": "Contact the zone",
+    "linkUrl": "https://catawbadigital.zone/#Create-Company"
+  },
+  "faqs": [
+    {
+      "question": "What is Catawba (CDEZ)?",
+      "answer": "It is a special economic zone for digital businesses, enabled by the sovereign Catawba Indian Nation. Its main offer is online company registration under the laws of the Nation and the regulations of the Zone Authority."
+    },
+    {
+      "question": "Who can register a company in Catawba (CDEZ)?",
+      "answer": "A Zone Authority FAQ says anyone who is not on an international blacklist can incorporate. It also says that only individuals can register companies at present, after identity and anti-money-laundering checks."
+    },
+    {
+      "question": "What types of entities can I form?",
+      "answer": "The official website lists LLCs and DAO LLCs, with C-Corps marked as coming soon. An undated Zone Authority FAQ says only new LLCs are being accepted, so confirm that a DAO LLC is currently available before you plan around it."
+    },
+    {
+      "question": "How much does it cost to form a company?",
+      "answer": "We did not find a currently dated official fee schedule, so no figures are listed here. Confirm formation, registered agent and renewal fees with the zone at contact@catawbadigital.zone before applying."
+    },
+    {
+      "question": "How long does registration take?",
+      "answer": "The official website says an LLC can be created in less than one day. An undated Zone Authority FAQ says within 24 business hours."
+    },
+    {
+      "question": "Do I need to live on the reservation?",
+      "answer": "The official pages describe online registration and do not list any residency or stay requirement. Registering a company is not the same as residency or tribal membership."
+    },
+    {
+      "question": "Is Catawba (CDEZ) a tax haven?",
+      "answer": "The Zone Authority FAQ states that it is not a tax play. Speak to a tax adviser about how your company and your personal situation would be taxed."
+    },
+    {
+      "question": "Which laws apply to a CDEZ company?",
+      "answer": "According to the Zone Authority FAQ, a company is governed by the laws of the Catawba Indian Nation and the regulations of the Zone Authority. Get legal advice on how other federal and state rules apply to your activity."
+    },
+    {
+      "question": "How do I get an EIN?",
+      "answer": "The zone's incorporation guide says an EIN is obtained through the IRS website, separately from the Certificate of Organization issued by the zone platform."
+    },
+    {
+      "question": "Who runs the zone?",
+      "answer": "A Zone Authority Commission oversees it. An undated commission page names Sam Trimnal, Scott Charles, Jackson Canty and Leo Schaffer. Joseph McKinney signed a February 2023 zone press release as CEO."
+    },
+    {
+      "question": "How many businesses are registered?",
+      "answer": "A zone commissioner told Mother Jones there was a roster of 121 businesses, including seven owned by Catawba citizens, in an [article published in June 2025](https://www.motherjones.com/politics/2025/06/tech-crypto-native-american-musk-balaji-network-state/). This counts registered businesses, not necessarily operating companies."
+    }
+  ]
+}
