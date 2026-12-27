@@ -22,6 +22,8 @@ export interface NumericLayer extends BaseLayer {
   kind: 'numeric';
   values: NumericValues;
   format: (v: number) => string;
+  /** Set where a low value is the good end, so green and rank 1 go to the lowest. */
+  lowerIsBetter?: true;
 }
 
 export interface CategoryLayer extends BaseLayer {
@@ -149,6 +151,7 @@ export const LAYERS: MapLayer[] = [
     id: 'tax',
     group: 'Practical',
     kind: 'numeric',
+    lowerIsBetter: true,
     label: 'Tax revenue',
     tile: 'Tax burden',
     description:
@@ -231,6 +234,7 @@ export const LAYERS: MapLayer[] = [
     id: 'priceLevel',
     group: 'Economy',
     kind: 'numeric',
+    lowerIsBetter: true,
     label: 'Price level',
     tile: 'Cost of living',
     description:
@@ -244,6 +248,7 @@ export const LAYERS: MapLayer[] = [
     id: 'inflation',
     group: 'Economy',
     kind: 'numeric',
+    lowerIsBetter: true,
     label: 'Inflation',
     tile: 'Inflation',
     description: 'Yearly change in consumer prices.',
@@ -256,6 +261,7 @@ export const LAYERS: MapLayer[] = [
     id: 'unemployment',
     group: 'Economy',
     kind: 'numeric',
+    lowerIsBetter: true,
     label: 'Unemployment',
     tile: 'Unemployment',
     description: 'Share of the labour force without work but available for and seeking it, as modelled by the ILO.',
@@ -268,6 +274,7 @@ export const LAYERS: MapLayer[] = [
     id: 'homicide',
     group: 'Living',
     kind: 'numeric',
+    lowerIsBetter: true,
     label: 'Homicide rate',
     tile: 'Homicides',
     description: 'Intentional homicides per 100,000 people in a year. Lower is safer.',

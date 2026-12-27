@@ -92,12 +92,12 @@ function countryName(iso3: string) {
 const SOCIETY_BREAKS = [2, 3, 6, 11];
 const SOCIETY_LABELS = ['1 society', '2 societies', '3 – 5 societies', '6 – 10 societies', '11+ societies'];
 
-/** Quintiles and ranks per numeric layer. They depend only on the static data. */
+/** Quintiles and ranks per numeric layer. Rank 1 is the best value: the highest, or the lowest where low is good. They depend only on the static data. */
 const NUMERIC_STATS = new Map<string, { breaks: number[]; rank: Map<string, number>; n: number; year: string | null }>();
 for (const l of LAYERS) {
   if (l.kind !== 'numeric') continue;
   const entries = Object.entries(l.values);
-  const ranked = [...entries].sort((a, b) => b[1].v - a[1].v);
+  const ranked = [...entries].sort((a, b) => (l.lowerIsBetter ? a[1].v - b[1].v : b[1].v - a[1].v));
   const years = entries.map(([, x]) => x.y).sort();
   NUMERIC_STATS.set(l.id, {
     breaks: quintileBreaks(entries.map(([, x]) => x.v)),
@@ -787,20 +787,25 @@ function buildView(layer: MapLayer, societiesByCountry: Map<string, MapSociety[]
 
   // Numeric: quintiles across all countries with data
   const stats = NUMERIC_STATS.get(layer.id)!;
+  // Colour and dot size follow how good a value is, so green and large always mean good
+  const good = (cls: number) => (layer.lowerIsBetter ? 4 - cls : cls);
   for (const [iso3, { v }] of Object.entries(layer.values)) {
-    const cls = classOf(v, stats.breaks);
+    const cls = good(classOf(v, stats.breaks));
     has.add(iso3);
     if (terrain) marks.push({ iso3, r: dotRadius(cls), color: DATA_ORANGE, stroke: '#fff' });
     else fill.set(iso3, SCORE_RAMP[cls]);
   }
   const bounds = [-Infinity, ...stats.breaks, Infinity];
-  const legend: LegendItem[] = SCORE_RAMP.map((color, i) => {
+  const legend: LegendItem[] = SCORE_RAMP.map((_, i) => {
     const lo = bounds[i];
     const hi = bounds[i + 1];
     const label =
       lo === -Infinity ? `< ${layer.format(hi)}` : hi === Infinity ? `≥ ${layer.format(lo)}` : `${layer.format(lo)} – ${layer.format(hi)}`;
-    return terrain ? { label, color: DATA_ORANGE, dot: dotRadius(i), stroke: '#fff' } : { label, color };
-  }).reverse();
+    return terrain
+      ? { label, color: DATA_ORANGE, dot: dotRadius(good(i)), stroke: '#fff' }
+      : { label, color: SCORE_RAMP[good(i)] };
+  });
+  if (!layer.lowerIsBetter) legend.reverse(); // best class first
   if (!terrain) legend.push({ label: 'No data', color: NO_DATA });
 
   return {
@@ -810,7 +815,7 @@ function buildView(layer: MapLayer, societiesByCountry: Map<string, MapSociety[]
     legend,
     top: hosts
       .filter((iso3) => layer.values[iso3])
-      .sort((a, b) => layer.values[b].v - layer.values[a].v)
+      .sort((a, b) => (layer.lowerIsBetter ? 1 : -1) * (layer.values[a].v - layer.values[b].v))
       .map((iso3) => ({ iso3, label: layer.format(layer.values[iso3].v) })),
     year: stats.year,
   };
