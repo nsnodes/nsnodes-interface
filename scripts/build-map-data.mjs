@@ -160,6 +160,23 @@ await worldBank('tax', 'GC.TAX.TOTL.GD.ZS');
 await worldBank('stability', 'GOV_WGI_PV.EST');
 await worldBank('ruleOfLaw', 'GOV_WGI_RL.EST');
 await worldBank('regulatory', 'GOV_WGI_RQ.EST');
+// The World Bank republishes these two from the UN Population Division
+await worldBank('lifeExpectancy', 'SP.DYN.LE00.IN'); // World Population Prospects
+await worldBank('urban', 'SP.URB.TOTL.IN.ZS'); // World Urbanization Prospects
+
+// Human Development Index (UNDP), via Our World in Data
+{
+  const rows = parseCsv(
+    await getText('https://ourworldindata.org/grapher/human-development-index.csv?useColumnShortNames=true')
+  );
+  const values = {};
+  for (const r of rows) {
+    if (!known(r.code) || r.hdi__sex_total === '') continue;
+    if (!values[r.code] || +r.year > +values[r.code].y) values[r.code] = { v: +r.hdi__sex_total, y: r.year };
+  }
+  indicators.hdi = values;
+  console.log(`hdi: ${Object.keys(values).length}`);
+}
 
 // Corruption Perceptions Index (Transparency International), via Our World in Data
 {
@@ -258,6 +275,25 @@ async function wikitext(page) {
   indicators.nomadVisa = values;
   indicators.nomadVisaSource = `https://en.wikipedia.org/wiki/${page}#Digital_nomad_visas`;
   console.log(`nomadVisa: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
+}
+
+// Average elevation in metres: Wikipedia "List of countries by average elevation".
+// Only used to tint the land on the terrain view of the map, not as a data layer.
+{
+  const page = 'List_of_countries_by_average_elevation';
+  const w = await wikitext(page);
+  const re = /\{\{flag\|([^}|]+)[^}]*\}\}[^\n]*?\{\{convert\|([\d,.]+)\|m\b/g;
+  const values = {};
+  const unmatched = [];
+  let m;
+  while ((m = re.exec(w))) {
+    const iso3 = wikiIso3(m[1]);
+    if (!iso3) { unmatched.push(m[1]); continue; }
+    values[iso3] = Math.round(Number(m[2].replace(/,/g, '')));
+  }
+  indicators.elevation = values;
+  indicators.elevationSource = `https://en.wikipedia.org/wiki/${page}`;
+  console.log(`elevation: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
 }
 
 writeFileSync(

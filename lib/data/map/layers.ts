@@ -11,7 +11,12 @@ interface BaseLayer {
   description: string;
   source: string;
   sourceUrl: string;
+  /** Heading the layer sits under in the country panel. Absent for the societies layer. */
+  group?: LayerGroup;
 }
+
+export type LayerGroup = 'Governance' | 'Living' | 'Practical';
+export const LAYER_GROUPS: LayerGroup[] = ['Governance', 'Living', 'Practical'];
 
 export interface NumericLayer extends BaseLayer {
   kind: 'numeric';
@@ -22,7 +27,8 @@ export interface NumericLayer extends BaseLayer {
 export interface CategoryLayer extends BaseLayer {
   kind: 'category';
   values: CategoryValues;
-  categories: { value: string; label: string; color: string }[];
+  /** level: 2 = open end (green), 1 = middle, 0 = closed end (brown) */
+  categories: { value: string; label: string; level: 0 | 1 | 2 }[];
   /** Shown in the legend for countries the source does not list */
   missingLabel: string;
 }
@@ -49,6 +55,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'regulatory',
+    group: 'Governance',
     kind: 'numeric',
     label: 'Regulatory quality',
     tile: 'Regulation',
@@ -61,6 +68,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'cpi',
+    group: 'Governance',
     kind: 'numeric',
     label: 'Corruption Perceptions Index',
     tile: 'Corruption',
@@ -72,6 +80,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'ruleOfLaw',
+    group: 'Governance',
     kind: 'numeric',
     label: 'Rule of law',
     tile: 'Rule of law',
@@ -83,7 +92,45 @@ export const LAYERS: MapLayer[] = [
     format: wgi,
   },
   {
+    id: 'hdi',
+    group: 'Living',
+    kind: 'numeric',
+    label: 'Human Development Index',
+    tile: 'Development',
+    description:
+      'A combined score for health, education and income, from 0 (low) to 1 (very high human development).',
+    source: 'UN Development Programme, via Our World in Data',
+    sourceUrl: 'https://ourworldindata.org/grapher/human-development-index',
+    values: indicators.hdi as NumericValues,
+    format: (v) => v.toFixed(3),
+  },
+  {
+    id: 'lifeExpectancy',
+    group: 'Living',
+    kind: 'numeric',
+    label: 'Life expectancy',
+    tile: 'Life expectancy',
+    description: 'Years a newborn would live if current death rates stayed the same throughout its life.',
+    source: 'UN World Population Prospects, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/SP.DYN.LE00.IN',
+    values: indicators.lifeExpectancy as NumericValues,
+    format: (v) => `${v.toFixed(1)} yrs`,
+  },
+  {
+    id: 'urban',
+    group: 'Living',
+    kind: 'numeric',
+    label: 'Urban population',
+    tile: 'Urban share',
+    description: 'Share of people living in urban areas, as each country defines them.',
+    source: 'UN World Urbanization Prospects, via World Bank',
+    sourceUrl: 'https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS',
+    values: indicators.urban as NumericValues,
+    format: (v) => `${Math.round(v)}%`,
+  },
+  {
     id: 'stability',
+    group: 'Governance',
     kind: 'numeric',
     label: 'Political stability',
     tile: 'Stability',
@@ -96,6 +143,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'tax',
+    group: 'Practical',
     kind: 'numeric',
     label: 'Tax revenue',
     tile: 'Tax burden',
@@ -108,6 +156,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'passport',
+    group: 'Practical',
     kind: 'numeric',
     label: 'Passport strength',
     tile: 'Passport',
@@ -120,6 +169,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'internet',
+    group: 'Living',
     kind: 'numeric',
     label: 'Internet access',
     tile: 'Internet',
@@ -131,6 +181,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'gdpPerCapita',
+    group: 'Living',
     kind: 'numeric',
     label: 'GDP per capita',
     tile: 'Wealth',
@@ -142,6 +193,7 @@ export const LAYERS: MapLayer[] = [
   },
   {
     id: 'crypto',
+    group: 'Practical',
     kind: 'category',
     label: 'Crypto legality',
     tile: 'Crypto',
@@ -151,14 +203,15 @@ export const LAYERS: MapLayer[] = [
     sourceUrl: indicators.cryptoSource,
     values: indicators.crypto as CategoryValues,
     categories: [
-      { value: 'legal', label: 'Legal', color: 'var(--palette-1)' },
-      { value: 'restricted', label: 'Restricted', color: 'var(--palette-8)' },
-      { value: 'banned', label: 'Banned', color: 'var(--palette-9)' },
+      { value: 'legal', label: 'Legal', level: 2 },
+      { value: 'restricted', label: 'Restricted', level: 1 },
+      { value: 'banned', label: 'Banned', level: 0 },
     ],
     missingLabel: 'Not listed',
   },
   {
     id: 'nomadVisa',
+    group: 'Practical',
     kind: 'category',
     label: 'Digital nomad visa',
     tile: 'Nomad visa',
@@ -167,17 +220,32 @@ export const LAYERS: MapLayer[] = [
     source: 'Wikipedia, Digital nomad',
     sourceUrl: indicators.nomadVisaSource,
     values: indicators.nomadVisa as CategoryValues,
-    categories: [{ value: 'yes', label: 'Has a nomad visa', color: 'var(--palette-2)' }],
+    categories: [{ value: 'yes', label: 'Has a nomad visa', level: 2 }],
     missingLabel: 'Not listed',
   },
 ];
 
 export const INDICATORS_GENERATED_AT = indicators.generatedAt;
 
-/** Five sequential shades, mixed into the page background so they work in light and dark mode. */
-export const RAMP = [28, 46, 64, 82, 100].map(
-  (p) => `color-mix(in srgb, var(--palette-2) ${p}%, var(--background))`
-);
+/**
+ * Altitude colours, low to high. Fixed colours, like a printed relief map, so they
+ * read the same in light and dark mode.
+ */
+export const ALTITUDE = ['#6fa85a', '#a8c686', '#dccf94', '#bd8f62', '#8a5a3c'];
+/** Upper bounds in metres of the first four altitude classes. */
+export const ALTITUDE_BREAKS = [200, 500, 1000, 2000];
+export const ALTITUDE_LABELS = ['Under 200 m', '200 – 500 m', '500 – 1,000 m', '1,000 – 2,000 m', 'Over 2,000 m'];
+export const ELEVATION = indicators.elevation as Record<string, number>;
+export const ELEVATION_SOURCE_URL = indicators.elevationSource;
+
+/** The same colours read as a score: brown for the low end of a layer, green for the high end. */
+export const SCORE_RAMP = [...ALTITUDE].reverse();
+/** Three steps for category layers: closed, middle, open. */
+export const LEVEL_COLORS = [SCORE_RAMP[0], SCORE_RAMP[2], SCORE_RAMP[4]];
+
+/** Data drawn on top of the terrain view. */
+export const DATA_ORANGE = 'var(--palette-4)';
+
 export const NO_DATA = 'color-mix(in srgb, var(--foreground) 10%, var(--background))';
 
 /** Quintile breaks: returns the four upper bounds of the first four classes. */

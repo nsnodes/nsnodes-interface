@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
   title: 'Network Society Map | nsnodes.com',
   description:
-    'See where network societies and startup cities are based, then compare host countries on regulation, corruption, rule of law, tax, passports and crypto laws.',
+    'Find the right place for you: see where network societies are based, filter by type, and compare host countries on regulation, corruption and rule of law.',
 };
 
 export const revalidate = 3600;
@@ -26,6 +26,13 @@ export default async function MapPage() {
       location: s.location ?? '',
       countries,
       regions,
+      type: s.type,
+      category: (s.category ?? '').trim() || 'Uncategorised',
+      scalability: s.scalability,
+      autonomy: s.autonomy,
+      qol: s.qol,
+      belonging: s.belonging,
+      economic: s.economic,
     };
   });
 
