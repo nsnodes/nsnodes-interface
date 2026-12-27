@@ -160,6 +160,60 @@ await worldBank('tax', 'GC.TAX.TOTL.GD.ZS');
 await worldBank('stability', 'GOV_WGI_PV.EST');
 await worldBank('ruleOfLaw', 'GOV_WGI_RL.EST');
 await worldBank('regulatory', 'GOV_WGI_RQ.EST');
+// The World Bank republishes these two from the UN Population Division
+await worldBank('lifeExpectancy', 'SP.DYN.LE00.IN'); // World Population Prospects
+await worldBank('urban', 'SP.URB.TOTL.IN.ZS'); // World Urbanization Prospects
+await worldBank('population', 'SP.POP.TOTL');
+await worldBank('density', 'EN.POP.DNST');
+await worldBank('landArea', 'AG.LND.TOTL.K2');
+await worldBank('forest', 'AG.LND.FRST.ZS');
+await worldBank('homicide', 'VC.IHR.PSRC.P5');
+await worldBank('inflation', 'FP.CPI.TOTL.ZG');
+await worldBank('unemployment', 'SL.UEM.TOTL.ZS');
+await worldBank('rainfall', 'AG.LND.PRCP.MM');
+
+// Price level against the United States (= 100): the purchasing power parity rate for
+// household consumption divided by the market exchange rate, both in local currency per
+// dollar. The World Bank no longer publishes the ratio itself, so it is worked out here
+// from the most recent year that has both.
+{
+  const series = async (code) => {
+    const [, rows] = await getJson(
+      `https://api.worldbank.org/v2/country/all/indicator/${code}?format=json&date=2018:2030&per_page=5000`
+    );
+    const byCountryYear = new Map();
+    for (const r of rows ?? []) {
+      if (r.value != null && known(r.countryiso3code)) byCountryYear.set(r.countryiso3code + r.date, r.value);
+    }
+    return byCountryYear;
+  };
+  const ppp = await series('PA.NUS.PRVT.PP');
+  const rate = await series('PA.NUS.FCRF');
+  const values = {};
+  for (const [key, p] of ppp) {
+    const iso3 = key.slice(0, 3);
+    const year = key.slice(3);
+    const fx = rate.get(key);
+    if (!fx || (values[iso3] && +values[iso3].y > +year)) continue;
+    values[iso3] = { v: Math.round((p / fx) * 100), y: year };
+  }
+  indicators.priceLevel = values;
+  console.log(`priceLevel: ${Object.keys(values).length}`);
+}
+
+// Human Development Index (UNDP), via Our World in Data
+{
+  const rows = parseCsv(
+    await getText('https://ourworldindata.org/grapher/human-development-index.csv?useColumnShortNames=true')
+  );
+  const values = {};
+  for (const r of rows) {
+    if (!known(r.code) || r.hdi__sex_total === '') continue;
+    if (!values[r.code] || +r.year > +values[r.code].y) values[r.code] = { v: +r.hdi__sex_total, y: r.year };
+  }
+  indicators.hdi = values;
+  console.log(`hdi: ${Object.keys(values).length}`);
+}
 
 // Corruption Perceptions Index (Transparency International), via Our World in Data
 {
@@ -258,6 +312,42 @@ async function wikitext(page) {
   indicators.nomadVisa = values;
   indicators.nomadVisaSource = `https://en.wikipedia.org/wiki/${page}#Digital_nomad_visas`;
   console.log(`nomadVisa: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
+}
+
+// Average yearly temperature in degrees Celsius: Wikipedia. Rows use country-code templates
+// such as {{FRA}}, a few of which are not ISO codes.
+{
+  const page = 'List_of_countries_by_average_yearly_temperature';
+  const w = await wikitext(page);
+  const NOT_ISO = { BUR: 'BFA', GRE: 'GRC' };
+  const values = {};
+  const unmatched = [];
+  for (const m of w.matchAll(/\{\{([A-Za-z]{2,3})\}\}[^\n]*?\{\{convert\|\s*(-?[\d.]+)\s*\|C\b/g)) {
+    const iso3 = NOT_ISO[m[1]] ?? m[1].toUpperCase();
+    if (!known(iso3)) { unmatched.push(m[1]); continue; }
+    values[iso3] = +(+m[2]).toFixed(1);
+  }
+  indicators.temperature = values;
+  indicators.temperatureSource = `https://en.wikipedia.org/wiki/${page}`;
+  console.log(`temperature: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
+}
+
+// Average elevation in metres: Wikipedia "List of countries by average elevation".
+{
+  const page = 'List_of_countries_by_average_elevation';
+  const w = await wikitext(page);
+  const re = /\{\{flag\|([^}|]+)[^}]*\}\}[^\n]*?\{\{convert\|([\d,.]+)\|m\b/g;
+  const values = {};
+  const unmatched = [];
+  let m;
+  while ((m = re.exec(w))) {
+    const iso3 = wikiIso3(m[1]);
+    if (!iso3) { unmatched.push(m[1]); continue; }
+    values[iso3] = Math.round(Number(m[2].replace(/,/g, '')));
+  }
+  indicators.elevation = values;
+  indicators.elevationSource = `https://en.wikipedia.org/wiki/${page}`;
+  console.log(`elevation: ${Object.keys(values).length}${unmatched.length ? `, unmatched: ${unmatched.join('; ')}` : ''}`);
 }
 
 writeFileSync(

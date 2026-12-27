@@ -7,8 +7,8 @@ import { societyNameToSlug } from "@/lib/utils/slug";
 const SITE_URL = "https://nsnodes.com";
 
 // Routes to exclude from the sitemap
-// /quiz and /map are hidden while the team reviews them
-const EXCLUDED_ROUTES = new Set(["/nskids", "/quiz", "/quiz/results", "/map"]);
+// /quiz, /map and /taxonomy are hidden while the team reviews them
+const EXCLUDED_ROUTES = new Set(["/nskids", "/quiz", "/quiz/results", "/map", "/taxonomy"]);
 
 function discoverRoutes(dir: string, base = ""): string[] {
   const routes: string[] = [];
