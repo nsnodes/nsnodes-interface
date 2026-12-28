@@ -47,6 +47,8 @@ const nextConfig: NextConfig = {
       ["mu", "the-mu"],
       ["sovereign-network", "the-sovereign-network"],
       ["build-republic", "buildrepublic"],
+      // Renamed in Supabase, Dec 2026: Netx State -> NetX Gen (netxgen.world).
+      ["netx-state", "netx-gen"],
     ];
     return moved.map(([from, to]) => ({
       source: `/societies/${from}`,

@@ -73,7 +73,7 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "monasteryx": { lat: 19.91, lng: 99.83, approximate: true }, // MonasteryX · Northern Thailand
   "montelibero": { lat: 42.1, lng: 19.1, approximate: true }, // Montelibero · Montenegro
   "network-school": { lat: 51.09, lng: 71.41 }, // Network School · Astana, Kazakhstan
-  "netx-state": { lat: -31.4, lng: -64.18, approximate: true }, // Netx State · Argentina
+  "netx-gen": { lat: -31.4, lng: -64.18, approximate: true }, // NetX Gen (was Netx State) · Argentina
   "nomad-nation": { lat: 14.07, lng: -87.2, approximate: true }, // Nomad Nation · Honduras, USA
   "oasa": { lat: 47.37, lng: 8.54, approximate: true }, // OASA · Switzerland
   "open-source-village": { lat: 50.85, lng: 4.35 }, // Open Source Village · Brussels, Belgium
