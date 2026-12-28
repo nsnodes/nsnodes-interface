@@ -5,19 +5,23 @@
 import type { SocietyDatabase } from '@/lib/data/societies-database';
 
 /**
- * Convert society name to URL-safe slug
+ * Convert society name to URL-safe slug.
+ * Same rules as the society-scraper (scripts/lib/slug.ts), so scraped
+ * content/societies/<slug>.json files match these URLs exactly.
  * "Próspera" -> "prospera"
- * "The Network School" -> "network-school"
+ * "The Mu" -> "the-mu"
+ * "Don't Die" -> "dont-die"
+ * "build_republic" -> "buildrepublic"
  */
 export function societyNameToSlug(name: string): string {
   return name
     .toLowerCase()
-    .trim()
-    .replace(/^the\s+/i, '') // Remove "The" prefix
     .normalize('NFD') // Decompose accented characters
     .replace(/[\u0300-\u036f]/g, '') // Remove diacritical marks
-    .replace(/[^a-z0-9]+/g, '-') // Replace non-alphanumeric with hyphens
-    .replace(/^-+|-+$/g, ''); // Remove leading/trailing hyphens
+    .replace(/[^a-z0-9\s-]/g, '') // Drop punctuation
+    .trim()
+    .replace(/\s+/g, '-') // Spaces to hyphens
+    .replace(/-+/g, '-');
 }
 
 /**
