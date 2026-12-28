@@ -78,7 +78,7 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "oasa": { lat: 47.37, lng: 8.54, approximate: true }, // OASA · Switzerland
   "open-source-village": { lat: 50.85, lng: 4.35 }, // Open Source Village · Brussels, Belgium
   "our-world": { lat: -6.16, lng: 39.2, approximate: true }, // Our World · Zanzibar, Tanzania
-  "our-world-game": { lat: 51.5, lng: -0.12, approximate: true }, // Our World (game) · UK
+  "oasis-omniverse": { lat: 51.5, lng: -0.12, approximate: true }, // OASIS Omniverse (was Our World Game) · UK
   "palestra": { lat: 13.69, lng: -89.22, approximate: true }, // Palestra · El Salvador
   "panarmenian": { lat: 40.18, lng: 44.51, approximate: true }, // Panarmenian · Armenia
   "plumia": { lat: 31.63, lng: -8, approximate: true }, // Plumia · Morocco

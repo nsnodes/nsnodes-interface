@@ -49,6 +49,8 @@ const nextConfig: NextConfig = {
       ["build-republic", "buildrepublic"],
       // Renamed in Supabase, Dec 2026: Netx State -> NetX Gen (netxgen.world).
       ["netx-state", "netx-gen"],
+      // Renamed Dec 2026: Our World Game -> OASIS Omniverse (oasisomniverse.one).
+      ["our-world-game", "oasis-omniverse"],
     ];
     return moved.map(([from, to]) => ({
       source: `/societies/${from}`,
