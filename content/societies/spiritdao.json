@@ -1,0 +1,128 @@
+{
+  "overview": [
+    {
+      "title": "What is SpiritDAO?",
+      "text": "SpiritDAO is a 501(c)(3) nonprofit that builds online infrastructure for self-sovereign communities, with free membership for individuals and groups.",
+      "sources": [
+        "https://spiritdao.org/",
+        "https://spiritdao.org/join"
+      ]
+    },
+    {
+      "title": "Who joins SpiritDAO?",
+      "text": "Individuals can join directly, and existing communities can bring their members onto the platform. Communities agree to the Terms of Service and are approved by the board, called the Executive Pod.\n\nSpiritDAO describes itself as a religious nonprofit, a church of [Temporal Naturalism](https://spiritdao.org/temporal-naturalism), which is its founding congregation. It also describes the collective on the platform as family-friendly.",
+      "sources": [
+        "https://spiritdao.org/community",
+        "https://spiritdao.org/sensemakerai",
+        "https://spiritdao.org/for/",
+        "https://app.spiritdao.org/terms",
+        "https://spiritdao.org/"
+      ]
+    },
+    {
+      "title": "What SpiritDAO works toward",
+      "text": "The mission centers on the [Eight Dignities](https://spiritdao.org/eight-dignities): food and water, housing, health care, education, information, communication, transportation and energy.\n\nMembers organize in Pods, which are working groups with their own membership and treasury. The platform runs on the Base blockchain.",
+      "sources": [
+        "https://spiritdao.org/eight-dignities",
+        "https://spiritdao.org/docs/",
+        "https://spiritdao.org/docs/operations-guide"
+      ]
+    }
+  ],
+  "history": {
+    "text": "SpiritDAO grew out of a group of people looking for a secular spiritual alternative. Its founder is [Ron Rivers](https://spiritdao.org/tn-history), author of the book [Self-Actualization in the Age of Crisis](https://www.singletruth.org/chapter4/spiritdao).\n\nAccording to the book, all past and present revenue from its sales moved to the SpiritDAO community vault on June 4, 2023.\n\nIn 2026 the project rebuilt its documentation, added community customization and journal features, and [published its app code](https://spiritdao.org/docs/whats-new) as open source.",
+    "milestones": [
+      {
+        "label": "June 2023",
+        "detail": "Book sales revenue transferred to the community vault"
+      },
+      {
+        "label": "June 2026",
+        "detail": "New documentation and current $SELF model"
+      },
+      {
+        "label": "August 2026",
+        "detail": "Pod Faces: communities customize their look"
+      },
+      {
+        "label": "September 2026",
+        "detail": "Journal and Places added"
+      },
+      {
+        "label": "November 2026",
+        "detail": "App open-sourced under AGPL-3.0"
+      }
+    ],
+    "sources": [
+      "https://spiritdao.org/community",
+      "https://spiritdao.org/tn-history",
+      "https://www.singletruth.org/chapter4/spiritdao",
+      "https://spiritdao.org/docs/whats-new"
+    ]
+  },
+  "location": "SpiritDAO gathers online and in person, and does not yet have a permanent physical home. Its community page says it is actively seeking one to anchor in-person gatherings.\n\nDay to day, members take part through the [SpiritDAO app](https://app.spiritdao.org), which is offered on web, iOS and Android.",
+  "duration": "There is no fixed program length or cohort. Membership is free and open-ended.\n\nParticipation is tracked with $SELF, a non-transferable token earned through verified activity that fades over about two years. [Lifetime tenure levels](https://spiritdao.org/docs/self-tenure) are based on hours and only go up.",
+  "pricing": "Membership in SpiritDAO is [free](https://spiritdao.org/join), with no subscription or premium tier.\n\nDonating is optional. A first donation issues the Advocate token, which the documentation says is required to create proposals and vote on DAO-wide decisions. The [operations guide](https://spiritdao.org/docs/operations-guide) lists a $10 minimum donation.\n\nSome extras cost money or tokens. The Community AI Agent module is a monthly $SYSTEM subscription, and event tickets can be priced in $SYSTEM or $SELF.",
+  "amenities": [
+    "Pods with their own membership and treasury",
+    "Governance (Advocate token required to propose or vote DAO-wide)",
+    "Bounties",
+    "Events",
+    "Forums and chat",
+    "Marketplace",
+    "Knowledge bases",
+    "SensemakerAI, an experimental AI tool",
+    "Members directory"
+  ],
+  "howToEnter": {
+    "text": "Enrollment is open to individuals with no invitation or application. Create an account in the [SpiritDAO app](https://app.spiritdao.org) and get the Proof of Curiosity credential, which gives basic platform access and pod membership.\n\nA first donation adds the Advocate token. You can also [schedule an onboarding call](https://calendar.app.google/HWZYPxpmrziMDJA68).\n\nGroups that want to bring a whole community should start on the [community page](https://spiritdao.org/community), since communities need board approval.",
+    "linkText": "join SpiritDAO",
+    "linkUrl": "https://spiritdao.org/join"
+  },
+  "faqs": [
+    {
+      "question": "What is SpiritDAO?",
+      "answer": "SpiritDAO is a registered 501(c)(3) nonprofit that builds and stewards a community platform on the Base blockchain. It describes it as a community of communities."
+    },
+    {
+      "question": "Is SpiritDAO membership free?",
+      "answer": "Yes. SpiritDAO says [membership is free](https://spiritdao.org/join), with no subscription or paywall. Some things, such as DAO-wide voting, require a token that comes with a donation."
+    },
+    {
+      "question": "How do I join SpiritDAO?",
+      "answer": "Sign up in the [SpiritDAO app](https://app.spiritdao.org). Individuals do not need an invitation. The [getting started guide](https://spiritdao.org/docs/getting-started) walks through the steps."
+    },
+    {
+      "question": "Can I vote without donating?",
+      "answer": "Not on DAO-wide decisions, according to the [documentation](https://spiritdao.org/docs/getting-started). Creating proposals and voting require the Advocate token, which is issued with your first donation. The join page lists governance as part of free membership, so confirm the current rule during onboarding."
+    },
+    {
+      "question": "Is SpiritDAO a religious organization?",
+      "answer": "Its [terms](https://app.spiritdao.org/terms) describe it as a 501(c)(3) religious organization, and it calls itself a church of [Temporal Naturalism](https://spiritdao.org/temporal-naturalism). Its community page says it welcomes a variety of communities."
+    },
+    {
+      "question": "What are $SELF and $SYSTEM?",
+      "answer": "$SELF is a non-transferable participation token that cannot be bought and has no cash value. $SYSTEM is a transferable governance and utility token that the terms say is tied to SpiritDAO's fiat bank account. See the [terms](https://app.spiritdao.org/terms) for the conditions."
+    },
+    {
+      "question": "Does SpiritDAO have a physical campus?",
+      "answer": "No. SpiritDAO meets online and in person, and says it is still looking for a permanent physical home."
+    },
+    {
+      "question": "Are there events for new members?",
+      "answer": "Yes. SpiritDAO's calendar includes First Contact, an online starting point for new members, and Town Hall, a community gathering. Check the [app](https://app.spiritdao.org) for current dates."
+    },
+    {
+      "question": "Can my existing community use SpiritDAO?",
+      "answer": "Yes, subject to agreement with the Terms of Service and approval by the board. See [bringing your community](https://spiritdao.org/community)."
+    },
+    {
+      "question": "Does SpiritDAO offer fiscal sponsorship?",
+      "answer": "Yes. SpiritDAO offers [fiscal sponsorship](https://spiritdao.org/fiscal-sponsorship) for projects and says it typically retains 7.5% of gross donations as an administrative fee."
+    },
+    {
+      "question": "Is the SpiritDAO app open source?",
+      "answer": "Yes. The November 2026 [release notes](https://spiritdao.org/docs/whats-new) say the code is published under AGPL-3.0 at [GitHub](https://github.com/thespiritdao/communityapp)."
+    }
+  ]
+}

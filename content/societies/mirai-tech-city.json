@@ -1,0 +1,107 @@
+{
+  "overview": [
+    {
+      "title": "What is Mirai Tech City?",
+      "text": "Mirai Tech City is a frontier biotech community running a one-month residency in Japan for early-stage regenerative medicine startups in April 2027.",
+      "sources": [
+        "https://miraitech.city/"
+      ]
+    },
+    {
+      "title": "Who joins Mirai Tech City?",
+      "text": "The [April 2027 residency](https://miraitech.city/) is for early-stage startups working directly on regenerative medicine, or building the tools, devices, data or services it depends on.\n\nThe program is built around Japan's regenerative medicine pathway under the Act on the Safety of Regenerative Medicine (ASRM), and helps founders plan how to use it.",
+      "sources": [
+        "https://miraitech.city/",
+        "https://miraitech.city/apply",
+        "https://miraitech.city/why-japan"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Mirai Tech City held its first edition in Kobe in October 2026, with [two summits and a Demo Day](https://miraitech.city/2026). The organizers report 76 speakers, 99 sessions and more than 150 attendees.\n\nSeven companies in Cohort 0 were entering Japan for the first time. As of November 2026, the organizers said all seven were continuing to build there.\n\nCo-founder Nelson Milla has [written about organizing popup cities](https://miraitech.city/blog/popup-city-lessons) for three years, including Vitalia and Viva City, before the Kobe edition. The next program is a residency split between Mount Fuji and Kobe in April 2027.",
+    "milestones": [
+      {
+        "label": "Summit I",
+        "detail": "October 17-18, 2026 in Kobe"
+      },
+      {
+        "label": "Summit II",
+        "detail": "October 24-25, 2026 in Kobe"
+      },
+      {
+        "label": "First Demo Day",
+        "detail": "October 26, 2026 | 17 teams"
+      },
+      {
+        "label": "Cohort 0",
+        "detail": "7 companies new to Japan"
+      },
+      {
+        "label": "Next residency",
+        "detail": "April 2027 | Mount Fuji to Kobe"
+      }
+    ],
+    "sources": [
+      "https://miraitech.city/",
+      "https://miraitech.city/2026",
+      "https://miraitech.city/blog/popup-city-lessons"
+    ]
+  },
+  "location": "Mirai Tech City splits its April 2027 residency between the foot of Mount Fuji and Kobe, Japan. The first three weeks are spent at Mount Fuji on focused work.\n\nThe fourth week is in Kobe, with meetings at the Kobe Biomedical Innovation Cluster on Port Island. The month closes with a Demo Day in Orbis Hall at the Kobe Fashion Museum on Rokko Island.",
+  "duration": "The residency lasts one month, starting in April 2027: about three weeks at Mount Fuji and one week in Kobe. Exact start and end dates have not been published on the [official site](https://miraitech.city/).",
+  "amenities": [
+    "Workshops on Japan's ASRM pathway, including how to write and submit a research proposal",
+    "Help refining unit economics and financials for investors",
+    "Meetings in Kobe arranged by the organizers around each founder's stakeholder map",
+    "Pitch Fight Club: pitch practice and startup basics",
+    "Time to work on the company and its Japan landing plan",
+    "End-of-month Demo Day in Kobe"
+  ],
+  "howToEnter": {
+    "text": "Founders apply through the [online application](https://miraitech.city/apply), which has four steps: Founder, Venture, Japan and Review. The first step asks for your name, email, role and an optional profile or work sample.\n\nThe form saves progress in your browser, and drafts expire after 30 days of inactivity. No application deadline has been published.",
+    "linkText": "apply now",
+    "linkUrl": "https://miraitech.city/apply"
+  },
+  "faqs": [
+    {
+      "question": "What is the Mirai Tech City residency?",
+      "answer": "It is a one-month program in April 2027 for early-stage regenerative medicine startups, with about three weeks at Mount Fuji and one week in Kobe. It ends with a Demo Day."
+    },
+    {
+      "question": "Who can apply to Mirai Tech City?",
+      "answer": "Early-stage startups working directly on regenerative medicine, or on tools, devices, data or services that regenerative medicine depends on, can [apply here](https://miraitech.city/apply)."
+    },
+    {
+      "question": "How much does Mirai Tech City cost?",
+      "answer": "No price has been published for the April 2027 residency, and the site does not say whether housing, travel or meals are covered. Contact team@miraitech.city to confirm costs before applying."
+    },
+    {
+      "question": "Where does the program take place?",
+      "answer": "The first three weeks are at the foot of Mount Fuji. The fourth week is in Kobe, at the Kobe Biomedical Innovation Cluster, followed by Demo Day at the Kobe Fashion Museum."
+    },
+    {
+      "question": "What do founders work on during the residency?",
+      "answer": "The [program](https://miraitech.city/) covers ASRM workshops, unit economics and financials, a Japan landing plan and pitch practice. Founders also map the people and organizations they want to meet in Kobe."
+    },
+    {
+      "question": "What is ASRM and why does the program focus on it?",
+      "answer": "ASRM is Japan's Act on the Safety of Regenerative Medicine. Mirai Tech City presents it as a [route for bringing cell and gene therapies to patients](https://miraitech.city/why-japan) earlier than conventional approval. Founders should check eligibility and timelines for their own therapy."
+    },
+    {
+      "question": "Who attends Demo Day?",
+      "answer": "The organizers say investors including Tim Draper take part in the April 2027 Demo Day."
+    },
+    {
+      "question": "What happened at the first Mirai Tech City in 2026?",
+      "answer": "The [October 2026 edition](https://miraitech.city/2026) in Kobe held two summits and a Demo Day. Awards included an Antler Residency Award, a Meet the Drapers Award, a Vitalist Bay Award and a Japan Landing Award from GlobalDeal."
+    },
+    {
+      "question": "Does Mirai Tech City work with local institutions?",
+      "answer": "The organizers say they work with Kobe University. The first edition also held summit sessions at a Kobe University convention hall on Port Island."
+    },
+    {
+      "question": "Have past participants shared their experience?",
+      "answer": "Yes. Founder Max Koko [shared an account of Mirai Tech City](https://miraitech.city/blog/probabilistic-biology), including a Demo Day prize and a visit to the lab of Nobel laureate Shinya Yamanaka."
+    }
+  ]
+}

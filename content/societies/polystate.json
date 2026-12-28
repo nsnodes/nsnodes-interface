@@ -1,0 +1,116 @@
+{
+  "overview": [
+    {
+      "title": "What is Polystate?",
+      "text": "Polystate is an online platform from Amagi Labs that helps founders, remote workers and nomads compare and arrange residency, company and banking setups.",
+      "sources": [
+        "https://polystate.io/",
+        "https://polystate.io/about",
+        "https://polystate.io/terms-of-service"
+      ]
+    },
+    {
+      "title": "Is Polystate a residential community?",
+      "text": "No. Polystate is an online platform, and no campus or housing is described on its site. It calls itself an operating system for sovereign individuals and says it is not a relocation agency. It combines software tools with paid services delivered alongside vetted partners.\n\nNetwork states and popup cities are part of its audience, and it publishes a [directory of free city projects](https://polystate.io/directory).",
+      "sources": [
+        "https://polystate.io/about",
+        "https://polystate.io/",
+        "https://polystate.io/directory"
+      ]
+    },
+    {
+      "title": "Who uses Polystate?",
+      "text": "The platform is aimed at digital nomads, international founders, remote workers, Web3 users and members of network state communities. Accounts are limited to people aged 18 or older.",
+      "sources": [
+        "https://polystate.io/",
+        "https://polystate.io/terms-of-service"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Polystate was started by David Stancel, who previously co-founded FUMBI, Cork and Amagi Labs. In a [March 2026 essay](https://davidstancel.substack.com/p/why-im-building-polystate-call-for), Stancel wrote that, after years of arranging residency, banking and company setups personally, friends kept asking the same questions.\n\nStancel first presented the project on stage at Network School in Malaysia and then called for the first 1,000 users to test it.\n\nBy July 2026, Stancel [reported](https://davidstancel.substack.com/p/network-states-meet-the-investment) a few hundred users following a soft launch about three months earlier.",
+    "milestones": [
+      {
+        "label": "First public presentation",
+        "detail": "On stage at Network School, early 2026"
+      },
+      {
+        "label": "March 2026",
+        "detail": "Call for the first 1,000 users"
+      },
+      {
+        "label": "Spring 2026",
+        "detail": "Soft launch"
+      },
+      {
+        "label": "July 2026",
+        "detail": "A few hundred users reported by the founder"
+      }
+    ],
+    "sources": [
+      "https://polystate.io/about",
+      "https://davidstancel.substack.com/p/why-im-building-polystate-call-for",
+      "https://davidstancel.substack.com/p/network-states-meet-the-investment"
+    ]
+  },
+  "location": "Polystate is an online platform rather than a physical campus or zone. It is operated by Amagi Labs LLC, a Wyoming limited liability company, and the site says it was built at Network School.\n\nIts services cover jurisdictions including Paraguay, [Próspera on Roatán in Honduras](https://polystate.io/prospera), Wyoming, Portugal and Georgia. Using Polystate does not by itself require moving anywhere, but individual residency programs have their own presence rules.",
+  "duration": "Polystate has no cohort, term or minimum stay of its own. Timelines depend on the service ordered.\n\nThe [Paraguay residency page](https://polystate.io/paraguay) describes a 3-day initial trip, about 90 days of temporary residency processing, and an application for permanent residency in months 21 to 24. The [Próspera tax residency program](https://polystate.io/prospera) is billed yearly and asks for one 7-day visit within 12 months of signing up.",
+  "pricing": "Creating a Polystate account is free, and so is the Sovereign Stack Audit. Services are priced separately in USD.\n\n[Paraguay](https://polystate.io/paraguay): temporary residence with cédula is $3,499 and permanent residence is a further $3,499. The Paraguay page states government fees are included, but the [terms of service](https://polystate.io/terms-of-service) make third-party and government fees the client's responsibility, so confirm what your order covers. Paraguay tax filing is listed at $40 per month.\n\n[Próspera tax residency](https://polystate.io/prospera): Layer One is $5,000 per year, paid as a minimum advance on a 5% personal income tax. Layer Pro is $8,000 per year and adds a lease, utility bills and bank introductions.\n\nA [Wyoming US LLC](https://polystate.io/company/usllc) is $850 one time, including the first year of registered agent service and an EIN. Prices can change, so confirm them before paying.",
+  "amenities": [
+    "Free account with access to Polystate's digital tools",
+    "Sovereign Stack Audit: 24 questions, about five minutes",
+    "Passport Power Index covering 199 passports",
+    "Comparison table of residency programs",
+    "Directory of free city projects",
+    "Mobility Report 2026",
+    "Ask Noma AI assistant",
+    "MCP server that lets AI agents query immigration and tax tools"
+  ],
+  "howToEnter": {
+    "text": "There is no application, cohort or selection step described. Anyone aged 18 or older can [create a free account](https://polystate.io/auth?tab=register).\n\nYou can start with the [Sovereign Stack Audit](https://audit.polystate.io) or [book a 20-minute call](https://cal.com/polystate/20min), then order individual services. A Polystate account does not grant residency or citizenship anywhere. Those decisions rest with the relevant authorities.",
+    "linkText": "Create a free account",
+    "linkUrl": "https://polystate.io/auth?tab=register"
+  },
+  "faqs": [
+    {
+      "question": "What is Polystate?",
+      "answer": "Polystate is an online platform for comparing and arranging residency, company formation and banking across several jurisdictions. It is operated by Amagi Labs LLC."
+    },
+    {
+      "question": "Is Polystate a network state or a place I can live?",
+      "answer": "No. Polystate is a software and services platform. It lists [network state societies and events](https://polystate.io/network-states) that are run by other organizations."
+    },
+    {
+      "question": "Who founded Polystate?",
+      "answer": "David Stancel founded Polystate. Stancel's [founder bio](https://polystate.io/about) says they have worked in crypto since 2012 and co-founded FUMBI, Cork and Amagi Labs."
+    },
+    {
+      "question": "Is Polystate free to use?",
+      "answer": "Creating an account and using the digital tools is free. Residency, company formation and tax services are paid, and prices are listed per service on the site."
+    },
+    {
+      "question": "How much does Paraguay residency cost through Polystate?",
+      "answer": "The [Paraguay page](https://polystate.io/paraguay) lists temporary residence with cédula at $3,499 and permanent residence at $3,499, and states that government fees are included. The [terms of service](https://polystate.io/terms-of-service) say third-party and government fees are the client's responsibility, so confirm what your order covers."
+    },
+    {
+      "question": "What is the Próspera tax residency program?",
+      "answer": "It is a yearly program offered through Polystate's [Próspera page](https://polystate.io/prospera), starting at $5,000 per year. Polystate notes that its legal standing is disputed: Próspera and the Honduran state are in an unresolved international arbitration, and the program can be changed or ended at any time."
+    },
+    {
+      "question": "Is Polystate a law firm or tax advisor?",
+      "answer": "No. The [terms of service](https://polystate.io/terms-of-service) state that Polystate is not a law firm, tax advisor or financial advisory service."
+    },
+    {
+      "question": "How can I pay for Polystate services?",
+      "answer": "The [terms of service](https://polystate.io/terms-of-service) list card, bank wire and cryptocurrency as payment options."
+    },
+    {
+      "question": "Does Polystate offer discounts to network state residents?",
+      "answer": "Polystate offers partner discounts to residents of some communities, and the percentage and eligible services vary. Popup city organizers can read about the [partner program](https://polystate.io/for-networkstates), which lists 5% off services for residents by default."
+    },
+    {
+      "question": "Can AI agents use Polystate?",
+      "answer": "Yes. Polystate publishes an MCP server and a service catalog on its [page for AI agents](https://polystate.io/for-ai-agents)."
+    }
+  ]
+}

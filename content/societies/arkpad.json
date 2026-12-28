@@ -1,0 +1,127 @@
+{
+  "overview": [
+    {
+      "title": "What is ArkPad?",
+      "text": "ArkPad is a seasteading company in the Philippines building floating platforms and the floating Reef Resort off Samal Island, near Davao City.",
+      "sources": [
+        "https://arkpad.co/",
+        "https://arkpad.co/blog/reef-resort-is-open"
+      ]
+    },
+    {
+      "title": "Who joins ArkPad?",
+      "text": "ArkPad is not a residency or cohort program. People take part by visiting the [Reef Resort](https://samal.reefresort.co/) for a day, booking an overnight stay, or buying a share of a floating unit.\n\nThe company also offers its [seastead and boat design work](https://arkpad.co/services) and has invited investment partners for a longer-term floating city concept.",
+      "sources": [
+        "https://samal.reefresort.co/",
+        "https://arkpad.co/services",
+        "https://arkpad.co/technology/floating-city"
+      ]
+    },
+    {
+      "title": "What does ArkPad build?",
+      "text": "The main platform is the [ArkPad-D](https://arkpad.co/technology/arkpad-d), a floating unit designed with a counterweighted design and solar power. The company also develops the Hexafarm, a floating polyculture fish cage.\n\nThe Reef Resort uses [Glamphouse](https://arkpad.co/technology/glamphouse) units on a working aquaculture farm. ArkPad states that the resort is a separate legal entity from ArkPad.",
+      "sources": [
+        "https://arkpad.co/",
+        "https://arkpad.co/technology/arkpad-d",
+        "https://arkpad.co/technology/glamphouse"
+      ]
+    }
+  ],
+  "history": {
+    "text": "ArkPad grew out of the Arktide seasteading venture. Founder Mitchell Suchner joined Arktide in 2021 and set ArkPad up as its own company in 2022, according to the [Free Cities Foundation](https://free-cities.org/projects/arkpad).\n\nA prototype platform launched at Nabas, Aklan, in September 2024. The Seasteading Institute reported in 2025 that it had [come through two storms](https://www.seasteading.org/new-year-of-real-seasteads/) since launch.\n\nThe [Reef Resort opened to guests](https://arkpad.co/blog/reef-resort-is-open) off Kaputian, Samal Island, in September 2025. By December 2025 a second location near Próspera on [Roatán, Honduras](https://www.seasteading.org/reef-resort-floating-real-estate/) had been announced.",
+    "milestones": [
+      {
+        "label": "Company formed",
+        "detail": "Split from Arktide in 2022"
+      },
+      {
+        "label": "Prototype launch",
+        "detail": "Nabas, Aklan | September 2024"
+      },
+      {
+        "label": "Reef Resort opens",
+        "detail": "Samal Island | September 2025"
+      },
+      {
+        "label": "Innovation Award",
+        "detail": "Free Cities Conference, Prague | 2025"
+      },
+      {
+        "label": "Second site announced",
+        "detail": "Roatán, Honduras | December 2025"
+      }
+    ],
+    "sources": [
+      "https://free-cities.org/projects/arkpad",
+      "https://www.seasteading.org/new-year-of-real-seasteads/",
+      "https://www.seasteading.org/reef-resort-floating-real-estate/",
+      "https://arkpad.co/proof",
+      "https://arkpad.co/blog/reef-resort-is-open",
+      "https://arkpad.co/blog/roatan-next"
+    ]
+  },
+  "location": "ArkPad's operating resort floats off Kaputian on Samal Island, near Davao City in the Philippines. Day visitors depart from Kaputian Port and reach the platform by boat.\n\nThe [Reef Resort](https://samal.reefresort.co/) sits on a working fish and lobster farm. A second site has been announced [near Próspera on Roatán, Honduras](https://arkpad.co/technology/prospera), but no construction start has been published.",
+  "duration": "There is no fixed program length or cohort calendar. A [day tour](https://samal.reefresort.co/tour) is a same-day visit with no overnight stay, while [Glamphouse stays](https://samal.reefresort.co/book) are booked by the night.\n\nOwners receive a set number of complimentary stay nights, from 2 to 10 depending on the ownership tier.",
+  "pricing": "Day tour: ₱300 per person regular, from ₱249 on weekdays with a referral. The checkout may show a different weekday total depending on the promotion applied. Overnight Glamphouse rates are per night and vary by date; check the [booking page](https://samal.reefresort.co/book).\n\n[Glamphouse ownership shares](https://samal.reefresort.co/ownership/1): 0.75% ₱26,800, 1.5% ₱49,500, 3% ₱98,000, 6% ₱195,000, 12.5% ₱385,000, 25% ₱754,000, 50% ₱1,500,000, 100% ₱2,900,000. Each tier lists complimentary owner stays, 10% off at the restaurant, seastead access rights and a tradeable NFT certificate.\n\nBuying hardware is a separate product: ArkPad lists the [Glamphouse](https://arkpad.co/technology/glamphouse) from $45,000 and the [ArkPad-D](https://arkpad.co/technology/arkpad-d) from $300,000.",
+  "amenities": [
+    "Floating Glamphouse guest units (290 sq ft)",
+    "Boat transfer included with the day tour",
+    "Swimming above the reef",
+    "Kayaks, paddleboards and water bikes on day visits",
+    "Solar-powered platform",
+    "Working fish and lobster farm on site",
+    "Restaurant, with a 10% discount for owners"
+  ],
+  "howToEnter": {
+    "text": "No application or cohort admission is required to visit. Choose a date for a [day tour](https://samal.reefresort.co/tour) or an overnight [Glamphouse booking](https://samal.reefresort.co/book). Day tour checkout accepts card or crypto.\n\nTo buy a share, pick a [Glamphouse ownership tier](https://samal.reefresort.co/ownership/1). The resort says buyers complete KYC verification. For platform purchases or design work, email sales@arkpad.co.",
+    "linkText": "book a stay",
+    "linkUrl": "https://samal.reefresort.co/book"
+  },
+  "discount": {
+    "text": "The Reef Resort day tour advertises a group offer: book 5 guests and get 1 free.",
+    "linkText": "book a day tour",
+    "linkUrl": "https://samal.reefresort.co/tour"
+  },
+  "faqs": [
+    {
+      "question": "What is ArkPad?",
+      "answer": "ArkPad is a Philippines-based seasteading company that designs floating platforms and aims to bring floating cities into reality. [Learn more about the company](https://arkpad.co/company)."
+    },
+    {
+      "question": "Who founded ArkPad?",
+      "answer": "Mitchell Suchner is the founder and CEO. The [company page](https://arkpad.co/company) also lists naval architects Lyndon Peritez and Russel Arnejo, and cadet engineers Concepcion Paulin, Nikko Carmelito Satuita and Ildefonso Tapis."
+    },
+    {
+      "question": "Is the ArkPad Reef Resort open?",
+      "answer": "The resort opened to guests in September 2025 off Samal Island, and its [booking page](https://samal.reefresort.co/book) lists Glamphouse stays."
+    },
+    {
+      "question": "Can I visit ArkPad's Reef Resort without staying overnight?",
+      "answer": "Yes. The [day tour](https://samal.reefresort.co/tour) leaves from Kaputian Port and is a day visit only. The regular price is ₱300 per person, with a lower weekday price for referrals."
+    },
+    {
+      "question": "How much does it cost to own part of the Reef Resort?",
+      "answer": "Glamphouse ownership tiers start at ₱26,800 for 0.75% and go up to ₱2,900,000 for 100%. See the [current tiers](https://samal.reefresort.co/ownership/1)."
+    },
+    {
+      "question": "Does ownership guarantee income?",
+      "answer": "No income figure should be assumed. The resort advertises revenue sharing, but ArkPad's [own explainer](https://arkpad.co/blog/owning-one-percent) says the legal instrument behind ownership has not been published. Ask for the terms before buying."
+    },
+    {
+      "question": "Can I buy an ArkPad unit at the Reef Resort?",
+      "answer": "The resort lists ownership of its two ArkPad units as sold out. To buy a platform of your own, ArkPad lists the [ArkPad-D](https://arkpad.co/technology/arkpad-d) from $300,000."
+    },
+    {
+      "question": "Can I pay with crypto?",
+      "answer": "Yes. The resort accepts cryptocurrency as well as traditional payment methods for day tours and [ownership purchases](https://samal.reefresort.co/ownership/1)."
+    },
+    {
+      "question": "Has ArkPad's platform been tested in storms?",
+      "answer": "The Seasteading Institute reported in 2025 that the prototype had [survived two storms](https://www.seasteading.org/new-year-of-real-seasteads/) after its September 2024 launch. ArkPad also publishes a [storm record](https://arkpad.co/proof) for the local area."
+    },
+    {
+      "question": "Where is ArkPad's next location?",
+      "answer": "ArkPad has announced a second Reef Resort near Próspera on [Roatán, Honduras](https://arkpad.co/blog/roatan-next). Construction was targeted for Q2 2026, and no construction start has been published. Check its status before buying a presale share."
+    }
+  ]
+}
