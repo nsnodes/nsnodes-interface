@@ -1,0 +1,117 @@
+{
+  "overview": [
+    {
+      "title": "What is Founder Haus?",
+      "text": "Founder Haus is an invite-only community of founders building healthy businesses, based at a clubhouse in Jurerê Internacional, Florianópolis, Brazil.",
+      "sources": [
+        "https://luma.com/founderhaus",
+        "https://foundervillage.xyz/news/nasa-openai-spacexsi-clay-islanddao-founder-village-global-map"
+      ]
+    },
+    {
+      "title": "Who joins Founder Haus?",
+      "text": "The community is aimed at startup founders, along with angel and VC investors, mentors and others in the startup ecosystem. Its theme is healthy entrepreneurship: building a company without burning out.\n\nMembership ranges from a plan for founders who visit a few days a year to a [Founder in Residence](https://founderhaus.club/membership) tier with weekday access to the house.",
+      "sources": [
+        "https://www.deolhonailha.com.br/florianopolis/noticias/founders-haus-o-epicentro-do-empreendedorismo-saudavel-em-jurere/",
+        "https://founderhaus.club/membership"
+      ]
+    },
+    {
+      "title": "Founder Haus and Founder Village",
+      "text": "Founder Haus is the first asset of [Founder Village](https://foundervillage.xyz/about), a wider project that aims to turn a neighborhood in the north of the island into a village for founders, with housing, coworking, events and a shared calendar.",
+      "sources": [
+        "https://foundervillage.xyz/about",
+        "https://www.deolhonailha.com.br/florianopolis/noticias/podcast-gringo-morar-florianopolis-paloma-lecheta-founder-haus/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Founder Haus was co-founded by Paloma Lecheta and Nima Kaz. The idea started in 2018 as an early initiative at Praia Mole, and the couple hosted founders and investors at their home in Jurerê. Guests' nickname for the place, the \"founders' house\", gave the project its name.\n\nFounder Haus [launched in Jurerê in August 2023](https://www.nsctotal.com.br/colunista/estela-benetti/founder-haus-e-lancada-em-jurere-in_-para-incluir-o-bairro-no-setor-de-inovacao-global), with support from Grupo Habitasul. By November 2026 the community reported more than 420 in-person events, 4,300 visitors and 50 Founders in Residence.\n\nIn November 2026 the community announced it had [made a down payment on its current clubhouse](https://foundervillage.xyz/news/nasa-openai-spacexsi-clay-islanddao-founder-village-global-map), a former party house it had rented for about two years. It is running a campaign called Founder Haus Forever to complete the purchase.",
+    "milestones": [
+      {
+        "label": "2018",
+        "detail": "Early version of the idea at Praia Mole"
+      },
+      {
+        "label": "August 2023",
+        "detail": "Founder Haus launches in Jurerê Internacional"
+      },
+      {
+        "label": "November 2026",
+        "detail": "420+ events and 4,300+ visitors reported since 2023"
+      },
+      {
+        "label": "November 2026",
+        "detail": "Down payment on the clubhouse property announced"
+      }
+    ],
+    "sources": [
+      "https://www.deolhonailha.com.br/florianopolis/noticias/founders-haus-o-epicentro-do-empreendedorismo-saudavel-em-jurere/",
+      "https://www.deolhonailha.com.br/florianopolis/noticias/podcast-gringo-morar-florianopolis-paloma-lecheta-founder-haus/",
+      "https://www.nsctotal.com.br/colunista/estela-benetti/founder-haus-e-lancada-em-jurere-in_-para-incluir-o-bairro-no-setor-de-inovacao-global",
+      "https://www.deolhonailha.com.br/florianopolis/noticias/founder-village-jurere-entrada-sede/",
+      "https://foundervillage.xyz/news/nasa-openai-spacexsi-clay-islanddao-founder-village-global-map"
+    ]
+  },
+  "location": "Founder Haus is at Av. dos Merlins, 156, in Jurerê Internacional, a neighborhood in the north of Florianópolis, the island capital of Santa Catarina in southern Brazil.\n\nThe house works as a founders' club for events and programs. The Founder in Residence tier also includes Beach Club access.",
+  "duration": "Membership is annual, billed per year, and there is no fixed cohort length. A Nomadic Founder gets up to 10 in-person weekdays a year in Jurerê, while a Founder in Residence gets weekday access year-round. A [Day Pass](https://luma.com/founderhaus) covers a single visit.",
+  "pricing": "Prices are in US dollars, as listed on the [Founder Haus Luma page](https://luma.com/founderhaus) and [membership page](https://founderhaus.club/membership). All require approval.\n\nDay Pass: $42 for one weekday at the club, 9am to 6pm (holidays excluded), including events held that day.\n\nNomadic Founder: $420 per year, with up to 10 in-person weekdays in Jurerê (then $42 per extra day), one night of accommodation and weekly online events.\n\nFounder in Residence: $1,420 per year, with weekday access to the Haus and Beach Club, community events and 3 nights of accommodation per year.",
+  "amenities": [
+    "Weekday access to the clubhouse, 9am to 6pm (Founder in Residence)",
+    "Private workspaces and meeting rooms (Founder in Residence)",
+    "Beach Club access in Jurerê (Founder in Residence)",
+    "Wellness facilities (Founder in Residence)",
+    "Community events, held weekly (Founder in Residence)",
+    "Weekly advisory and mastermind sessions (Founder in Residence)",
+    "Investor and business introductions (Founder in Residence)",
+    "Private member directory (Founder in Residence)",
+    "3 guest passes per month (Founder in Residence)",
+    "3 nights of accommodation per year (Founder in Residence)",
+    "Up to 10 in-person weekdays per year (Nomadic Founder)",
+    "1 night of accommodation per year (Nomadic Founder)",
+    "Weekly online community events (Nomadic Founder)"
+  ],
+  "howToEnter": {
+    "text": "Entry is by invitation. There are two ways in: attend an open event listed on the [Founder Haus Luma calendar](https://luma.com/founderhaus), or be referred by a current member. Membership tiers and the Day Pass are requested through the same page and require approval.",
+    "linkText": "see the Luma calendar",
+    "linkUrl": "https://luma.com/founderhaus"
+  },
+  "faqs": [
+    {
+      "question": "What is Founder Haus?",
+      "answer": "Founder Haus is an invite-only founders' community with a clubhouse in Jurerê Internacional, Florianópolis. The community launched in August 2023 and focuses on healthy entrepreneurship."
+    },
+    {
+      "question": "How do I join Founder Haus?",
+      "answer": "Attend an open event from the [Luma calendar](https://luma.com/founderhaus) or get referred by a member."
+    },
+    {
+      "question": "How much does Founder Haus cost?",
+      "answer": "A Day Pass is US$42, Nomadic Founder is US$420 per year and Founder in Residence is US$1,420 per year. Current terms are on the [membership page](https://founderhaus.club/membership)."
+    },
+    {
+      "question": "Is accommodation included at Founder Haus?",
+      "answer": "Only a limited number of nights. The annual plans include one night (Nomadic Founder) or three nights (Founder in Residence) per year, so plan to arrange your own housing for longer stays."
+    },
+    {
+      "question": "Can I visit Founder Haus for a single day?",
+      "answer": "Yes, with approval. The [Day Pass](https://luma.com/founderhaus) gives club access from 9am to 6pm, Monday to Friday except holidays, plus any events that day."
+    },
+    {
+      "question": "What kind of events does Founder Haus run?",
+      "answer": "[Founder Fridays](https://luma.com/a7uxjnbg) is a founders-only session held on the first Friday of each month, in Portuguese. The house has also run breakfast and investor brunch gatherings, and in November 2026 it hosted a NASA Space Apps hackathon."
+    },
+    {
+      "question": "Who founded Founder Haus?",
+      "answer": "Paloma Lecheta and Nima Kaz co-founded Founder Haus."
+    },
+    {
+      "question": "What is the difference between Founder Haus and Founder Village?",
+      "answer": "Founder Haus is the community and clubhouse. [Founder Village](https://foundervillage.xyz/about) is the broader plan to build a founders' neighborhood around it, with Founder Haus as its first asset."
+    },
+    {
+      "question": "What does it cost to live in Florianópolis while attending?",
+      "answer": "Living costs are separate from membership. In a December 2026 interview, co-founder Paloma Lecheta estimated about US$2,000 a month for one person and from US$5,000 for a couple with children."
+    }
+  ]
+}

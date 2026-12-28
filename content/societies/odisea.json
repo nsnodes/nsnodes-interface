@@ -1,0 +1,124 @@
+{
+  "overview": [
+    {
+      "title": "What is Odisea?",
+      "text": "Odisea is a frontier technology innovation lab in Latin America, bringing together research, education, acceleration and capital for the region.",
+      "sources": [
+        "https://www.odisea.xyz/"
+      ]
+    },
+    {
+      "title": "Who joins Odisea?",
+      "text": "Odisea's programs are aimed at developers and founders. [NÚCLEO](https://nucleo.odisea.xyz/) is its online builder academy, taught in Spanish, and [Acelera](https://words.odisea.xyz/acelera) was announced as an accelerator for crypto and AI founders focused on Latin America.\n\nOdisea uses the motto latam/acc.",
+      "sources": [
+        "https://nucleo.odisea.xyz/",
+        "https://words.odisea.xyz/acelera",
+        "https://words.odisea.xyz/latamacc-odisea-newsletter01-1"
+      ]
+    },
+    {
+      "title": "What Odisea works on",
+      "text": "The lab publishes research, runs developer education and startup programs, and works with technology partners on their expansion into Latin America. Its [homepage](https://www.odisea.xyz/) lists partners including Base, Uniswap, Circle, Stellar, Mantle and Protocol Labs.\n\nOdisea's build activities include accelerator investments, co-investment vehicles, direct product development and strategic capital deployment.",
+      "sources": [
+        "https://www.odisea.xyz/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Odisea operates as Odisea Labs, founded by Cush, who is described as an [Ethereum Foundation Next Billion Fellow](https://words.odisea.xyz/ai-risks-ethereum). In February 2024 the lab published [research on Latin America's crypto builder ecosystem](https://words.odisea.xyz/scaling-latam-crypto) that drew on interviews with more than 100 early-stage builders.\n\nIn 2025 Odisea announced the NÚCLEO builder academy, a research project on AI risks in Latin America, the Acelera accelerator and a Stellar developer bootcamp.\n\nOdisea also reports that it supported Uniswap's first major expansion into Latin America and ran Base's go-to-market strategy for the region.",
+    "milestones": [
+      {
+        "label": "Builder ecosystem research",
+        "detail": "Published February 2024, 100+ builders interviewed"
+      },
+      {
+        "label": "NÚCLEO announced",
+        "detail": "February 2025, developer academy created with Mantle"
+      },
+      {
+        "label": "AI risks research",
+        "detail": "July 2025, project announced with a $55,000 grant"
+      },
+      {
+        "label": "Acelera announced",
+        "detail": "September 2025, 6-week equity-free accelerator"
+      },
+      {
+        "label": "Stellar + Rust bootcamp",
+        "detail": "October 2025, 2-week program announcement"
+      }
+    ],
+    "sources": [
+      "https://words.odisea.xyz/ai-risks-ethereum",
+      "https://words.odisea.xyz/scaling-latam-crypto",
+      "https://words.odisea.xyz/nucleo",
+      "https://words.odisea.xyz/acelera",
+      "https://words.odisea.xyz/de-0-a-dapp-con-stellar-rust",
+      "https://www.odisea.xyz/"
+    ]
+  },
+  "location": "Odisea is focused on Latin America and does not list a residential campus or a single physical site on its website. Its education and accelerator programs are described as mainly online: NÚCLEO is described as fully online, and the 2025 Acelera cohort was announced as fully remote.\n\nOdisea says its work with Uniswap covered Colombia, Brazil, Argentina and Mexico. Its [AI risks research](https://words.odisea.xyz/ai-risks-ethereum) planned country studies in those four countries and Chile.",
+  "duration": "There is no fixed length of stay, since Odisea runs time-limited programs and not a residency. [NÚCLEO](https://words.odisea.xyz/nucleo) was announced as a 10-week intensive course, the [2025 Acelera cohort](https://words.odisea.xyz/acelera) was scheduled for six weeks from October 6 to November 21, 2025, and the Stellar + Rust bootcamp was announced as a two-week program.\n\nDates for new cohorts were not found as of this update.",
+  "amenities": [
+    "Online developer courses through NÚCLEO",
+    "Live sessions and office hours in NÚCLEO (2025 announcement)",
+    "AI tutor listed as a NÚCLEO feature",
+    "Weekly workshops and mentors in Acelera (2025 cohort)",
+    "Technical code reviews and MVP support in Acelera (2025 cohort)",
+    "Regulatory support in Acelera (2025 cohort)",
+    "Milestone-based grants announced for Acelera (2025 cohort)",
+    "Demo Day investor access announced for Acelera (2025 cohort)",
+    "Published research reports on Latin American technology"
+  ],
+  "howToEnter": {
+    "text": "Entry depends on the program. Developers can start with [NÚCLEO](https://nucleo.odisea.xyz/), Odisea's online academy.\n\nAcelera applications for the 2025 cohort closed on September 25, 2025, with selection based on a technical review and two interviews. A newer cohort was not found as of this update. For partnerships or questions, email hola@odisea.xyz.",
+    "linkText": "start learning",
+    "linkUrl": "https://nucleo.odisea.xyz/"
+  },
+  "faqs": [
+    {
+      "question": "What is Odisea?",
+      "answer": "Odisea is a frontier technology innovation lab focused on Latin America. It combines research, education, acceleration and capital. See the [official website](https://www.odisea.xyz/)."
+    },
+    {
+      "question": "Is Odisea a popup city or a residency?",
+      "answer": "Odisea's own website describes it as a frontier technology innovation lab. It does not list a popup city, residency or campus as of this update."
+    },
+    {
+      "question": "Who founded Odisea?",
+      "answer": "Odisea Labs was founded by Cush, who is described as an [Ethereum Foundation Next Billion Fellow](https://words.odisea.xyz/ai-risks-ethereum)."
+    },
+    {
+      "question": "What is Odisea's NÚCLEO program?",
+      "answer": "[NÚCLEO](https://nucleo.odisea.xyz/) is an online Web3 education platform in Spanish. Its [2025 announcement](https://words.odisea.xyz/nucleo) described a 10-week course created with Mantle, covering topics from EVM and smart contracts to layer 2 and zero-knowledge proofs, ending in a buildathon."
+    },
+    {
+      "question": "What is Acelera?",
+      "answer": "Acelera is Odisea's accelerator for AI and crypto founders in Latin America. The [2025 cohort](https://words.odisea.xyz/acelera) was announced as a six-week, equity-free, fully remote program for 8 to 10 founders."
+    },
+    {
+      "question": "Are applications for Acelera open?",
+      "answer": "The 2025 application window ran from September 12 to September 25, 2025 and is closed. A newer cohort was not found as of this update. Questions can go to acelera@odisea.xyz."
+    },
+    {
+      "question": "What other accelerator programs does Odisea run?",
+      "answer": "The [Odisea website](https://www.odisea.xyz/) also lists Ascend, an accelerator for real world asset (RWA) projects, and Base Batches, builder sprints with Coinbase's Base network. It does not give dates for either."
+    },
+    {
+      "question": "How much does it cost to join Odisea?",
+      "answer": "Current pricing is not listed here because no recently dated price was found. Check [NÚCLEO](https://nucleo.odisea.xyz/) or the program announcement for the terms that apply to a given cohort."
+    },
+    {
+      "question": "What research has Odisea published?",
+      "answer": "Its work includes a [Latin American Dynamism report](https://www.odisea.xyz/) and a study of the [Latin American crypto builder ecosystem](https://words.odisea.xyz/scaling-latam-crypto). It has also announced a research project on [AI risks and cryptography](https://words.odisea.xyz/ai-risks-ethereum)."
+    },
+    {
+      "question": "Which countries does Odisea work in?",
+      "answer": "Odisea focuses on Latin America. It reports that its Uniswap expansion work covered Colombia, Brazil, Argentina and Mexico, and its AI risks research also planned a study of Chile."
+    },
+    {
+      "question": "How can I contact Odisea?",
+      "answer": "Email hola@odisea.xyz. Odisea also posts on [X](https://x.com/odisealabs)."
+    }
+  ]
+}

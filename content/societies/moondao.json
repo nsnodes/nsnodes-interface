@@ -1,0 +1,126 @@
+{
+  "overview": [
+    {
+      "title": "What is MoonDAO?",
+      "text": "MoonDAO is an online collective, founded in 2021, whose members fund and govern projects working toward a permanent human presence on the Moon.",
+      "sources": [
+        "https://www.moondao.com/",
+        "https://www.moondao.com/press"
+      ]
+    },
+    {
+      "title": "Who joins MoonDAO?",
+      "text": "MoonDAO reports 272 Citizens in 38 countries. Citizens can propose projects, apply for open roles and submit work to be reviewed for quarterly rewards.\n\nTeams can join too, using the network to list jobs, sell on its marketplace and access funding through its launchpad.",
+      "sources": [
+        "https://www.moondao.com/",
+        "https://www.moondao.com/join",
+        "https://www.moondao.com/docs"
+      ]
+    },
+    {
+      "title": "How MoonDAO is governed",
+      "text": "MoonDAO's [Constitution](https://www.moondao.com/constitution) sets out a Member House, a Senate and an Executive Branch, and states a goal of a self-sustaining, self-governing settlement on the Moon by 2030. The organization is registered as a Marshall Islands DAO LLC.\n\nTreasury spending goes through proposals. Voting uses vMOONEY, which members get by locking the [MOONEY governance token](https://www.moondao.com/mooney), so Citizenship alone does not give voting power.",
+      "sources": [
+        "https://www.moondao.com/constitution",
+        "https://www.moondao.com/press",
+        "https://www.moondao.com/docs",
+        "https://www.moondao.com/join",
+        "https://www.moondao.com/mooney"
+      ]
+    }
+  ],
+  "history": {
+    "text": "MoonDAO was co-founded by Pablo Moncada-Larrotiz at the end of 2021. According to its [press page](https://www.moondao.com/press), it raised more than $8 million in ETH in a single month.\n\nPart of that treasury bought two seats on Blue Origin's New Shepard rocket. The community voted for Coby Cotton of Dude Perfect, who flew in 2022. Dr. Eiman Jahangir won a public sweepstakes and flew on August 29, 2024.\n\nIn March 2025, MoonDAO's Constitution reached the lunar surface aboard Firefly's Blue Ghost lander, carried in a [LifeShip](https://lifeship.com/) payload. In 2026 the community backed a plan to send Frank White [to near space](https://www.moondao.com/updates/frank-white-seat-to-near-space) on a Zephalto stratospheric balloon.",
+    "milestones": [
+      {
+        "label": "Founded",
+        "detail": "Late 2021 | more than $8M raised in ETH in one month"
+      },
+      {
+        "label": "First astronaut",
+        "detail": "Coby Cotton | Blue Origin NS-22 | August 2022"
+      },
+      {
+        "label": "Second astronaut",
+        "detail": "Dr. Eiman Jahangir | Blue Origin NS-26 | August 29, 2024"
+      },
+      {
+        "label": "On the Moon",
+        "detail": "Constitution landed aboard Firefly's Blue Ghost | March 2025"
+      },
+      {
+        "label": "Near-space capsule",
+        "detail": "Zephalto balloon capsule secured | November 2026"
+      }
+    ],
+    "sources": [
+      "https://www.moondao.com/press",
+      "https://www.moondao.com/",
+      "https://lifeship.com/",
+      "https://www.moondao.com/updates/frank-white-seat-to-near-space"
+    ]
+  },
+  "location": "MoonDAO is a global, online community with Citizens in 38 countries. Its website does not describe a residential campus, and joining does not require moving anywhere.\n\nParticipation happens through the MoonDAO website, Discord and a [weekly Town Hall](https://www.moondao.com/townhall) streamed on Thursdays. Legally, it is a Marshall Islands DAO LLC. Citizenship is not yet available in the European Union or the United Kingdom.",
+  "duration": "Citizenship lasts 12 months and does not renew by itself. Members renew manually.\n\nProject funding runs on a quarterly cycle, and the Town Hall is held weekly on Thursdays at 2 PM Central, with holiday breaks.",
+  "pricing": "A year of MoonDAO Citizenship costs [0.036 ETH on Arbitrum](https://www.moondao.com/docs/Network/How-to-Become-a-Citizen), which the site shows as about $56 to $57. Of that, 0.027 ETH pays for membership and 0.009 ETH buys MOONEY. The dollar price moves with the price of ETH, and network or payment fees may apply.\n\nA year as a Team costs [0.36 ETH](https://www.moondao.com/docs/Network/NetworkFAQ), about $567. See [current pricing](https://www.moondao.com/join). Fees are non-refundable unless MoonDAO's [terms](https://www.moondao.com/terms-of-service) or an owner agreement say otherwise.",
+  "amenities": [
+    "Submit project proposals for quarterly funding",
+    "Submit contributions for quarterly rewards review",
+    "Apply for open roles and see application details when teams are hiring",
+    "Eligibility to compete for the seat beside Frank White (other requirements apply)",
+    "$100 off spaceflight training",
+    "Apply for training when it is available",
+    "MOONEY governance token included in the Citizenship fee"
+  ],
+  "howToEnter": {
+    "text": "[Sign up as a Citizen](https://www.moondao.com/citizen) with email, Google or a crypto wallet. Signing in with email creates a wallet for you. You can pay by card where supported, or with ETH on Arbitrum. The [step-by-step guide](https://www.moondao.com/docs/Network/How-to-Become-a-Citizen) covers the card and ETH routes.\n\nMoonDAO's site is not intended for people under 18. Citizenship is not yet available in the European Union or the United Kingdom. After joining, the suggested next steps are to say hello at Town Hall, submit work or pitch a project.",
+    "linkText": "Become a Citizen",
+    "linkUrl": "https://www.moondao.com/citizen"
+  },
+  "faqs": [
+    {
+      "question": "What does MoonDAO do?",
+      "answer": "MoonDAO funds and coordinates space projects with the aim of a permanent human presence on the Moon. It has funded more than 100 projects and sent two people to space."
+    },
+    {
+      "question": "How much does MoonDAO Citizenship cost?",
+      "answer": "A year costs 0.036 ETH, shown on the site as about $56 to $57. It does not renew automatically. A year as a Team costs 0.36 ETH, about $567. See [current pricing](https://www.moondao.com/join)."
+    },
+    {
+      "question": "Does MoonDAO Citizenship include a spaceflight?",
+      "answer": "No. Citizenship does not include a flight. MoonDAO's two astronauts so far were chosen through a community vote and a public sweepstakes."
+    },
+    {
+      "question": "How can I compete for the MoonDAO seat beside Frank White?",
+      "answer": "Entrants must be a Citizen, at least 18, never have been to space, hold a valid passport and meet Zephalto's health requirements. Selection runs over four rounds: community backing, an essay, astronaut review and a DAO vote. Frank White and Executive Branch members cannot enter. Backing the mission with $100 or more includes a year of Citizenship, and existing Citizens can enter without contributing. No flight date has been announced. Read the [mission update](https://www.moondao.com/updates/frank-white-seat-to-near-space)."
+    },
+    {
+      "question": "Does the MoonDAO Frank White flight go to space?",
+      "answer": "No. It is planned as a pressurized capsule carried by a Zephalto stratospheric balloon to about 25 km, which is near space, not outer space."
+    },
+    {
+      "question": "How does MoonDAO project funding work?",
+      "answer": "Proposals are reviewed by the Senate, pitched at Town Hall and then voted on by members. For Q1 2027, MoonDAO lists $10,000 in funding, up to $2,500 per project, with pitches due January 14, 2027 and a member vote on January 21. See the [project rules](https://www.moondao.com/docs/Projects/Project-System)."
+    },
+    {
+      "question": "Does Citizenship give me a vote in MoonDAO?",
+      "answer": "Not on its own. Voting power requires locked MOONEY, known as vMOONEY, and is calculated as the square root of your vMOONEY balance. Tokens can be locked for between one week and four years."
+    },
+    {
+      "question": "Is MOONEY an investment?",
+      "answer": "MoonDAO describes MOONEY as a governance token and states there is no expectation of profit with it. The [token page](https://www.moondao.com/mooney) lists its supply and contract addresses."
+    },
+    {
+      "question": "Who runs MoonDAO?",
+      "answer": "The [team page](https://www.moondao.com/docs/About/Team) lists an Executive Branch of Pablo (Founder and Executive Lead), Ryan (Executive Lead), Mitchie (Operations Lead), Colin (Dev Lead) and Jade. Members govern through the Member House and Senate."
+    },
+    {
+      "question": "Can I join MoonDAO from the EU or UK?",
+      "answer": "Not yet. MoonDAO states that Citizenship is not yet available in the European Union or the United Kingdom."
+    },
+    {
+      "question": "Do I need to own crypto before joining?",
+      "answer": "No. Signing in with email creates a wallet, and card payment is available where supported. The [joining guide](https://www.moondao.com/docs/Network/How-to-Become-a-Citizen) explains the options by country."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "overview": [
+    {
+      "title": "What is Invisible Garden?",
+      "text": "Invisible Garden is a traveling academy for Ethereum developers, run as pop-up residencies of three to six weeks with mentors and open-source work.",
+      "sources": [
+        "https://invisible.garden/",
+        "https://invisible.garden/editions"
+      ]
+    },
+    {
+      "title": "Who joins Invisible Garden?",
+      "text": "Builders apply and a cohort is selected. The first two residencies drew 1,868 applications and brought 125 builders on site, in [Chiang Mai](https://invisible.garden/editions/chiang-mai-2024) and [Buenos Aires](https://invisible.garden/editions/buenos-aires-2025).\n\nMentors teach in person. The [list of mentors and speakers](https://invisible.garden/people) includes people from the Ethereum ecosystem such as Vitalik Buterin and Justin Drake.",
+      "sources": [
+        "https://invisible.garden/",
+        "https://invisible.garden/about",
+        "https://invisible.garden/people",
+        "https://invisible.garden/editions/chiang-mai-2024",
+        "https://invisible.garden/editions/buenos-aires-2025"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Invisible Garden has run pop-up dev cities since 2024. Its name draws on the Invisible College and the idea of Ethereum as an [Infinite Garden](https://invisible.garden/about) that grows without an owner.\n\nThe first edition was a six-week residency in Chiang Mai in 2024. A three-week edition followed in Buenos Aires in 2025, timed around Devconnect.\n\nIn November 2026 it ran [Machine-Checked Devcon Week](https://invisible.garden/machine-checked-devcon), an online hackathon to implement and prove Ethereum's networking layer in Lean 4. A community reunion in India was also scheduled for 27 October to 7 November 2026, overlapping Devcon 8.",
+    "milestones": [
+      {
+        "label": "Chiang Mai 2024",
+        "detail": "830 applications | 80 builders on site | 83 workshops"
+      },
+      {
+        "label": "Buenos Aires 2025",
+        "detail": "1,038 applications | 45 builders on site | 69 workshops"
+      },
+      {
+        "label": "Open-source output",
+        "detail": "Around 60 projects and research outputs across both residencies"
+      },
+      {
+        "label": "November 2026",
+        "detail": "Machine-Checked Devcon Week, an online Lean 4 hackathon"
+      }
+    ],
+    "sources": [
+      "https://invisible.garden/about",
+      "https://invisible.garden/editions",
+      "https://invisible.garden/editions/chiang-mai-2024",
+      "https://invisible.garden/editions/buenos-aires-2025",
+      "https://invisible.garden/machine-checked-devcon"
+    ]
+  },
+  "location": "Invisible Garden is a traveling program with no permanent campus listed. Its residencies have been held in the Nimman district of [Chiang Mai, Thailand](https://invisible.garden/editions/chiang-mai-2024) (2024) and in [Buenos Aires, Argentina](https://invisible.garden/editions/buenos-aires-2025) (2025).\n\nA community reunion in India was listed for late October to early November 2026. No location for a 2027 residency had been announced as of this update.",
+  "duration": "Residencies have lasted three to six weeks. Chiang Mai ran for six weeks, from 30 September to 10 November 2024, and Buenos Aires for three weeks, from 27 October to 16 November 2025.\n\nNo fixed schedule for future cohorts is published. The [editions page](https://invisible.garden/editions) lists what has run.",
+  "amenities": [
+    "Accommodation for selected builders (past editions)",
+    "Co-working space for selected builders (past editions)",
+    "In-person workshops led by mentors",
+    "Bootcamps",
+    "One-to-one mentoring sessions",
+    "Open-source project work",
+    "Demo day and closing ceremony (Buenos Aires 2025)"
+  ],
+  "howToEnter": {
+    "text": "Entry to Invisible Garden residencies has been by application, with a cohort selected from the applicants. No application was open as of this update.\n\nNew calls can be followed through the [announcements channel](https://t.me/invgarannounce) or the community [Discord](https://discord.gg/QXBHHmRHFv).",
+    "linkText": "follow announcements",
+    "linkUrl": "https://t.me/invgarannounce"
+  },
+  "faqs": [
+    {
+      "question": "What is Invisible Garden?",
+      "answer": "Invisible Garden is a traveling academy for Ethereum developers. A cohort of builders spends a few weeks in one place, with mentors who teach in the room. Read more on the [about page](https://invisible.garden/about)."
+    },
+    {
+      "question": "Can I apply to Invisible Garden now?",
+      "answer": "No open application was found as of this update, and a 2027 edition had not been announced. Follow the [announcements channel](https://t.me/invgarannounce) for new calls."
+    },
+    {
+      "question": "How much does Invisible Garden cost?",
+      "answer": "No fee for a future residency is published. Invisible Garden states that previous editions [covered accommodation and co-working](https://invisible.garden/about) for selected builders. It does not say whether meals or travel were covered."
+    },
+    {
+      "question": "Where does Invisible Garden take place?",
+      "answer": "Invisible Garden moves between cities. Residencies were held in Chiang Mai, Thailand in 2024 and Buenos Aires, Argentina in 2025."
+    },
+    {
+      "question": "How selective is Invisible Garden?",
+      "answer": "Chiang Mai 2024 received 830 applications, accepted 160 and had 80 builders on site. Buenos Aires 2025 received 1,038 applications, accepted 379 and had 45 builders on site."
+    },
+    {
+      "question": "What do Invisible Garden builders work on?",
+      "answer": "The [2024 workshops](https://invisible.garden/editions/chiang-mai-2024) ranged from Solidity fundamentals to ZKP compilers and MPC. For 2026, the stated focus was AI, robotics, zero knowledge proofs, post-quantum cryptography and formal verification, with Ethereum as the common ground."
+    },
+    {
+      "question": "Who are the mentors at Invisible Garden?",
+      "answer": "Each of the two residencies had more than 40 mentors. The [mentors and speakers page](https://invisible.garden/people) lists names including Vitalik Buterin, Tomasz K. Stańczak, Alex Stokes and Justin Drake."
+    },
+    {
+      "question": "Is the work open source?",
+      "answer": "Yes. Invisible Garden states that the work is open source and stays open source. The two residencies produced around 60 open-source projects and research outputs."
+    },
+    {
+      "question": "Who has sponsored or partnered with Invisible Garden?",
+      "answer": "Sponsors of past residencies include Polygon, Chainlink, Nethermind, Arbitrum DAO, AltLayer and ZKM. See the [partners page](https://invisible.garden/partners) for the wider list."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "overview": [
+    {
+      "title": "What is ZuBerlin?",
+      "text": "ZuBerlin is a curated co-living residency in Berlin for people who want to work and learn at the frontier of technology. Its 2026 edition ran at Funkhaus.",
+      "sources": [
+        "https://zuberlin.city/",
+        "https://futura.camp/"
+      ]
+    },
+    {
+      "title": "Who joins ZuBerlin?",
+      "text": "The residency brings participants together with researchers, founders and technologists. Its program leans toward blockchain protocol work, cryptography and questions about the future of society.\n\nThe [2026 site](https://futura.camp/) showed Vitalik Buterin, Dankrad Feist, Martin Köppelmann, Balaji Srinivasan and Amir Taaki among \"some of our faces this year\".",
+      "sources": [
+        "https://zuberlin.city/",
+        "https://futura.camp/"
+      ]
+    },
+    {
+      "title": "ZuBerlin, Futura Camp and Futura Garden",
+      "text": "The 2026 edition appeared under more than one name. The [ZuBerlin site](https://zuberlin.city/) titled it \"ZuBerlin 2026 - Futura Garden\", while the program site called it [Futura Camp 2026 x ZuBerlin](https://futura.camp/).",
+      "sources": [
+        "https://zuberlin.city/",
+        "https://futura.camp/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "ZuBerlin started in 2024 as a residency in Berlin connected to the Zuzalu popup-village scene. The first edition took place in June 2024, and the organizers published a [2024 recap](https://x.com/ZuBerlinCity/status/1815890236888498618).\n\nA second edition followed in June 2025, during Berlin Blockchain Week.\n\nIn 2026 the residency ran as [Futura Camp x ZuBerlin](https://futura.camp/), a temporary village at [Funkhaus](https://www.funkhaus-berlin.net/). No later edition had been announced on the pages reviewed for this update.",
+    "milestones": [
+      {
+        "label": "First Edition",
+        "detail": "June 2024 | two-week residency in Berlin"
+      },
+      {
+        "label": "Second Edition",
+        "detail": "June 2025 | during Berlin Blockchain Week"
+      },
+      {
+        "label": "Futura Camp x ZuBerlin",
+        "detail": "June 13-22, 2026 | Funkhaus Berlin"
+      }
+    ],
+    "sources": [
+      "https://zuberlin.city/",
+      "https://futura.camp/",
+      "https://flower.ai/events/zu-berlin-2024/",
+      "https://ns.com/dashboard/zuberlin"
+    ]
+  },
+  "location": "ZuBerlin is based in Berlin, Germany, and its 2026 edition was held at [Funkhaus Berlin](https://www.funkhaus-berlin.net/), Nalepastr. 18, 12459 Berlin.\n\nThe organizers set up the site as a temporary village with artistic lighting, and combined their own programming with other events at Funkhaus. A venue for a future edition has not been announced.",
+  "duration": "The 2026 edition ran for 10 days, June 13-22. The first edition in June 2024 was a two-week residency.\n\nNo dates for a 2027 edition had been announced as of this update.",
+  "amenities": [
+    "Co-living residency alongside other participants",
+    "Curated program on protocols, cryptography, MEV and future society",
+    "Time with researchers, founders and technologists",
+    "Working, research and personal time built into the residency",
+    "Temporary village setting at Funkhaus (2026 edition)",
+    "Access to programming linked with other Funkhaus events (2026 edition)"
+  ],
+  "howToEnter": {
+    "text": "ZuBerlin is a curated residency, and the 2026 edition took applications through the \"Apply now\" button on the [Futura Camp site](https://futura.camp/). That edition has ended, and no next application round has been announced.\n\nFor updates, follow [ZuBerlin on X](https://x.com/ZuBerlinCity) or follow [Futura on Telegram](https://t.me/futuragarden).",
+    "linkText": "Futura Camp site",
+    "linkUrl": "https://futura.camp/"
+  },
+  "faqs": [
+    {
+      "question": "What is ZuBerlin?",
+      "answer": "ZuBerlin is a curated co-living residency in Berlin focused on working and learning at the frontier of technology. See the [official site](https://zuberlin.city/)."
+    },
+    {
+      "question": "Is ZuBerlin the same as Futura Camp?",
+      "answer": "The 2026 edition was presented as [Futura Camp 2026 x ZuBerlin](https://futura.camp/). The ZuBerlin site also used the name Futura Garden for it."
+    },
+    {
+      "question": "When and where was ZuBerlin 2026?",
+      "answer": "It ran June 13-22, 2026 at [Funkhaus Berlin](https://www.funkhaus-berlin.net/)."
+    },
+    {
+      "question": "Is there a ZuBerlin 2027?",
+      "answer": "A 2027 edition had not been announced as of this update. Follow [ZuBerlin on X](https://x.com/ZuBerlinCity) for news."
+    },
+    {
+      "question": "What topics does ZuBerlin cover?",
+      "answer": "The 2026 tracks were decentralized systems and protocol architecture, L2 interoperability, cryptography and privacy, MEV, PBS and cryptoeconomics, data analytics and transparency, future society, and immersive experiences and human connection."
+    },
+    {
+      "question": "How do I apply to ZuBerlin?",
+      "answer": "Applications for 2026 were linked from the [Futura Camp site](https://futura.camp/). No new application round has been announced, so check there or email team@futura.camp."
+    },
+    {
+      "question": "How much does it cost to attend?",
+      "answer": "The official pages reviewed for this update did not publish a price. Email team@futura.camp to ask about fees for any future edition."
+    },
+    {
+      "question": "Is ZuBerlin part of Berlin Blockchain Week?",
+      "answer": "The [official site](https://zuberlin.city/) describes the 2026 edition as part of Berlin Blockchain Week."
+    },
+    {
+      "question": "Who organizes ZuBerlin?",
+      "answer": "The [legal notice](https://www.ephema.io/legal) linked from the official site names Futura Labs UG (haftungsbeschränkt), a company registered in Berlin."
+    },
+    {
+      "question": "Can my company sponsor ZuBerlin?",
+      "answer": "Yes, the organizers invite sponsorship enquiries at sponsor@futura.camp or sponsor@zuberlin.city."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "overview": [
+    {
+      "title": "What is Zuitzerland?",
+      "text": "Zuitzerland is a Swiss network state sandbox that has run residencies and gatherings in the Alps for people working on frontier tech and d/acc.",
+      "sources": [
+        "https://www.zuitzerland.ch/",
+        "https://luma.com/zuitzsummit"
+      ]
+    },
+    {
+      "title": "Who joins Zuitzerland?",
+      "text": "Zuitzerland is aimed at builders and enthusiasts in frontier technology. The application for the 2025 residency described a planned group of 200 intentional thinkers.\n\nThe project's fields include Web3, AI, biotech, brain-computer interfaces, privacy and cryptography. The [2025 Summit](https://luma.com/zuitzsummit) announced speakers including Vitalik Buterin, E. Glen Weyl, Audrey Tang, Amir Taaki and Tomasz Stańczak.",
+      "sources": [
+        "https://xyz.city/network-states/zuitzerland",
+        "https://blocksurvey.io/zuitzerland-2025-application-form-Zs7vnCSsQwSyG1qAGRNVWw?v=o",
+        "https://www.zuitzerland.ch/",
+        "https://luma.com/zuitzsummit"
+      ]
+    },
+    {
+      "title": "What Zuitzerland is working toward",
+      "text": "The stated aim is a permanent Swiss hub for accelerating frontier technology safely. It grows out of the Zuzalu pop-up city experiment and d/acc, short for defensive (or decentralized) acceleration.\n\nNo site or opening date for a permanent hub has been announced as far as we could find.",
+      "sources": [
+        "https://t.me/s/zuitzerland",
+        "https://luma.com/zuitzsummit",
+        "https://x.com/zuitzerland/status/1917957313211892032"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Zuitzerland started in 2024 as a Zuzalu-inspired project in Switzerland. EDCON [lists Isla Munro-Hochmayr](https://www.edcon.io/en/speaker/Isla_Munro-Hochmayr) as its founder.\n\nIts residency was scheduled for May 1 to 26, 2025, with a [summit weekend in Laax](https://luma.com/zuitzsummit) from May 17 to 19. Themes for the residency included Swiss governance and democracy, network states and startup cities.\n\nThe team later said it was starting research into the next phase, including what a more permanent hub could look like.",
+    "milestones": [
+      {
+        "label": "Founded",
+        "detail": "2024, Switzerland"
+      },
+      {
+        "label": "2025 Residency",
+        "detail": "May 1 to 26, 2025, Swiss Alps"
+      },
+      {
+        "label": "2025 Summit",
+        "detail": "May 17 to 19, 2025, Laax"
+      }
+    ],
+    "sources": [
+      "https://xyz.city/network-states/zuitzerland",
+      "https://www.edcon.io/en/speaker/Isla_Munro-Hochmayr",
+      "https://luma.com/zuitzsummit",
+      "https://x.com/zuitzerland/status/1917957313211892032",
+      "https://t.me/s/zuitzerland"
+    ]
+  },
+  "location": "Zuitzerland is based in Switzerland, and its 2025 program took place in the Swiss Alps. The [2025 Summit](https://luma.com/zuitzsummit) was held in the mountain resort of Laax.",
+  "duration": "Zuitzerland's 2025 residency was scheduled for May 1 to 26, about three and a half weeks. The [summit weekend](https://luma.com/zuitzsummit) ran from May 17 to 19, with single-day tickets also offered.\n\nWe found no public announcement of dates for a later residency.",
+  "amenities": [
+    "2025 residents: free access to the May 17 to 19 Summit",
+    "2025 Summit: talks and panels on d/acc and permanent hubs",
+    "2025 Summit: DeSci session",
+    "2025 Summit: unconference and town hall",
+    "2025 Summit: Build Week kickoff",
+    "2025 Summit: village tour and community dinner"
+  ],
+  "howToEnter": {
+    "text": "Zuitzerland's application form for the 2025 residency is closed, and we found no open application for a later edition. Follow the [Telegram channel](https://t.me/zuitzerland) for announcements, or write to hello@zuitzerland.ch with questions.",
+    "linkText": "Follow on Telegram",
+    "linkUrl": "https://t.me/zuitzerland"
+  },
+  "faqs": [
+    {
+      "question": "What is Zuitzerland?",
+      "answer": "Zuitzerland is a Swiss project that describes itself as a network state sandbox. It has worked through residencies, pop-up city events and hackathons focused on frontier technology."
+    },
+    {
+      "question": "Can I apply to Zuitzerland now?",
+      "answer": "We found no open application. The 2025 residency form is closed, so check the [Telegram channel](https://t.me/zuitzerland) for new announcements."
+    },
+    {
+      "question": "Where does Zuitzerland take place?",
+      "answer": "The 2025 program was in the Swiss Alps, and its [summit weekend](https://luma.com/zuitzsummit) was held in Laax."
+    },
+    {
+      "question": "Who founded Zuitzerland?",
+      "answer": "EDCON [lists Isla Munro-Hochmayr](https://www.edcon.io/en/speaker/Isla_Munro-Hochmayr) as the founder of Zuitzerland."
+    },
+    {
+      "question": "What themes does Zuitzerland explore?",
+      "answer": "The 2025 residency themes included Swiss governance and democracy, network states and startup cities. The wider project covers d/acc and fields such as AI, biotech, privacy and cryptography."
+    },
+    {
+      "question": "How is Zuitzerland connected to Zuzalu?",
+      "answer": "Zuitzerland is inspired by the Zuzalu pop-up city experiment. It announced the aim of becoming a permanent node in the Zuzalu network."
+    },
+    {
+      "question": "Was accommodation included at the 2025 Summit?",
+      "answer": "No. [Summit attendees](https://luma.com/zuitzsummit) were asked to book their own accommodation."
+    },
+    {
+      "question": "Did Zuitzerland offer scholarships?",
+      "answer": "For 2025, the team announced a limited number of scholarships to attend the residency, in partnership with Crecimiento."
+    },
+    {
+      "question": "How can I contact Zuitzerland?",
+      "answer": "You can email hello@zuitzerland.ch or follow the [Telegram channel](https://t.me/zuitzerland)."
+    }
+  ]
+}

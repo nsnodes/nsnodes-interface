@@ -1,0 +1,124 @@
+{
+  "overview": [
+    {
+      "title": "What is ZuAfrique?",
+      "text": "ZuAfrique runs 21-day residencies for builders, founders, researchers and creatives, with its first two editions held in Kilifi, Kenya, in 2025 and 2026.",
+      "sources": [
+        "https://zuafrique.com/",
+        "https://zuafrique.com/programmes/residencies"
+      ]
+    },
+    {
+      "title": "Who joins ZuAfrique?",
+      "text": "The [residencies](https://zuafrique.com/programmes/residencies) are open to builders, founders, researchers, creatives, operators and community leaders. Selection looks for curiosity, openness, generosity and a willingness to contribute, not only professional achievement.\n\nThe 2026 edition brought together 40 residents and 20 non-residents from nine countries: Kenya, Nigeria, Ghana, Ethiopia, the UK, the US, Sweden, Spain and Italy.",
+      "sources": [
+        "https://zuafrique.com/programmes/residencies"
+      ]
+    },
+    {
+      "title": "What happens at a ZuAfrique residency?",
+      "text": "Residencies combine facilitated sessions, resident-led sessions and excursions. The 2025 edition had more than 110 sessions, most of them run by residents, and the 2026 edition offered more than 50 experiences.\n\nSession topics have included AI, trust, storytelling and the Igbo apprenticeship system. The team also publishes [free learning resources and research](https://zuafrique.com/programmes/learning).",
+      "sources": [
+        "https://zuafrique.com/programmes/residencies",
+        "https://zuafrique.com/programmes/learning"
+      ]
+    }
+  ],
+  "history": {
+    "text": "ZuAfrique grew out of Africa's Web3 community and is associated with AyaHQ, whose founder Eric Annan started it. It takes inspiration from the pop-up city model pioneered by Zuzalu. AyaHQ has traced its \"Human Layer\" theme to a [talk Annan gave at Devcon in 2024](https://paragraph.com/@ayahq/it-started-with-a-stage-in-devcon).\n\nThe first edition ran in Kilifi from 15 April to 6 May 2025, funded by AyaHQ and Lisk. AyaHQ published a [report on that edition](https://paragraph.com/@ayahq/zuafrique-report-2025) covering attendance, activities and costs.\n\nZuAfrique returned to Kilifi from 13 April to 3 May 2026 with the theme \"Allow Yourself To Feel\". In October 2026, the team announced that it is [establishing the ZuAfrique Foundation](https://zuafrique.com/stories/welcome-to-the-foundation) as a charity in England & Wales.",
+    "milestones": [
+      {
+        "label": "Idea on stage",
+        "detail": "2024 | \"Human Layer\" talk at Devcon"
+      },
+      {
+        "label": "ZuAfrique 1.0",
+        "detail": "15 April to 6 May 2025 | 60+ participants in Kilifi"
+      },
+      {
+        "label": "ZuAfrique 2.0",
+        "detail": "13 April to 3 May 2026 | 40 residents, 20 non-residents"
+      },
+      {
+        "label": "Foundation",
+        "detail": "October 2026 | Charity being established in England & Wales"
+      },
+      {
+        "label": "ZuAfrique 3.0",
+        "detail": "Planned for April 2027 | Location and dates to be announced"
+      }
+    ],
+    "sources": [
+      "https://zuafrique.com/about",
+      "https://zuafrique.com/governance",
+      "https://zuafrique.com/programmes/residencies",
+      "https://zuafrique.com/stories/welcome-to-the-foundation",
+      "https://paragraph.com/@ayahq/it-started-with-a-stage-in-devcon",
+      "https://paragraph.com/@ayahq/zuafrique-report-2025"
+    ]
+  },
+  "location": "ZuAfrique held both of its residencies so far, in 2025 and 2026, in Kilifi, a town on the coast of Kenya. The [2025 report](https://paragraph.com/@ayahq/zuafrique-report-2025) lists Kili Sunrise Resort as that year's venue.\n\nThe location for ZuAfrique 3.0, planned for April 2027, has [not been announced](https://zuafrique.com/programmes/residencies).",
+  "duration": "Each ZuAfrique residency lasts 21 days. There have been two so far, in April and May 2025 and April and May 2026. A third is [planned for April 2027](https://zuafrique.com/programmes/residencies), with exact dates still to be announced.",
+  "pricing": "ZuAfrique has not published a participant fee, and terms for the 2027 residency have not been announced.\n\nThe organisation says a 2026 residency [cost about $2,500 per resident](https://zuafrique.com/programmes/residencies) for 21 days, supported by gifts. This is the cost of running a place, not a ticket price.\n\nA [funded fellowship](https://zuafrique.com/programmes/fellowships) covers a full place for applicants who could not otherwise afford to attend.",
+  "amenities": [
+    "Accommodation during the 21-day residency",
+    "Meals",
+    "Facilitated programme",
+    "Resident-led sessions",
+    "Excursions",
+    "Workshops"
+  ],
+  "fellowship": "ZuAfrique offers fully funded 21-day residency places to builders and community leaders with strong ideas and a clear commitment to their communities, who could not otherwise afford travel, accommodation or three weeks away from paid work.\n\nFellowship requests are considered alongside the main residency application, and fellows take part on the same terms as other residents.",
+  "fellowshipUrl": "https://zuafrique.com/programmes/fellowships",
+  "howToEnter": {
+    "text": "Places are by application. For ZuAfrique 3.0, planned for April 2027, the first step is to [register your interest](https://zuafrique.com/contact?topic=residencies) through the contact form. No application deadline or exact start date has been published yet.",
+    "linkText": "register your interest",
+    "linkUrl": "https://zuafrique.com/contact?topic=residencies"
+  },
+  "faqs": [
+    {
+      "question": "What is ZuAfrique?",
+      "answer": "ZuAfrique is a programme of 21-day residencies, fellowships and open research. Its first two residencies were held in Kilifi, Kenya, in 2025 and 2026. [Read about ZuAfrique](https://zuafrique.com/about)."
+    },
+    {
+      "question": "Where does ZuAfrique take place?",
+      "answer": "The 2025 and 2026 residencies took place in Kilifi on the Kenyan coast. The location of the 2027 edition has not been announced."
+    },
+    {
+      "question": "When is the next ZuAfrique residency?",
+      "answer": "ZuAfrique 3.0 is planned for April 2027. Exact dates and location are still to be announced on the [residencies page](https://zuafrique.com/programmes/residencies)."
+    },
+    {
+      "question": "How do I apply to ZuAfrique?",
+      "answer": "You can [register your interest](https://zuafrique.com/contact?topic=residencies) in the 2027 residency through the contact form."
+    },
+    {
+      "question": "How much does ZuAfrique cost?",
+      "answer": "No participant fee has been published. The organisation reports that a 2026 residency cost about $2,500 per resident for 21 days, which is a running cost rather than a ticket price."
+    },
+    {
+      "question": "Does ZuAfrique offer scholarships or fellowships?",
+      "answer": "Yes. [Fellowships](https://zuafrique.com/programmes/fellowships) fund a full 21-day place for applicants who could not otherwise afford to take part. Requests are considered alongside the residency application."
+    },
+    {
+      "question": "Who can join a ZuAfrique residency?",
+      "answer": "Builders, founders, researchers, creatives, operators and community leaders. The team looks for curiosity, openness, generosity and a willingness to contribute."
+    },
+    {
+      "question": "How long is a ZuAfrique residency?",
+      "answer": "Each residency runs for 21 days."
+    },
+    {
+      "question": "What is included in a ZuAfrique residency?",
+      "answer": "The organisation says gifts fund accommodation, meals, facilitation, excursions and research. It has not yet published what will be included for participants in 2027."
+    },
+    {
+      "question": "Who runs ZuAfrique?",
+      "answer": "Eric Annan, founder of AyaHQ, started ZuAfrique. The [founding team](https://zuafrique.com/governance) also includes Pishikeni Tukura (Operations Lead), Dennis Ukonu (Technical Lead) and Michael Lawal (Lead). A charity, the ZuAfrique Foundation, is being established in England & Wales."
+    },
+    {
+      "question": "Is ZuAfrique connected to Zuzalu?",
+      "answer": "ZuAfrique says it was inspired by the pop-up city model pioneered by Zuzalu."
+    }
+  ]
+}
