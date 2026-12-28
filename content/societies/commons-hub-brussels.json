@@ -1,0 +1,127 @@
+{
+  "overview": [
+    {
+      "title": "What is Commons Hub Brussels?",
+      "text": "Commons Hub Brussels is a member-run community space near Brussels Central Station where individuals, groups and organisations meet, work and host events.",
+      "sources": [
+        "https://commonshub.brussels/",
+        "https://commonshub.brussels/membership",
+        "https://citizenspring.earth/"
+      ]
+    },
+    {
+      "title": "Who joins Commons Hub Brussels?",
+      "text": "Membership is open to individuals, communities and organisations. In December 2026 the [community page](https://commonshub.brussels/community) listed 74 active commoners and 24 partner organisations.\n\nIt is a place to gather and work rather than a place to live. The site describes no housing or residency program.",
+      "sources": [
+        "https://commonshub.brussels/membership",
+        "https://commonshub.brussels/community"
+      ]
+    },
+    {
+      "title": "How the commons model works",
+      "text": "The hub is run as a commons, with members sharing responsibility for the space. Members can make proposals and earn [Commons Hub Tokens](https://commonshub.brussels/economy) for their contributions, for example by taking on a steward role or joining organised shifts.\n\nTokens can be spent on room bookings, coffee and drinks. Contributions are reviewed at a weekly Heartbeat meeting on Mondays.",
+      "sources": [
+        "https://commonshub.brussels/",
+        "https://commonshub.brussels/economy",
+        "https://commonshub.brussels/membership"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Commons Hub Brussels took shape in 2024 as a permanent community space at Rue de la Madeleine 51. Its first major event was [Regen Village](https://luma.com/regenvillage), a five-day gathering held from 8 to 12 July 2024 alongside the EthCC Brussels conference.\n\nRegens Unite, which led that event, [reports](https://paragraph.com/@regensunite/regen-roundup-january-2025) that €25,000 in funding went to kickstart the hub. The space has since hosted [Open Source Village](https://opensourcevillage.org/2026), a pop-up village that ran from 26 January to 6 February 2026.\n\nThe legal entity, previously Citizen Spring ASBL, is now Commons Hub Brussels ASBL, a Belgian non-profit. In a [September 2026 newsletter](https://paragraph.com/@commonshub_bxl/september-2026-newsletter), the hub also reported that its bank account was hacked at the end of May, that it lost nearly all its funds, and that it then launched a crowdfunding campaign.",
+    "milestones": [
+      {
+        "label": "First major event",
+        "detail": "Regen Village | 8-12 July 2024"
+      },
+      {
+        "label": "Open Source Village",
+        "detail": "26 January to 6 February 2026"
+      },
+      {
+        "label": "New statutes and board",
+        "detail": "Approved May 2026 | renamed Commons Hub Brussels ASBL"
+      },
+      {
+        "label": "Open Commons Day",
+        "detail": "4 October 2026"
+      },
+      {
+        "label": "Next Open Source Village",
+        "detail": "25 January to 5 February 2027"
+      }
+    ],
+    "sources": [
+      "https://citizenspring.earth/",
+      "https://luma.com/regenvillage",
+      "https://paragraph.com/@regensunite/regen-roundup-january-2025",
+      "https://opensourcevillage.org/2026",
+      "https://opensourcevillage.org/",
+      "https://paragraph.com/@commonshub_bxl/september-2026-newsletter",
+      "https://commonshub.brussels/events/ocd-2026"
+    ]
+  },
+  "location": "Commons Hub Brussels is at Rue de la Madeleine 51, 1000 Brussels, in the city centre by Central Station.\n\nThe hub [leases two floors of offices](https://commonshub.brussels/contribute) totalling 439 m²: 235 m² on the first floor and 204 m² on the second. Bookable spaces include the [Ostrom Room](https://commonshub.brussels/rooms/ostrom) for up to 80 people, several smaller meeting rooms, a playroom with a kicker table, a phone booth and a coworking space.",
+  "duration": "Membership is ongoing and paid monthly, with no cohort dates or fixed program length. A [ten-year membership](https://commonshub.brussels/membership/ten-years) can also be paid up front.\n\nCoworking is booked separately by the half day, day or month.",
+  "pricing": "Prices on the Commons Hub Brussels website as of 28 December 2026.\n\n[Membership](https://commonshub.brussels/membership): you choose €10 (Solidarity), €15 (Regular) or €20 (Support) a month. Ten years paid up front costs €1,000, €1,500 or €2,000.\n\n[Coworking](https://commonshub.brussels/coworking) (members only, not included in the fee): €15 a half day or €25 a day including VAT, or €100 a month plus VAT.\n\n[Room hire](https://commonshub.brussels/rooms), per hour plus VAT: Ostrom Room €130, Satoshi Room €60, Angel Room €50, coworking space from 7pm €50, Mush Room €40, Playroom €25, phone booth €10. Members get a 30% discount and priority booking.\n\nRooms can also be booked with tokens, from 0.5 to 3 per hour, when capacity is idle. Token bookings do not include cleaning or stewarding.",
+  "amenities": [
+    "Participation in community events",
+    "Room bookings at a 30% member discount",
+    "Priority room booking",
+    "A say in decisions through member proposals",
+    "Tokens for contributions, spendable on rooms, coffee and drinks",
+    "Access to the community Discord",
+    "Optional paid coworking with high-speed WiFi, coffee and tea"
+  ],
+  "howToEnter": {
+    "text": "Joining has three steps. First, [apply](https://commonshub.brussels/apply) and meet the community at a potluck or activity. Second, receive vouches from three active members who have got to know you. Third, take part and help care for the shared space.\n\nYou can visit before applying: the [Friday potluck](https://commonshub.brussels/potluck) runs from 12:30 to 13:30, with no sign-up and nothing to pay.",
+    "linkText": "Apply to become a member",
+    "linkUrl": "https://commonshub.brussels/apply"
+  },
+  "faqs": [
+    {
+      "question": "What is Commons Hub Brussels?",
+      "answer": "It is a community space in central Brussels that is managed as a commons. Members gather, work, host events and share responsibility for the space. See the [official site](https://commonshub.brussels/)."
+    },
+    {
+      "question": "How do I become a member of Commons Hub Brussels?",
+      "answer": "Submit the [application form](https://commonshub.brussels/apply), meet the community at a potluck or activity, and receive vouches from three active members."
+    },
+    {
+      "question": "How much does Commons Hub Brussels membership cost?",
+      "answer": "You choose €10, €15 or €20 a month. A ten-year membership paid up front costs €1,000, €1,500 or €2,000. Coworking and room hire are charged separately. See [membership](https://commonshub.brussels/membership)."
+    },
+    {
+      "question": "Is coworking included in the membership?",
+      "answer": "No. [Coworking](https://commonshub.brussels/coworking) is an extra service for members: €15 a half day or €25 a day including VAT, or €100 a month plus VAT."
+    },
+    {
+      "question": "Can I rent a room for an event?",
+      "answer": "Yes. [Rooms](https://commonshub.brussels/rooms) are billed by the hour, from €10 plus VAT for the phone booth to €130 plus VAT for the Ostrom Room, which holds up to 80 people. Members get a 30% discount and priority booking."
+    },
+    {
+      "question": "Can I visit before joining?",
+      "answer": "Yes. The [community potluck](https://commonshub.brussels/potluck) is every Friday from 12:30 to 13:30, and early arrivals can join the park cleaning at 12:00."
+    },
+    {
+      "question": "What are the opening hours?",
+      "answer": "The hub [says](https://commonshub.brussels/contact) opening hours vary with events and activities. Check the [events page](https://commonshub.brussels/events) or email hello@commonshub.brussels before visiting."
+    },
+    {
+      "question": "What is the Commons Hub Token?",
+      "answer": "It is a community token that members receive for contributions such as steward roles and shifts. It can be spent on room bookings, coffee and drinks. See how the [token economy](https://commonshub.brussels/economy) works."
+    },
+    {
+      "question": "Who runs Commons Hub Brussels?",
+      "answer": "It is community-governed, and its legal entity is Commons Hub Brussels ASBL. A General Assembly approved new statutes and a seven-member board in May 2026, according to the [hub's newsletter](https://paragraph.com/@commonshub_bxl/september-2026-newsletter)."
+    },
+    {
+      "question": "Can my collective use the hub as a fiscal sponsor?",
+      "answer": "The hub offers [fiscal sponsorship](https://commonshub.brussels/fiscal-sponsorship) and keeps 10% of income. Conditions include at least one core contributor being a member and sharing all income and expenses publicly."
+    },
+    {
+      "question": "Does Commons Hub Brussels offer housing?",
+      "answer": "The website describes a space for gathering, working and events. It does not list accommodation or a residency program, so plan to arrange your own housing in Brussels."
+    }
+  ]
+}
