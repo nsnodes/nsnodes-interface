@@ -13,64 +13,14 @@ export interface Job {
 
 export const jobsDatabase: Job[] = [
     {
-      title: "Engineer: Crypto",
+      title: "Tech jobs via the NS exam",
       company: "Network School",
-      location: "Singapore-Johor Special Economic Zone, MY",
+      location: "Astana, Kazakhstan",
       type: "Full-time",
-      salary: "Salary + Equity + Membership",
-      description: "Work on every aspect of the Network School crypto stack, from onchain payments to new crypto-native functionality. Looking for builders familiar with Bitcoin, Ethereum, Solana, cryptography, and security best practices.",
-      tags: ["Engineering", "Crypto", "On-site", "Singapore", "Full-time"],
-      link: "https://ns.com/wagmit/jobs"
-    },
-    {
-      title: "Engineer: Data Scientist",
-      company: "Network School",
-      location: "Singapore-Johor Special Economic Zone, MY",
-      type: "Full-time",
-      salary: "Salary + Equity + Membership",
-      description: "Analyze datasets, evaluate Network School applications, and design AI-resistant applications at scale. Requires Python and PyData stack proficiency (Pandas, Pytorch, Jupyter, etc).",
-      tags: ["Engineering", "Data Science", "Python", "Analytics", "On-site"],
-      link: "https://ns.com/wagmit/jobs"
-    },
-    {
-      title: "Engineer: Web Developer",
-      company: "Network School",
-      location: "Singapore-Johor Special Economic Zone, MY",
-      type: "Full-time",
-      salary: "Salary + Equity + Membership",
-      description: "Full stack role building web apps using Python/Django/Postgres/React. Contribute to both internal tools and public-facing services at ns.com. Strong command line, Git, and deployment skills expected.",
-      tags: ["Engineering", "Web Development", "Full Stack", "React", "Python"],
-      link: "https://ns.com/wagmit/jobs"
-    },
-    {
-      title: "Head of Facilities",
-      company: "Network School",
-      location: "Singapore-Johor Special Economic Zone, MY",
-      type: "Full-time",
-      salary: "Salary + Equity",
-      description: "Lead the physical buildout of the Network School campus and future expansions. Oversee site selection, contractors, financial modeling, and compliance. Background in real estate, tech, or facilities management preferred.",
-      tags: ["Operations", "Real Estate", "Facilities", "Leadership"],
-      link: "https://ns.com/wagmit/jobs"
-    },
-    {
-      title: "Lecturer",
-      company: "Network School",
-      location: "Singapore-Johor Special Economic Zone, MY",
-      type: "Full-time",
-      salary: "Salary + Equity + Membership",
-      description: "Teach and research at the Network School’s new campus. Organize learnathons, develop onchain credentials, and explore decentralized education. Ideal for pragmatic academics with a STEM or open-source background.",
-      tags: ["Education", "STEM", "Lecturer", "Crypto", "On-site"],
-      link: "https://ns.com/wagmit/jobs"
-    },
-    {
-      title: "Product Designer",
-      company: "Network School",
-      location: "Singapore-Johor Special Economic Zone, MY",
-      type: "Full-time",
-      salary: "Salary + Equity + Membership",
-      description: "Design every digital and physical interface of the Network School. Requires strong Figma and visual design skills, taste, and experience across branding, UI, and multimedia. Crypto familiarity preferred.",
-      tags: ["Design", "Product", "Figma", "Creative", "On-site"],
-      link: "https://ns.com/wagmit/jobs"
+      salary: "Varies by role",
+      description: "Candidates take a practice exam online, then a proctored exam in person at Network School. Those who do well get help finding a tech job. Start at ns.com/exam.",
+      tags: ["Engineering", "Exam", "On-site", "Astana", "Full-time"],
+      link: "https://ns.com/exam"
     },
     {
       title: "Volunteer Lead",

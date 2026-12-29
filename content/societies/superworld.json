@@ -1,0 +1,130 @@
+{
+  "overview": [
+    {
+      "title": "What is Superworld?",
+      "text": "Superworld is a map app where people recommend places, check in, build curated maps called Worlds, sell tickets and own virtual plots of land.",
+      "sources": [
+        "https://www.superworldapp.com/",
+        "https://www.superworldapp.com/faq"
+      ]
+    },
+    {
+      "title": "Who joins Superworld?",
+      "text": "The app is aimed at travelers and locals, event hosts, and communities that meet in real places. Hosts can list activities with their own group chats, and [communities](https://www.superworldapp.com/communities) can sell tickets and memberships.\n\nNo registered business is needed to get started.",
+      "sources": [
+        "https://www.superworldapp.com/communities",
+        "https://www.superworldapp.com/for-events",
+        "https://www.superworldapp.com/how-it-works"
+      ]
+    },
+    {
+      "title": "Virtual plots and SWX",
+      "text": "The planet is divided into about 64.8 billion [virtual plots](https://www.superworldapp.com/virtual-real-estate), each roughly 100 m by 100 m. Plot owners receive a share of certain sales made at that location, and rewards depend on real activity there.\n\nSWX is the in-app currency for getting seen. It stays inside the app and cannot be cashed out.",
+      "sources": [
+        "https://www.superworldapp.com/virtual-real-estate",
+        "https://www.superworldapp.com/faq"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Superworld traces its start to 2017, when Hrish Lotlikar and Max Woon met in Santa Monica, California. [Inspired by Pokemon Go](https://www.superworldapp.com/about-us), they set out to build a virtual world mapped onto the real one.\n\nThe early product centered on plots sold as NFTs on Ethereum, and the company joined the [Outlier Ventures portfolio](https://www.superworldapp.com/content-hub/superworld-partners-with-outlier-ventures) in 2021. It announced a [move to Polygon](https://www.superworldapp.com/content-hub/superworld-makes-the-leap-to-polygon-a-new-era-of-expansion-and-growth) in 2023.\n\nThe current site describes a broader map app for places, events and people. Its blockchain features now run on Base, an Ethereum network built by Coinbase.",
+    "milestones": [
+      {
+        "label": "2017",
+        "detail": "Lotlikar and Woon meet in Santa Monica and start on the idea"
+      },
+      {
+        "label": "May 2021",
+        "detail": "Joins the Outlier Ventures portfolio"
+      },
+      {
+        "label": "March 2023",
+        "detail": "Announces move to Polygon"
+      },
+      {
+        "label": "July 2025",
+        "detail": "White paper dated July 2025"
+      },
+      {
+        "label": "November 2025",
+        "detail": "Describes a partnership with the Artificial Superintelligence Alliance to add AI tools"
+      }
+    ],
+    "sources": [
+      "https://www.superworldapp.com/about-us",
+      "https://www.superworldapp.com/content-hub/superworld-partners-with-outlier-ventures",
+      "https://www.superworldapp.com/content-hub/superworld-makes-the-leap-to-polygon-a-new-era-of-expansion-and-growth",
+      "https://whitepaper.superworldapp.com/",
+      "https://www.superworldapp.com/content-hub/the-real-world-is-our-canvas-why-phygital-content-is-the-future----and-superworld-is-building-it",
+      "https://www.superworldapp.com/virtual-real-estate"
+    ]
+  },
+  "location": "Superworld is a global digital map rather than a residential community, and its site lists no campus or member housing.\n\nIt runs on the web at [map.superworldapp.com](https://map.superworldapp.com) and in apps for iOS and Android. Activities and check-ins are tied to real places around the world.",
+  "duration": "Superworld has no cohorts, fixed term or minimum stay. You use the app for as long as you like.\n\nThe optional SuperPower upgrade is sold by the week, month or year, and new members can start a 7-day free trial in the mobile app.",
+  "pricing": "Superworld is free to use for exploring the map, recommending places, checking in, building Worlds, hosting activities and chatting.\n\nSuperPower, the optional premium upgrade, costs $2.49 per week, $9.99 per month or $99 per year. A 7-day free trial is available in the app with no card needed.\n\nHosts pay a 5% fee on ticket sales, plus card processing of about 2.9% + 30¢. SWX can be bought at 1,000 SWX for $1, with a $10 minimum. Virtual plot prices are shown on each [plot card](https://www.superworldapp.com/faq).",
+  "amenities": [
+    "Map of places, recommendations and check-ins",
+    "Worlds: your own curated maps, public or private",
+    "Activities and events with their own group chats",
+    "@superworld AI concierge for day plans and tips (SuperPower)",
+    "Party World voice hangouts for up to 12 people per room",
+    "Ticket and membership sales for hosts",
+    "Virtual plot ownership",
+    "Web, iOS and Android access"
+  ],
+  "howToEnter": {
+    "text": "There is no application or cohort to wait for. Sign in at [map.superworldapp.com](https://map.superworldapp.com) with Google, Apple or email, and you receive 50 SWX for joining.\n\nYou can browse without an account. You need one to recommend, check in, chat, buy a ticket or own a plot.",
+    "linkText": "join here",
+    "linkUrl": "https://map.superworldapp.com"
+  },
+  "faqs": [
+    {
+      "question": "What is Superworld?",
+      "answer": "Superworld is a map of places, experiences and people. You can recommend spots, check in, build curated maps called Worlds, join activities and own virtual plots. See the [official FAQ](https://www.superworldapp.com/faq)."
+    },
+    {
+      "question": "Is Superworld free?",
+      "answer": "Yes. Exploring, recommending, checking in, building Worlds, hosting activities and chatting are free. SuperPower is an optional paid upgrade."
+    },
+    {
+      "question": "What does Superworld SuperPower include?",
+      "answer": "SuperPower lets you see all nearby members, message people before you arrive, see who viewed your profile and view full group-chat member lists. It also adds priority visibility, the AI travel concierge and the ability to host events anywhere. See [how it works](https://www.superworldapp.com/how-it-works)."
+    },
+    {
+      "question": "Is Superworld a DAO?",
+      "answer": "Superworld's main product pages do not describe a DAO. The [July 2025 white paper](https://whitepaper.superworldapp.com/) assigns a governance role to the SPWR token, while the current site says SPWR is still being integrated into the product."
+    },
+    {
+      "question": "Do I need a crypto wallet to buy a plot?",
+      "answer": "Not for an unowned plot, which you can buy by card. Plots listed for resale by other owners are bought with ETH. A card-bought plot is held in your account, is not an NFT or cryptocurrency and cannot be cashed out. Plots bought with ETH, or moved to your own wallet, are ERC-721 tokens on Base."
+    },
+    {
+      "question": "Is a Superworld plot an investment?",
+      "answer": "No. The company describes plots as digital collectibles that grant rights inside the app. Rewards depend on real activity at the location and are not guaranteed."
+    },
+    {
+      "question": "What do plot owners earn?",
+      "answer": "Owners receive 1% of tickets, paid memberships and tips sold at their location, and 10% to 50% of venue-offer claims there. Details are on the [virtual real estate page](https://www.superworldapp.com/virtual-real-estate)."
+    },
+    {
+      "question": "How do check-ins work?",
+      "answer": "A verified check-in requires GPS to place you within 300 m of the location and earns 5 SWX. A remote check-in can be made from anywhere and earns 1 SWX."
+    },
+    {
+      "question": "Can I host events on Superworld?",
+      "answer": "Yes. [Listing is free](https://www.superworldapp.com/for-events), and each event gets its own group chat. If you sell tickets, you keep 95% less card processing."
+    },
+    {
+      "question": "Does Superworld have a referral program?",
+      "answer": "Yes. Referrers earn 20% of SuperPower payments, 10% when someone buys a plot and 1% of purchases made from a shared link. Inviting a friend gives you both 1,000 SWX. Current terms are on [how it works](https://www.superworldapp.com/how-it-works)."
+    },
+    {
+      "question": "Who founded Superworld?",
+      "answer": "Hrish Lotlikar (Co-Founder and CEO) and Max Woon (Co-Founder and CTO). The [about page](https://www.superworldapp.com/about-us) lists the wider team and advisors."
+    },
+    {
+      "question": "Is there an age requirement?",
+      "answer": "The [terms of service](https://www.superworldapp.com/terms-of-service), last updated in July 2022, require users to be over 13. Users under the age of majority need a parent or guardian to accept the terms."
+    }
+  ]
+}

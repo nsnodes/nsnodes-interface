@@ -1,0 +1,146 @@
+{
+  "overview": [
+    {
+      "title": "What is Noma-Collective?",
+      "text": "Noma-Collective is a remote work community that runs month-long retreats, called Editions, for remote workers, founders, freelancers and teams.",
+      "sources": [
+        "https://www.noma-collective.com/",
+        "https://www.noma-collective.com/faqs"
+      ]
+    },
+    {
+      "title": "Who joins Noma-Collective?",
+      "text": "Members are remote workers, founders, freelancers, creators, operators and distributed teams. You need an existing part-time or full-time remote job to join, since Noma does not offer jobs.\n\nEvery applicant has a call with the team before booking, which is used to discuss destinations and check fit.",
+      "sources": [
+        "https://www.noma-collective.com/",
+        "https://www.noma-collective.com/faqs"
+      ]
+    },
+    {
+      "title": "What a Noma-Collective Edition looks like",
+      "text": "Each [Edition](https://www.noma-collective.com/editions) combines accommodation, a place to work, an on-site community manager and a weekly event programme. A typical week mixes fitness, work hours and a daily community event.\n\nWeekend off-site trips are optional and cost extra.",
+      "sources": [
+        "https://www.noma-collective.com/faqs",
+        "https://www.noma-collective.com/editions"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Noma-Collective was founded in January 2021 in Placencia, Belize. The idea came during the pandemic: with a laptop and Wi-Fi, people did not need to work from one fixed place. The first test in Belize sold out in three weeks.\n\n[Daniel Thompson](https://www.noma-collective.com/about) is the Founder and CEO. The leadership team also includes Sara Magnabosco (Chief Operating Officer), Jack Robinson (Chief Marketing Officer) and Connor Billing (Chief Growth Officer).\n\nThompson later started [Noma Family](https://www.noma-collective.com/noma-family) after becoming a father. Permanent community hubs have been announced from 2026, and [the company's ecosystem page](https://www.noma-collective.com/ecosystem) has a hubs waitlist.",
+    "milestones": [
+      {
+        "label": "Founded",
+        "detail": "January 2021 | Placencia, Belize"
+      },
+      {
+        "label": "First 100 Alumni",
+        "detail": "2022"
+      },
+      {
+        "label": "15 Locations",
+        "detail": "2023"
+      },
+      {
+        "label": "4,000+ Community",
+        "detail": "2024"
+      },
+      {
+        "label": "Hubs Announced",
+        "detail": "2025 | Permanent locations announced for 2026 onward"
+      }
+    ],
+    "sources": [
+      "https://www.noma-collective.com/about",
+      "https://www.noma-collective.com/about/facts",
+      "https://www.noma-collective.com/noma-family",
+      "https://www.noma-collective.com/ecosystem"
+    ]
+  },
+  "location": "Noma-Collective has no single campus: it runs month-long Editions in different destinations, with more than 30 hosted to date.\n\nThe [2027 calendar](https://www.noma-collective.com/editions) includes Placencia (Belize), Hoi An (Vietnam), Freeport (Bahamas), Roatán (Honduras), Buenos Aires, Athens, Budapest, Osaka, Las Palmas, Busan, Quito, Ubud (Bali) and Pipa (Brazil). Family editions are listed in Roatán and at Rancho Santana in Nicaragua.\n\nPermanent hubs are announced, but the pages reviewed do not show one open yet.",
+  "duration": "Every Edition on the [2027 calendar](https://www.noma-collective.com/editions) lasts 28 days. The calendar runs from January to December 2027, with several destinations overlapping.\n\nThe Honduras Noma Family Edition runs June 27 to July 25, 2027, and the alumni-only Nicaragua family reunion runs July 11 to August 8, 2027.",
+  "pricing": "Noma-Collective prices each Edition separately. On the [2027 calendar](https://www.noma-collective.com/editions), 28-day Editions start between US$1,790 and US$3,490, with all fees and taxes included.\n\nExamples of starting prices: Freeport US$1,790 per room, Roatán US$1,890 per person, Hoi An US$2,290, Ubud US$2,490, Athens US$2,590, Buenos Aires US$2,890, and Osaka or Busan US$3,490. All three Freeport dates were sold out or waitlisted when checked on December 28, 2026, as were some other dates.\n\nRoom type changes the price. For [Roatán in August 2027](https://www.noma-collective.com/editions/honduras-prospera-2027-august), per person: two-bedroom apartment with shared bath from US$1,890, two-bedroom with private bathrooms from US$2,090, studio from US$2,290 and one-bedroom apartment from US$2,490.\n\nFreeport is priced per room, in a shared house. The [March 2027 page](https://www.noma-collective.com/editions/freeport-bahamas-2027-march) lists rooms from US$1,790 to US$2,490 after a US$1,000 Black Friday discount.\n\nFamily editions are priced by home: from US$5,190 per villa in Honduras, and from US$6,990 per home for the Nicaragua reunion, which includes a US$1,000 resort credit.\n\nA 50% deposit is due at reservation and the balance at least 60 days before the start. Flights, meals and travel insurance are not included.",
+  "amenities": [
+    "Private accommodation",
+    "A place to work, with high-speed Wi-Fi",
+    "On-site community manager",
+    "Weekly programme of community events",
+    "Airport transfers on official check-in and check-out days",
+    "Utilities and weekly cleaning",
+    "City guide",
+    "eSIM with data",
+    "Private community Slack",
+    "No extra membership fees"
+  ],
+  "kidFriendly": {
+    "description": "[Noma Family](https://www.noma-collective.com/noma-family) offers month-long family travel for working parents, with a family home, Wi-Fi, coworking, a community manager and community events. Kids' camps are optional paid add-ons, and babysitting is available in Honduras for an extra fee.",
+    "activities": [
+      {
+        "emoji": "📚",
+        "name": "Pristine Academy summer camp (US$1,600 per child)",
+        "location": "Pristine Bay, Roatán, Honduras",
+        "time": "9am to 4pm, Monday to Friday"
+      },
+      {
+        "emoji": "🐒",
+        "name": "Howlers Summer Camp with Spanish immersion (US$1,200 per child)",
+        "location": "Rancho Santana, Nicaragua (alumni reunion)",
+        "time": "9am to 4pm, Monday to Friday"
+      }
+    ]
+  },
+  "howToEnter": {
+    "text": "Start by choosing a destination and dates on the [Editions calendar](https://www.noma-collective.com/editions), then [book a free call](https://www.noma-collective.com/book-a-call) with the team. The call covers your work situation, destinations and fit, and you confirm your place afterwards.\n\nYou need a part-time or full-time remote job. Sold-out dates may offer a waitlist.",
+    "linkText": "book a call",
+    "linkUrl": "https://www.noma-collective.com/book-a-call"
+  },
+  "faqs": [
+    {
+      "question": "What is included in a Noma-Collective Edition?",
+      "answer": "Editions include private accommodation, high-speed internet, a local support team, curated events, airport transfers on official dates, utilities, weekly cleaning and a city guide. Exact inclusions can vary by destination, so check the [Edition page](https://www.noma-collective.com/editions)."
+    },
+    {
+      "question": "How much does Noma-Collective cost?",
+      "answer": "Editions on the 2027 calendar start between US$1,790 and US$3,490 for 28 days, with fees and taxes included. Freeport is priced per room and family editions per home. The US$1,790 Freeport dates were sold out or waitlisted on December 28, 2026; the lowest per-person starting price is US$1,890, in Roatán. See [current prices](https://www.noma-collective.com/editions)."
+    },
+    {
+      "question": "Do I need a remote job to join Noma-Collective?",
+      "answer": "Yes. You need an existing part-time or full-time remote job. Noma does not offer remote jobs and may cancel or reject a booking if you cannot work remotely."
+    },
+    {
+      "question": "How do I apply or book?",
+      "answer": "Choose an Edition, then [book a call](https://www.noma-collective.com/book-a-call). The team meets every applicant on a video call before booking."
+    },
+    {
+      "question": "How long is an Edition?",
+      "answer": "Every Edition on the 2027 calendar is 28 days long."
+    },
+    {
+      "question": "What do I have to pay for myself?",
+      "answer": "Flights, meals, personal expenses, travel insurance (which is required), visa costs and optional excursions are not included."
+    },
+    {
+      "question": "How does payment work?",
+      "answer": "A 50% deposit is due when you reserve, and the balance is due at least 60 days before the Edition starts. Missing that deadline cancels the booking. Monthly instalment plans must finish by the same date."
+    },
+    {
+      "question": "What is the cancellation policy?",
+      "answer": "For bookings made from June 26, 2026: more than 120 days before the start you get a refund minus a US$200 fee, or a free transfer. From 120 to 90 days you can transfer. From 90 to 60 days the deposit is lost, and under 60 days there is no refund or credit. See the [full terms](https://www.noma-collective.com/terms-conditions)."
+    },
+    {
+      "question": "Can a partner or friend share my room?",
+      "answer": "Noma's general rule is that a second person can share a room for a 40% supplement. Terms can differ by destination, so confirm with the team before booking."
+    },
+    {
+      "question": "Can friends or family visit during an Edition?",
+      "answer": "Each member can have one guest per Edition for up to 7 days, with notice and written approval. Guests share the host's room and pay 35% of the daily rate for each day."
+    },
+    {
+      "question": "Do I need a visa or vaccinations?",
+      "answer": "Noma does not require vaccinations. Many guests can enter as tourists, but you are responsible for checking entry rules and getting any visa you need."
+    },
+    {
+      "question": "Can I bring my children?",
+      "answer": "Yes, through [Noma Family](https://www.noma-collective.com/noma-family). The 2027 Honduras family edition is open to all families, while the Nicaragua reunion is for alumni only."
+    }
+  ]
+}

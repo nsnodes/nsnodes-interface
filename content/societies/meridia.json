@@ -1,0 +1,123 @@
+{
+  "overview": [
+    {
+      "title": "What is Meridia?",
+      "text": "Meridia is a planned solarpunk town near Austin, Texas, designed to be mostly car-free and organized as a federation of distinct neighborhoods.",
+      "sources": [
+        "https://meridia.town/"
+      ]
+    },
+    {
+      "title": "Who is Meridia for?",
+      "text": "Meridia invites individuals, families, friend groups and existing communities to help build neighborhoods. Its homepage mentions writers, artists, technologists, construction workers, shop owners and farmers.\n\nThe project is at an early stage. It is gathering non-binding [Letters of Intent](https://meridia.town/letter-of-intent.html) from prospective residents, investors, businesses, community builders, contributors and land developers.",
+      "sources": [
+        "https://meridia.town/",
+        "https://meridiatown.substack.com/p/the-next-step-to-get-involved-and"
+      ]
+    },
+    {
+      "title": "How would the town be governed?",
+      "text": "The plan is a town of multiple boroughs under a single constitution, with a limited city government and most policy set at the borough level. The design uses externality-based zoning, arbitration, Georgist land rent and supermajority rule.\n\nThe founders outline the borough structure in [A Federated City](https://meridiatown.substack.com/p/a-federated-city).",
+      "sources": [
+        "https://meridia.town/",
+        "https://meridiatown.substack.com/p/introducing-meridia",
+        "https://meridiatown.substack.com/p/a-federated-city"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Meridia is led by co-founders Billy Tetrud (CEO) and Stacia Wilson (Chief Community Officer). Tetrud is a former Google software engineer who writes about governance and economics, and Wilson has more than 10 years of community-building experience.\n\nThe project [introduced itself publicly](https://meridiatown.substack.com/p/introducing-meridia) in March 2026 and took part in a Future Cities Summit during SXSW. As of June 30, 2026, the team wrote that it did not have land yet and that the only committed future residents were the two founders.\n\nIn September 2026 it [asked supporters to sign Letters of Intent](https://meridiatown.substack.com/p/the-next-step-to-get-involved-and) to show market demand ahead of fundraising.",
+    "milestones": [
+      {
+        "label": "Public Introduction",
+        "detail": "March 2026"
+      },
+      {
+        "label": "SXSW Future Cities Summit",
+        "detail": "March 12, 2026 | 200+ attendees (team estimate)"
+      },
+      {
+        "label": "Letters of Intent",
+        "detail": "Open call published September 2026"
+      },
+      {
+        "label": "Next Town Hall",
+        "detail": "January 13, 2027 | Austin"
+      },
+      {
+        "label": "Target: Land Purchase",
+        "detail": "First half of 2027 (planned)"
+      }
+    ],
+    "sources": [
+      "https://meridia.town/team.html",
+      "https://meridiatown.substack.com/p/introducing-meridia",
+      "https://meridiatown.substack.com/p/behind-the-scenes-sxsw-future-cities",
+      "https://meridiatown.substack.com/p/a-new-american-town-is-becoming-more",
+      "https://meridiatown.substack.com/p/the-next-step-to-get-involved-and",
+      "https://meridia.town/calendar.json",
+      "https://meridia.town/roadmap.html"
+    ]
+  },
+  "location": "Meridia is planned for a site near Austin, Texas, but the town has not been built and no land had been announced as of this update. In a [Free Cities podcast interview](https://free-cities.org/billy-tetrud-meridia-a-solarpunk-free-city-in-texas), co-founder Billy Tetrud said the project does not have land yet and aims to find a site in an Opportunity Zone.\n\nThe team has said it is [looking for land with existing water features](https://meridiatown.substack.com/p/terraforming-texas) such as rivers and springs. Plans include walkable, mostly car-free streets, permaculture and buried power lines.",
+  "duration": "Meridia is designed as a town to live in, not a fixed-length program or cohort. The Letter of Intent asks prospective residents for a target move-in year from 2027 to 2030 or later.\n\nThe [roadmap](https://meridia.town/roadmap.html) targets land acquisition in the first half of 2027, a first phase with basic infrastructure and temporary housing in Q3 2027, and further phases in 2029 and 2030.",
+  "amenities": [
+    "Planned: mostly car-free layout with destinations within walking distance",
+    "Planned: nontoxic construction and circadian lighting",
+    "Planned: barefoot walking paths",
+    "Planned: permaculture, regenerative agriculture and local food",
+    "Planned: buried power lines",
+    "Planned: shared amenities and contractors across boroughs"
+  ],
+  "howToEnter": {
+    "text": "The current step is a [non-binding Letter of Intent](https://meridia.town/letter-of-intent.html), which the team describes as a no-cost way to help. Residents can indicate the housing type they want, from detached houses and townhouses to cohousing, coliving and tiny homes, along with a target move-in year.\n\nMeridia says it plans a vetting process to ensure alignment. It has not published the criteria.",
+    "linkText": "sign a Letter of Intent",
+    "linkUrl": "https://meridia.town/letter-of-intent.html"
+  },
+  "faqs": [
+    {
+      "question": "What is Meridia?",
+      "answer": "Meridia is a planned, mostly car-free solarpunk town near Austin, Texas, designed as a federation of boroughs that each have their own character and governance experiments."
+    },
+    {
+      "question": "Can I move to Meridia now?",
+      "answer": "No. The town has not been built. The [roadmap](https://meridia.town/roadmap.html) targets land acquisition in the first half of 2027 and a first phase with mobile and temporary housing in Q3 2027. These are targets and may change."
+    },
+    {
+      "question": "Where will Meridia be located?",
+      "answer": "Meridia is planned near Austin, Texas. No specific site had been announced as of this update."
+    },
+    {
+      "question": "How much does it cost to live in Meridia?",
+      "answer": "Meridia has not published prices for land, homes, rent or membership. The [resident Letter of Intent](https://meridia.town/letter-of-intent.html?type=resident) optionally asks when you would be willing to put down a $1000 deposit to reserve a plot, $5000 to reserve a unit for purchase, or $200 to reserve a rental. These are survey questions, not a published price list."
+    },
+    {
+      "question": "Is the Letter of Intent binding?",
+      "answer": "No. The team says it is non-binding for both you and Meridia. It is used to gather information and show market demand, and signers will be among the first considered for living, building or investing in Meridia. [Sign one here](https://meridia.town/letter-of-intent.html)."
+    },
+    {
+      "question": "Who founded Meridia?",
+      "answer": "Billy Tetrud is co-founder and CEO, and Stacia Wilson is co-founder and Chief Community Officer. The advisors are Alex Voss (finance), Steve Streetman (real estate), Nathan Norris (urbanism) and Bret Jones (development and law). See the [team page](https://meridia.town/team.html)."
+    },
+    {
+      "question": "Can I bring my own community to Meridia?",
+      "answer": "Yes, that is part of the design. Meridia invites groups to build their own boroughs or neighborhoods, with access to shared amenities, contractors, funding assistance and governance."
+    },
+    {
+      "question": "Is Meridia suitable for families?",
+      "answer": "The project says it wants a high-trust town with neighbors you can trust with your children, supported by co-created cultural norms and a vetting process. It has not published details about schools or family programs."
+    },
+    {
+      "question": "Does Meridia have its own legal system?",
+      "answer": "The plan relies on a citizen contract and binding arbitration. In a [podcast interview](https://free-cities.org/billy-tetrud-meridia-a-solarpunk-free-city-in-texas), Billy Tetrud said the framework covers civil matters such as torts, not criminal or family law, and that the goal is to need no changes in legislation."
+    },
+    {
+      "question": "Can I invest in Meridia?",
+      "answer": "You can register interest with an investor [Letter of Intent](https://meridia.town/letter-of-intent.html). The roadmap set a target of raising an initial $30 million in Q4 2026. We found no announcement that this raise has closed."
+    },
+    {
+      "question": "How can I meet the Meridia team?",
+      "answer": "The [events calendar](https://meridia.town/calendar.html) lists a town hall in Austin on January 13, 2027, from 6:30 to 8:30 PM Central. You can also follow the [Meridia blog](https://meridiatown.substack.com/) or join the [Telegram group](https://t.me/+XzS7gULlmJM1ODFh)."
+    }
+  ]
+}

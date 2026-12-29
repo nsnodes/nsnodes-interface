@@ -1,0 +1,117 @@
+{
+  "overview": [
+    {
+      "title": "What is Society Protocol?",
+      "text": "Society Protocol is a framework for building synchronized network states, run as a distributed movement with open code, a public forum and online roles.",
+      "sources": [
+        "https://societyprotocol.io/",
+        "https://societyprotocol.io/about/",
+        "https://github.com/SocietyProtocol"
+      ]
+    },
+    {
+      "title": "Who joins Society Protocol?",
+      "text": "The project describes itself as a global movement that welcomes people from every part of the world who play by its rules. Its [contribution guide](https://forum.societyprotocol.io/t/ways-to-contribute-to-the-society-protocol-movement-canonical-thread/90) names four routes: asynchronous contributor, full-time core team member, investor and affiliate.\n\nContributors include researchers, software engineers and creatives. This is not a residential program: all roles are fully remote.",
+      "sources": [
+        "https://societyprotocol.io/ideology/",
+        "https://forum.societyprotocol.io/t/ways-to-contribute-to-the-society-protocol-movement-canonical-thread/90",
+        "https://societyprotocol.io/roles/"
+      ]
+    },
+    {
+      "title": "What is a synchronized state?",
+      "text": "Society Protocol uses \"Synchronized State\" for its proposed successor to the nation state, and applies the term to itself in its [glossary](https://societyprotocol.io/glossary/). The [about page](https://societyprotocol.io/about/) describes a transition from Nation States to Synchronized States, where people rather than institutions own their identity, trust and value.\n\nThe [whitepaper](https://societyprotocol.io/whitepaper/) sets out the design. Much of it is still a plan, with core research and development on the roadmap for 2027 onward.",
+      "sources": [
+        "https://societyprotocol.io/glossary/",
+        "https://societyprotocol.io/about/",
+        "https://societyprotocol.io/whitepaper/",
+        "https://societyprotocol.io/roadmap/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Society Protocol has published its ideas through a whitepaper, a handbook and a series of articles. Ashton Keys is credited as the author of the April 2025 article [Fake Everything](https://societyprotocol.io/articles/fake-everything/) and the July 2025 article [Synchronized States](https://societyprotocol.io/articles/synchronized-states/).\n\nIn September 2026 the project posted a forum guide on how to contribute. Its [roadmap](https://societyprotocol.io/roadmap/) is long range, running from early content and infrastructure work to scaling from 2034.",
+    "milestones": [
+      {
+        "label": "April 2025",
+        "detail": "Fake Everything (Prelude) published"
+      },
+      {
+        "label": "July 2025",
+        "detail": "Synchronized States article published"
+      },
+      {
+        "label": "September 2026",
+        "detail": "Contribution guide posted on the public forum"
+      },
+      {
+        "label": "Planned 2026-2027",
+        "detail": "Public release (2026) and fundraise (2026-2027)"
+      },
+      {
+        "label": "Planned 2027-2032",
+        "detail": "Core research and MVP codebase development"
+      }
+    ],
+    "sources": [
+      "https://societyprotocol.io/articles/fake-everything/",
+      "https://societyprotocol.io/articles/synchronized-states/",
+      "https://forum.societyprotocol.io/t/ways-to-contribute-to-the-society-protocol-movement-canonical-thread/90",
+      "https://societyprotocol.io/roadmap/"
+    ]
+  },
+  "location": "Society Protocol is a distributed and decentralized movement with no physical campus or headquarters listed. Its [open roles](https://societyprotocol.io/roles/) are fully remote.\n\nParticipation happens online, through the [public forum](https://forum.societyprotocol.io), Discord and [GitHub](https://github.com/SocietyProtocol). The roadmap mentions small-scale in-person testing from 2031, without naming a place.",
+  "duration": "No cohort, stay length or minimum time commitment is published. Contributors can take part asynchronously, while core team roles are full time and remote.\n\nThe project frames its own goal over decades: its [roles page](https://societyprotocol.io/roles/) says the transition is expected to take 50-75 years.",
+  "amenities": [
+    "Public forum for research and debate",
+    "Community Discord server",
+    "Open code and specifications on GitHub",
+    "Handbook, whitepaper and articles",
+    "Ethereum-based account with verifiable badges",
+    "VIP community area for committed members",
+    "Email newsletter"
+  ],
+  "howToEnter": {
+    "text": "Start on the [join page](https://societyprotocol.io/join/), which links to the Discord, forum, code and newsletter. To take part in the protocol itself, [create a personal account](https://docs.societyprotocol.io/guides/create-account/): connect a crypto wallet to the app, open Accounts and choose Setup Account.\n\nFor the core team, check the [open roles](https://societyprotocol.io/roles/) and apply by the email listed or through a ticket on Discord. No cohort dates or application deadlines are published.",
+    "linkText": "Join Society Protocol",
+    "linkUrl": "https://societyprotocol.io/join/"
+  },
+  "faqs": [
+    {
+      "question": "What is Society Protocol?",
+      "answer": "Society Protocol is a framework for building synchronized network states. It combines published theory, open code and an online community. See the [whitepaper](https://societyprotocol.io/whitepaper/) for the design."
+    },
+    {
+      "question": "How do I join Society Protocol?",
+      "answer": "Use the [join page](https://societyprotocol.io/join/) to reach the Discord, forum, GitHub and newsletter. To interact with the protocol, you can [create an account](https://docs.societyprotocol.io/guides/create-account/) with a crypto wallet."
+    },
+    {
+      "question": "Does Society Protocol cost anything to join?",
+      "answer": "Society Protocol does not publish a joining or membership fee. The VIP community links to a page for locking SPEC tokens, which does not show terms, and some badges can be issued through a SPEC lockup. The project also plans a SPEC token auction, but the [auction page](https://app.societyprotocol.io/auction) says it is coming soon and shows no price or date."
+    },
+    {
+      "question": "Is Society Protocol a place I can live?",
+      "answer": "No physical campus, residency or coliving program is listed. The movement is distributed and participation is online."
+    },
+    {
+      "question": "Are there jobs at Society Protocol?",
+      "answer": "The [roles page](https://societyprotocol.io/roles/) lists full-time remote positions, including full-stack and blockchain engineers, a project manager, a business developer and a co-founder CEO. The contribution guide says core team members who join before fundraising receive a SPEC token allocation, with salary only after initial fundraising."
+    },
+    {
+      "question": "How are contributors rewarded?",
+      "answer": "The [contribution guide](https://forum.societyprotocol.io/t/ways-to-contribute-to-the-society-protocol-movement-canonical-thread/90) describes retroactive rewards for exceptional contributions, with 5% of total SPEC supply set aside and distribution decided by governors."
+    },
+    {
+      "question": "What are accounts and badges?",
+      "answer": "Participants create an Ethereum-based account that builds up a history over time. [Badges](https://docs.societyprotocol.io/concepts/badges-and-accounts/) are verifiable credentials minted to that account, used for things like access, voting rights and records of contributions."
+    },
+    {
+      "question": "What is SPEC?",
+      "answer": "SPEC is the project's token, with a stated total supply of 10 billion. The [token page](https://app.societyprotocol.io/spec-token) lists 31% for the ICO and 27% for the treasury, among other allocations."
+    },
+    {
+      "question": "Where can I discuss or critique the ideas?",
+      "answer": "The [public forum](https://forum.societyprotocol.io) is described as a space for debate and includes a thread for issues and criticisms facing the project."
+    }
+  ]
+}

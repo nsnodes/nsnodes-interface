@@ -1,0 +1,119 @@
+{
+  "overview": [
+    {
+      "title": "What is Valley of the Commons?",
+      "text": "Valley of the Commons was a four-week pop-up village in Austria's Höllental valley for people exploring housing, production and shared ownership.",
+      "sources": [
+        "https://raw.githubusercontent.com/Valley-of-the-Commons/valley-commons-website/main/apply.html",
+        "https://www.commons-hub.at/events/valley-26"
+      ]
+    },
+    {
+      "title": "Who joins Valley of the Commons?",
+      "text": "The organizers described a village where builders, theorists, artisans and organizers moved in together. Participants could attend as many of the four themed weeks as they liked.\n\nMornings followed shared thematic paths, afternoons were for self-organized sessions and collaboration, and evenings included shared meals, hikes and fire circles.",
+      "sources": [
+        "https://commons-hub.at/post/gathering-the-energy-of-the-commons",
+        "https://raw.githubusercontent.com/Valley-of-the-Commons/valley-commons-website/main/apply.html",
+        "https://www.commons-hub.at/events/valley-26"
+      ]
+    },
+    {
+      "title": "Who was behind the village?",
+      "text": "The project came from the [Commons Hub](https://www.commons-hub.at/), a communal guesthouse and events venue. The site listed these collaborators: Adam Arvidsson, Charlie Fisher, Clara Gromaches, Daniel Figueiredo, Emil Fritsch, Felix Fritsch, Jeff Emmett, Koss, Lorenzo Patuzzo, Michel Bauwens, Nena Jain, Rashmi Abbigeri, Stefan Schütz, Una Wang and Veronica.\n\nCommunity partners included Hubs Network, Invisible Garden, Understories, P2P Foundation, Crypto Commons Association, Collaborative Finance, Akasha Hub, dOrg, FarmLab, MycoStack, Polis Labs and zkNetwork.",
+      "sources": [
+        "https://raw.githubusercontent.com/Valley-of-the-Commons/valley-commons-website/main/index.html",
+        "https://github.com/Valley-of-the-Commons/valley-commons-website"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Valley of the Commons grew out of the work of the Commons Hub in the Höllental, a former imperial summer retreat and wood-industry hub. A three-week hackathon and retreat in 2020, organized by Emil Fritsch, paved the way for the Commons Hub, which Fritsch co-founded.\n\nIn August 2025 the organizers [announced plans](https://commons-hub.at/post/commons-valley) for a popup village of four to six weeks in 2026. The team included veterans of Zuzalu and other popup villages.\n\nThe 2026 edition ran from 24 August to 20 September 2026. Organizers framed it as a step toward [a permanent site](https://commons-hub.at/post/gathering-the-energy-of-the-commons) for commons-based ways of producing, sharing and accruing value.",
+    "milestones": [
+      {
+        "label": "Commons Hub Precursor",
+        "detail": "2020 | 3-week hackathon and retreat"
+      },
+      {
+        "label": "Village Announced",
+        "detail": "August 2025"
+      },
+      {
+        "label": "Lending Pledges",
+        "detail": "Over €80k of a €200k Event Campus campaign, as of August 2025"
+      },
+      {
+        "label": "2026 Edition",
+        "detail": "24 August to 20 September 2026 | 4 themed weeks"
+      },
+      {
+        "label": "Participant Study",
+        "detail": "Polis Labs published findings in November 2026"
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/Valley-of-the-Commons/valley-commons-website/main/index.html",
+      "https://commons-hub.at/post/commons-valley",
+      "https://commons-hub.at/post/gathering-the-energy-of-the-commons",
+      "https://polislabs.substack.com/p/handling-our-own-house-learning-to"
+    ]
+  },
+  "location": "Valley of the Commons was held at the Commons Hub in Hirschwang, part of the municipality of Reichenau an der Rax, in Austria's Höllental valley. The valley is about an hour south of Vienna, and Vienna's international airport is under two hours away by rail.\n\nThe [Commons Hub](https://www.commons-hub.at/) is a communal guesthouse and events venue in the Austrian Alps. Its [guest areas](https://www.commons-hub.at/accommodation) include a lounge with a community library, a kitchen and a garden with a fire bowl and vegetable beds.",
+  "duration": "The 2026 edition lasted four weeks, from 24 August to 20 September 2026, and participants could join for as many weeks as they liked.\n\nThe weekly themes were Return of the Commons (24-30 August), Local Production & Value Accounting (31 August-6 September), Future Living (7-13 September) and Governance & Funding Models (14-20 September). No future edition had been announced as of this update.",
+  "amenities": [
+    "Event spaces",
+    "Fablab for hands-on prototyping",
+    "Atelier",
+    "Outdoor gym",
+    "Garden with fire bowl and vegetable beds",
+    "Lounge with community library and board games",
+    "Kitchen",
+    "Optional on-site rooms (paid separately in 2026)"
+  ],
+  "howToEnter": {
+    "text": "Applications for the 2026 edition are closed, and no future edition had been announced as of this update. You can join the newsletter on the [Valley of the Commons website](https://www.valleyofthecommons.com/) to hear about future events.\n\nFor 2026, applicants filled in an online form, chose their weeks and could add on-site housing. The form asked how they would contribute to the village.",
+    "linkText": "join the newsletter",
+    "linkUrl": "https://www.valleyofthecommons.com/"
+  },
+  "faqs": [
+    {
+      "question": "What is Valley of the Commons?",
+      "answer": "It was a four-week pop-up village at the Commons Hub in Austria's Höllental, focused on housing, production, decision-making and ownership in community."
+    },
+    {
+      "question": "When did Valley of the Commons take place?",
+      "answer": "The 2026 edition ran from 24 August to 20 September 2026 and has ended."
+    },
+    {
+      "question": "Is there a 2027 edition of Valley of the Commons?",
+      "answer": "No 2027 edition had been announced as of this update. You can sign up for news about future events on the [official website](https://www.valleyofthecommons.com/)."
+    },
+    {
+      "question": "Where is Valley of the Commons?",
+      "answer": "The village was held at the Commons Hub in Hirschwang, Reichenau an der Rax, about an hour south of Vienna."
+    },
+    {
+      "question": "Could people attend for only one week?",
+      "answer": "Yes. The 2026 application form said participants could attend as many weeks as they liked. Each week had its own theme."
+    },
+    {
+      "question": "What happened during a typical day?",
+      "answer": "Mornings followed shared thematic paths, afternoons were for self-organized sessions, collaboration and quiet time, and evenings included shared meals, long hikes, fire circles and late conversations. See the [event page](https://www.commons-hub.at/events/valley-26)."
+    },
+    {
+      "question": "What did the first week cover?",
+      "answer": "Return of the Commons was led by Michel Bauwens and Adam Arvidsson and explored the history and future of the commons."
+    },
+    {
+      "question": "Was accommodation available on site?",
+      "answer": "Yes. The 2026 application form offered on-site housing with several room types as an optional extra at additional cost, paid upfront with the registration fee."
+    },
+    {
+      "question": "Is Valley of the Commons meant to become permanent?",
+      "answer": "That is the stated aim. The organizers described [a permanent site of experimentation](https://commons-hub.at/post/gathering-the-energy-of-the-commons) with commons-based approaches, and the 2026 programme included work on proposals for permanent living in the valley."
+    },
+    {
+      "question": "What did participants say about the 2026 edition?",
+      "answer": "[Polis Labs](https://polis-labs.org/research/), a community partner, ran a focus group with four longer-stay participants. They praised the openness and creative programming, and criticised thin onboarding, broken shared agreements and limited ways to give feedback."
+    }
+  ]
+}

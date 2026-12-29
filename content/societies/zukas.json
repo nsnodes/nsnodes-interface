@@ -1,0 +1,114 @@
+{
+  "overview": [
+    {
+      "title": "What is Zukas?",
+      "text": "Zukas is a Zuzalu-network community in Kaş, on Turkey's Lycian coast, where builders working on public goods and governance live and work together.",
+      "sources": [
+        "https://zukas.city/"
+      ]
+    },
+    {
+      "title": "The Zukas City permanent node",
+      "text": "Zukas City (also written ZuKaş) is a permanent node of the Zuzalu network with seven houses around one agora, with an opening date of 1 November 2026. The official site lists 100 rooms and 120 m of beach.\n\nThe plan includes a library, labs, a long shared table and solar roofs. The first house listed, Logos, is dedicated to writing, philosophy and the library.",
+      "sources": [
+        "https://zukas.city/"
+      ]
+    },
+    {
+      "title": "Who joins Zukas?",
+      "text": "Zukas invites people building in public goods, governance, local economies and open tools. You can follow the community and ask questions on [Telegram](https://t.me/zuzalukas).\n\nThe site also describes local programs: coding for children, AI sessions at a science high school, work with the Kaş Youth Center and training for local businesses.",
+      "sources": [
+        "https://zukas.city/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Zukas began in 2021, when a small circle of builders started meeting in a borrowed café in Kaş for talks and workshops.\n\nIn September 2025 the community held a [pop-up city gathering](https://kascampus.com/) in the Zuzalu network, with guests in Kaş and at Patara. The program drew on the area's history: Patara was the assembly site of the ancient Lycian League, a federation of cities that voted together.\n\nThe project has since moved from pop-ups toward a permanent address. The official site dates the start of Season 03, and the opening of the permanent node, to 1 November 2026.",
+    "milestones": [
+      {
+        "label": "2021",
+        "detail": "First builders meet in a café in Kaş"
+      },
+      {
+        "label": "September 2025",
+        "detail": "Pop-up city gathering in Kaş and Patara | Sept 9-19"
+      },
+      {
+        "label": "1 November 2026",
+        "detail": "Season 03 opening date for the permanent node | 100 rooms, seven houses"
+      }
+    ],
+    "sources": [
+      "https://zukas.city/",
+      "https://kascampus.com/",
+      "https://www.zukas.city/"
+    ]
+  },
+  "location": "Zukas is based in Kaş, in Antalya province on Turkey's Lycian coast. The [stay page](https://zukas.city/stay/) places its seven villas above Bucak Bay, about 4 km from the center of Kaş.\n\nKaş was the ancient city of Antiphellos, whose theatre still faces the bay. Patara, where the Lycian League met, is about forty minutes away.\n\nThe closest airports listed are Dalaman (about 2.5 hours by road) and Antalya (about 3 hours).",
+  "duration": "Zukas City invites residents to live there for a month. The [application](https://zukas.city/stay/) also offers a 15-day trial, stays of 2-3 months or longer, team stays for four or more people, and retreats or cohorts.\n\nThe earlier pop-up format was shorter: the 2025 edition ran September 9-19.",
+  "pricing": "Zukas publishes monthly [early-registration prices](https://zukas.city/stay/) for the first 20 rooms, in USD per person:\n\nShared room: from $600 per month.\n\nPrivate room, land view: $1,000 per month.\n\nPrivate room, sea view: $1,300 per month.\n\nBreakfast and dinner, coworking and podcast studio access are included. Monthly stays and groups get special rates. Check whether early-registration rooms are still available when you apply.",
+  "amenities": [
+    "Breakfast and dinner",
+    "24/7 coworking",
+    "Podcast studio access",
+    "Fast internet",
+    "Library and labs",
+    "Community events",
+    "Beach access on the Lycian coast"
+  ],
+  "howToEnter": {
+    "text": "Every stay starts with one short [application](https://zukas.city/stay/). The form covers you, your work, your stay and final details.\n\nYou choose a stay type and length, and can ask for extras such as a podcast studio session, airport transfer or workshop space. No fixed cohort start date is published for resident stays.",
+    "linkText": "apply for a stay",
+    "linkUrl": "https://zukas.city/stay/"
+  },
+  "faqs": [
+    {
+      "question": "What is Zukas City?",
+      "answer": "Zukas City is a permanent node of the Zuzalu network in Kaş, Türkiye, described on the official site as seven houses around one agora. See [the plan](https://zukas.city/)."
+    },
+    {
+      "question": "Where is Zukas located?",
+      "answer": "Zukas is in Kaş, Antalya province, on Turkey's Lycian coast. Its villas sit above Bucak Bay, about 4 km from the town center."
+    },
+    {
+      "question": "How much does it cost to stay at Zukas?",
+      "answer": "Early-registration prices for the first 20 rooms start at $600 per month for a shared room, $1,000 for a private land-view room and $1,300 for a private sea-view room, per person. See [current rates](https://zukas.city/stay/)."
+    },
+    {
+      "question": "Are meals included?",
+      "answer": "Yes. Breakfast and dinner are included, along with coworking and podcast studio access."
+    },
+    {
+      "question": "How long can I stay at Zukas?",
+      "answer": "The application offers monthly stays, a 15-day trial, stays of 2-3 months and stays of more than 3 months."
+    },
+    {
+      "question": "How do I apply to Zukas?",
+      "answer": "Fill in the four-step [application form](https://zukas.city/stay/) with details about you, your work and your planned stay."
+    },
+    {
+      "question": "Can I bring a team or host a retreat?",
+      "answer": "Yes. The [application](https://zukas.city/stay/) includes team stays for four or more people, a house for your group, retreats or cohorts, and hosting an event."
+    },
+    {
+      "question": "Who is Zukas for?",
+      "answer": "The community invites people building in public goods, governance, local economies and open tools."
+    },
+    {
+      "question": "What happened at the 2025 Zukas pop-up?",
+      "answer": "The first pop-up edition ran September 9-19, 2025 in Kaş, with a gathering at Patara. Its [published program](https://www.zukas.city/) covered pluralist economy, governance, zero-knowledge voting, d/acc and a hackathon."
+    },
+    {
+      "question": "How is Kaş Campus related to Zukas?",
+      "answer": "[Kaş Campus](https://kascampus.com/) is a coliving and startup incubator whose community held the 2025 Zukas gathering. It lists the same monthly room prices as Zukas City."
+    },
+    {
+      "question": "How do I get to Zukas?",
+      "answer": "Fly to Dalaman or Antalya and travel to Kaş by road, about 2.5 hours from Dalaman or 3 hours from Antalya. Airport transfer can be requested on the application."
+    },
+    {
+      "question": "Where can I follow Zukas updates?",
+      "answer": "Updates are posted on [X](https://x.com/zuzalukas), [Telegram](https://t.me/zuzalukas) and [YouTube](https://www.youtube.com/@ZuKascommunity)."
+    }
+  ]
+}

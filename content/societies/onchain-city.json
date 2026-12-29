@@ -1,0 +1,109 @@
+{
+  "overview": [
+    {
+      "title": "What is Onchain City?",
+      "text": "Onchain City is a project now called Naytive, building software for founders and global citizens who handle banking and visas across borders.",
+      "sources": [
+        "https://www.edgecity.live/blog/introducing-the-2026-zee-prime-residents",
+        "https://naytive.com/terms"
+      ]
+    },
+    {
+      "title": "Who is Onchain City for?",
+      "text": "The project is aimed at people whose lives and businesses span more than one country. [Naytive](https://naytive.com/) covers business accounts and cards, company formation, compliance, visa and immigration services, invoicing, and travel day and tax tracking.\n\nIt is an online service, with no published residential campus or cohort program.",
+      "sources": [
+        "https://onchain.city/",
+        "https://naytive.com/terms",
+        "https://naytive.com/pricing"
+      ]
+    },
+    {
+      "title": "What did Onchain City set out to build?",
+      "text": "The original Onchain City site describes infrastructure for programmable cities, using secure data vaults, context-aware compliance agents and cryptographic verification. Its stated aim is cross-border services that are private by default.",
+      "sources": [
+        "https://onchain.city/about"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Onchain City was founded by Kim (Kimberly) Adams. A [June 2025 404Embassy interview](https://embassy.svit.la/p/kimberly-adams-from-dead-capital-to-liquid-nation) describes the project as building a new state OS, traces the idea to a simulated onchain city and discusses the Barbados Digital Free Zone as a first sandbox.\n\nThe project also gathered people in person, including an [Onchain House event in Dubai](https://luma.com/lvnpkrni) and a [session on privacy technology and digital nations](https://luma.com/fimxlsxi) in Buenos Aires during Devconnect.\n\nBy June 2026, Edge City was describing Adams as building [Naytive, previously Onchain City](https://www.edgecity.live/blog/introducing-the-2026-zee-prime-residents).",
+    "milestones": [
+      {
+        "label": "404Embassy Interview",
+        "detail": "June 2025 | Founder sets out the Onchain City idea"
+      },
+      {
+        "label": "Devconnect Session",
+        "detail": "November 2025 | Buenos Aires, on privacy technology and visa workflows"
+      },
+      {
+        "label": "Now Naytive",
+        "detail": "June 2026 | Edge City lists the project as Naytive, previously Onchain City"
+      }
+    ],
+    "sources": [
+      "https://embassy.svit.la/p/kimberly-adams-from-dead-capital-to-liquid-nation",
+      "https://luma.com/lvnpkrni",
+      "https://luma.com/fimxlsxi",
+      "https://www.edgecity.live/blog/introducing-the-2026-zee-prime-residents"
+    ]
+  },
+  "location": "Onchain City is an online project rather than a place you move to. The team publishes no campus, housing or special economic zone.\n\nNaytive Inc. is a Delaware corporation, and [its services](https://naytive.com/terms) are operated by Onchain Ventures FZE, licensed in the Ajman Free Zone in the United Arab Emirates. These are company registrations, not member facilities.",
+  "duration": "There is no published cohort, stay length or program calendar. Access to Naytive is through an ongoing account, and [paid subscriptions](https://naytive.com/terms) renew automatically until cancelled.",
+  "pricing": "These are Naytive software plans, not residency or citizenship fees. Prices are in US dollars and subject to change. See the [pricing page](https://naytive.com/pricing) for current terms.\n\nFree: $0 per month. Includes a multi-currency business account, a compliance calendar, 1 company, 1 read-only connected bank, 2 dashboards and AI support.\n\nPro: $199 per month, with one month free if paid yearly. Adds a relationship manager, human support, bookkeeping up to 150 transactions a month, up to 10 companies, 1 team member and monthly allowances for free currency and stablecoin conversion.\n\nCustom: quoted on request, for larger numbers of companies and higher bookkeeping volumes.\n\nTransaction fees apply, including $5 ACH transfers. Government, visa, tax and other third-party fees are charged separately.",
+  "amenities": [
+    "Multi-currency business account (eligibility rules apply)",
+    "Visa debit card issued by FV Bank",
+    "Compliance calendar",
+    "24/7 AI support",
+    "Company formation and compliance services (one-off fees may apply)",
+    "Visa and immigration services (separate service fee)",
+    "Invoicing",
+    "Travel day and tax tracking",
+    "Document vault",
+    "Bookkeeping and relationship manager (paid plans)"
+  ],
+  "howToEnter": {
+    "text": "There is no published citizenship or residency application. To use the product, open an account from the [Naytive pricing page](https://naytive.com/pricing).\n\nBusiness accounts are limited to businesses formed in the United States or another jurisdiction that Naytive and FV Bank support. FV Bank decides whether to open an account.",
+    "linkText": "open a Naytive account",
+    "linkUrl": "https://naytive.com/pricing"
+  },
+  "faqs": [
+    {
+      "question": "Is Onchain City now Naytive?",
+      "answer": "Yes. Edge City describes founder Kimberly Adams as building [Naytive, previously Onchain City](https://www.edgecity.live/blog/introducing-the-2026-zee-prime-residents)."
+    },
+    {
+      "question": "Is Onchain City a physical place?",
+      "answer": "No campus or housing is published. The project has held in-person events, but its current product, Naytive, is an online service."
+    },
+    {
+      "question": "Who founded Onchain City?",
+      "answer": "Kim (Kimberly) Adams is listed as the [founder of Onchain City](https://luma.com/lvnpkrni). No team page naming other founders is published on the project site."
+    },
+    {
+      "question": "How much does Onchain City cost?",
+      "answer": "Naytive, the current product, has a free plan, a Pro plan at $199 per month and a custom plan. Transaction and third-party fees can apply. See [current pricing](https://naytive.com/pricing)."
+    },
+    {
+      "question": "How do I join Onchain City?",
+      "answer": "There is no published membership application. You can [open a Naytive account](https://naytive.com/pricing)."
+    },
+    {
+      "question": "Is Naytive a bank?",
+      "answer": "No. Naytive says it is a financial technology company. [Banking services are provided by FV Bank International](https://naytive.com/terms), and deposits there are not FDIC insured."
+    },
+    {
+      "question": "Who can open a business account?",
+      "answer": "Accounts are currently limited to businesses validly formed in the United States or another jurisdiction that Naytive and FV Bank support. Restricted countries and sanctions rules apply under the [terms](https://naytive.com/terms)."
+    },
+    {
+      "question": "Does Naytive guarantee a visa?",
+      "answer": "No. The [terms](https://naytive.com/terms) state that approval, processing time and visa conditions cannot be guaranteed. Government and other third-party fees are separate."
+    },
+    {
+      "question": "Does Onchain City offer citizenship or residency?",
+      "answer": "No citizenship or residency program of its own is published. Naytive offers visa and immigration services, and decisions rest with the relevant authorities."
+    }
+  ]
+}

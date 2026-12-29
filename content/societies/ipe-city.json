@@ -1,0 +1,122 @@
+{
+  "overview": [
+    {
+      "title": "What is Ipê City?",
+      "text": "Ipê City is a frontier tech community in Florianópolis, Brazil, where builders learn, test products in real settings and join month-long pop-up villages.",
+      "sources": [
+        "https://www.ipe.city/",
+        "https://docs.ipe.city/"
+      ]
+    },
+    {
+      "title": "Who joins Ipê City?",
+      "text": "Developers, designers, researchers, founders, operators and writers take part, along with people experienced in governance, education, healthcare, energy and cities. You do not need to be a developer.\n\nIpê City reports that more than 1,000 builders from 21+ countries have taken part so far. English is the main language for events, with Portuguese onboarding and support available.",
+      "sources": [
+        "https://www.ipe.city/"
+      ]
+    },
+    {
+      "title": "What happens at Ipê Village?",
+      "text": "Ipê Village is the community's month-long pop-up in the Jurerê Internacional neighborhood of Florianópolis. Participants live nearby, cowork, attend events and build prototypes during a buildathon.\n\nThe 2026 edition ran hacker houses alongside a [main hub at Founder Haus](https://docs.ipe.city/) and closed with a [Demo Day](https://news.ipe.city/p/ipe-news-36-ipe-village-demo-day).",
+      "sources": [
+        "https://docs.ipe.city/",
+        "https://news.ipe.city/p/ipe-news-36-ipe-village-demo-day",
+        "https://news.ipe.city/p/ipe-news-37-village-2026-recap-liquid"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Ipê City began as meetups about network states that Jean Hansen started hosting in January 2023, after an invitation from Balaji Srinivasan. The group later described itself as a startup society in its [introductory post](https://news.ipe.city/p/introducing-ipe-city), and held a Startup Society Conference in Brazil the same year.\n\nThe first month-long Ipê Village took place in Jurerê Internacional in 2025. A second edition followed in April 2026.\n\nIn 2026 the team announced a [permanent Hacker House in Jurerê](https://news.ipe.city/p/ipe-news-37-village-2026-recap-liquid), and in October Jean presented Ipê City's first permanent hub in Florianópolis at the Network State Conference in Singapore.",
+    "milestones": [
+      {
+        "label": "Meetups Begin",
+        "detail": "January 2023 | Network state meetups"
+      },
+      {
+        "label": "First Ipê Village",
+        "detail": "April 22 to May 22, 2025 | 170+ residents"
+      },
+      {
+        "label": "Second Ipê Village",
+        "detail": "April 6 to 30, 2026 | 535 check-ins"
+      },
+      {
+        "label": "Permanent Hub",
+        "detail": "Presented October 2026 | Florianópolis"
+      }
+    ],
+    "sources": [
+      "https://news.ipe.city/p/introducing-ipe-city",
+      "https://news.ipe.city/p/fund-the-city-of-the-future",
+      "https://luma.com/s331m12v",
+      "https://news.ipe.city/p/launching-ipe-village-2026",
+      "https://news.ipe.city/p/ipe-news-36-ipe-village-demo-day",
+      "https://news.ipe.city/p/ipe-news-37-village-2026-recap-liquid",
+      "https://news.ipe.city/p/ipe-news-58-openai-releases-hundreds"
+    ]
+  },
+  "location": "Ipê City is based in Florianópolis, on Santa Catarina Island in southern Brazil. Its pop-up village takes place in Jurerê Internacional, a neighborhood in the north of the island.\n\nIn 2026 the main hub and coworking space was [Founder Haus](https://www.founderhaus.club/), at Av. dos Merlins, 156. Themed hacker houses nearby included an AI House and a Privacy House.\n\nSome activities also run online, so members do not have to live in Florianópolis. The full experience, including the Village and the permanent hub, involves taking part in person.",
+  "duration": "Ipê Architect is an annual membership. Ipê Village is the month-long, in-person part of the program; the 2027 edition is listed on the [official site](https://www.ipe.city/) with dates still to be announced.\n\nIpê City also describes tech residencies at Ipê Houses, where a small group spends one week living and working together on AI, privacy, robotics or onchain systems.",
+  "pricing": "Ipê Architect: $600 per year, by application, payable only after approval. It includes Ipê Village 2027 (the full month of events, the buildathon and daily breakfast). See the [official site](https://www.ipe.city/) for current terms.\n\nExplorer: free. It covers platform access, selected open workshops and events, and community updates. It does not include the Village.\n\nAccommodation is not part of the listed price. The Village accommodation add-on and Village day passes are paused until 2027 dates are confirmed.",
+  "amenities": [
+    "Ipê Village 2027 events for the full month (Architect)",
+    "Buildathon with $10K+ in prizes (Architect)",
+    "Daily breakfast during Ipê Village (Architect)",
+    "Monthly online and in-person workshops on frontier tech (Architect)",
+    "Private sessions and office hours with specialists (Architect)",
+    "50% off accommodation at Ipê Residencies outside the Village, subject to availability (Architect)",
+    "Onchain credentials and remote work opportunity matching (Architect)",
+    "Platform access, selected open events and community updates (Explorer)"
+  ],
+  "howToEnter": {
+    "text": "Apply for the Ipê Architect membership through the [Ipê City application page](https://www.ipe.city/village2027#architect). Membership is by application and you pay only after approval. Applicants can also ask to be considered for one of the residency hacker houses.\n\nThe free Explorer tier is a way to follow the community and attend selected open events before applying.",
+    "linkText": "apply now",
+    "linkUrl": "https://www.ipe.city/village2027#architect"
+  },
+  "faqs": [
+    {
+      "question": "What is Ipê City?",
+      "answer": "Ipê City is a frontier tech community based in Florianópolis, Brazil. It runs month-long pop-up villages, workshops, residencies and online activities for people building in areas such as AI, privacy, robotics and onchain systems."
+    },
+    {
+      "question": "How much does it cost to join Ipê City?",
+      "answer": "The Ipê Architect membership is listed at $600 per year and includes Ipê Village 2027. The Explorer tier is free but does not include the Village. Check the [official site](https://www.ipe.city/) for current terms."
+    },
+    {
+      "question": "When is Ipê Village 2027?",
+      "answer": "The official site lists Ipê Village 2027 in Jurerê Internacional, Florianópolis, with dates to be announced. Applications are open."
+    },
+    {
+      "question": "How do I apply to Ipê City?",
+      "answer": "Submit an [Architect application](https://www.ipe.city/village2027#architect). You only pay after you are approved."
+    },
+    {
+      "question": "Is accommodation included with Ipê Village?",
+      "answer": "No accommodation is included in the Architect price. The Village accommodation add-on is paused until dates are confirmed. In 2026, residents booked their own hotel or Airbnb near the main hub."
+    },
+    {
+      "question": "Do I need to be a developer to join Ipê City?",
+      "answer": "No. Projects also need designers, researchers, founders, operators, writers and people with experience in governance, education, healthcare, energy and cities."
+    },
+    {
+      "question": "Do I need to live in Florianópolis?",
+      "answer": "No. Some activities are online. Ipê Village and the permanent hub are in Florianópolis, so the full experience includes taking part in person."
+    },
+    {
+      "question": "What language does the Ipê City community use?",
+      "answer": "English is the main language for events and collaboration. Portuguese onboarding and support are available."
+    },
+    {
+      "question": "Are grants or jobs guaranteed?",
+      "answer": "No. Grants and prizes are competitive, bounties depend on partner demand, and work opportunities depend on a member's skills, contribution record and fit."
+    },
+    {
+      "question": "How large were past Ipê Village editions?",
+      "answer": "Organizers report [170+ residents](https://news.ipe.city/p/launching-ipe-village-2026) for the 2025 edition. Their [2026 recap](https://news.ipe.city/p/ipe-news-37-village-2026-recap-liquid) reports 535 check-ins over the month, which is a different measure from a resident count."
+    },
+    {
+      "question": "Where can I follow Ipê City?",
+      "answer": "Ipê City publishes a [newsletter](https://news.ipe.city/), an [event calendar](https://luma.com/ipecity) and a [Discord server](https://discord.gg/QKwh8deMPx)."
+    }
+  ]
+}

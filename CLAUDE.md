@@ -9,9 +9,21 @@ This is a Next.js 15 application using the App Router, React 19, TypeScript, and
 ## Development Commands
 
 - **Development server**: `npm run dev` (runs with Turbopack)
-- **Production build**: `npm run build` (builds with Turbopack)
+- **Production build**: `npm run build` (`next build`; only `dev` passes `--turbopack` in package.json)
 - **Start production server**: `npm run start`
-- **Lint**: `npm run lint` (ESLint with Next.js config)
+- **Lint**: `npm run lint` (ESLint with Next.js config). Lint errors fail the build — see `DEVELOPMENT_GUIDELINES.md` (unescaped JSX entities, unused vars/imports).
+- **E2E tests**: `npm run test:e2e` (Playwright, Chromium only, specs in `tests/`). It starts `npm run dev` itself (CI uses build + start) against `http://127.0.0.1:3000`. Single test: `npx playwright test tests/content.spec.ts -g "<title>"`.
+- No unit-test runner is configured.
+
+## Data Flow, Scripts and Environment
+
+- Societies and events live in Supabase (migrations in `supabase/migrations/`); societies originate in Airtable. `scripts/sync-*.js` and `scripts/migrate-*.js` copy Airtable → Supabase (e.g. `sync-new-and-recently-changed.js` supports `--dry-run`). Run with `node scripts/<name>.js`; they need `AIRTABLE_API_KEY`, `AIRTABLE_BASE_ID` and Supabase credentials in `.env.local`.
+- Adding a society has a dedicated `add-society` skill and `new-societies-template.md`.
+- Env vars read by the app: `NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_GA_ID`, `NEXT_PUBLIC_SITE_ENV`, `NSNODES_ENV`, `NSKIDS_PASSWORD` (kids password gate), `QUIZ_HASH_SALT` (quiz), `BASIC_AUTH_USER`/`BASIC_AUTH_PASS`.
+- `proxy.ts` is the Next.js proxy (middleware) file: it injects an `x-pathname` request header and contains basic-auth logic for `test.nsnodes.com` that is currently bypassed.
+- Public REST API: `app/api/v1/{events,societies}`, documented in `docs/api-documentation.md`; `packages/api/` holds the API package and docs.
+- Other routes: `app/quiz` (network-state quiz; hidden from nav and search while under review; "NS" = Network State, never invent domain facts), plus `argentina`, `nskids`, `vc`, `funding`, `jobs`, `events`, `tooling`, `investment-dao`.
+- Server actions in `lib/actions/` also cover `societies-radar`, `quiz`, `kids`, `articles`, `substack`; manual/popup event data is in `lib/data/` (see `lib/data/MANUAL_EVENTS_README.md`).
 
 ## Architecture
 

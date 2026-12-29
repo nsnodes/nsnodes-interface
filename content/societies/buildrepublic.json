@@ -1,0 +1,114 @@
+{
+  "overview": [
+    {
+      "title": "What is build_republic?",
+      "text": "build_republic is a network for people who want to work on local projects, meet collaborators and join city communities through the build_cities platform.",
+      "sources": [
+        "https://build-republic.gitbook.io/build_docs/introduction/what-is-build_republic",
+        "https://build-republic.gitbook.io/build_docs/platform/onboarding"
+      ]
+    },
+    {
+      "title": "Who joins build_republic?",
+      "text": "The platform is aimed at people who want to start or support projects where they live, find collaborators and discover physical hubs.\n\nIts [published values](https://build-republic.gitbook.io/build_docs/introduction/values) include in-person engagement over online engagement, creating over consuming, and shipping early and often.",
+      "sources": [
+        "https://build-republic.gitbook.io/build_docs/introduction/values",
+        "https://build-republic.gitbook.io/build_docs/platform/navigating/udayos",
+        "https://buildcities.com/"
+      ]
+    },
+    {
+      "title": "How build_republic relates to build_cities",
+      "text": "You will see both names. The documentation uses build_republic, while the website now presents the platform as build_cities, a Civic Operating System for towns and cities.\n\nThe [Terms of Use](https://build-republic.gitbook.io/build_docs/legal/terms-of-use) name Build Republic, Inc. as the company behind the platform.",
+      "sources": [
+        "https://buildcities.com/",
+        "https://build-republic.gitbook.io/build_docs/introduction/vision",
+        "https://build-republic.gitbook.io/build_docs/legal/terms-of-use"
+      ]
+    }
+  ],
+  "history": {
+    "text": "build_republic grew out of an effort to build a protocol for startup cities. In an [October 2022 interview](https://www.startupcities.com/p/interview-building-web3-cities), Angelo Alessio is identified as founder, with Ronald Maduka and Nick Smoot as co-founders. The team had formed online, and Alessio had published a white paper about a year earlier.\n\nThe public beta launched in October 2022. The team described physical hubs as the in-person access points to the protocol, with Coeur d'Alene, Idaho as an early anchor.\n\nIn May 2026, Nevada's Battle Born Growth program launched [Build Nevada](https://goed.nv.gov/newsroom/battle-born-growth-launches-build-nevada-to-connect-founders-with-capital-and-growth-opportunities/), a platform for founders seeking capital and growth. The announcement links to buildcities.com and names Smoot as co-founder of Build_, its name for the network behind the platform.",
+    "milestones": [
+      {
+        "label": "White Paper",
+        "detail": "Published by Angelo Alessio about a year before October 2022"
+      },
+      {
+        "label": "Public Beta",
+        "detail": "Launched in October 2022"
+      },
+      {
+        "label": "Build Nevada",
+        "detail": "Announced by Battle Born Growth in May 2026"
+      }
+    ],
+    "sources": [
+      "https://www.startupcities.com/p/interview-building-web3-cities",
+      "https://goed.nv.gov/newsroom/battle-born-growth-launches-build-nevada-to-connect-founders-with-capital-and-growth-opportunities/"
+    ]
+  },
+  "location": "build_republic is not tied to a single campus. It is an online platform organised around cities, where members join a city and see its people, projects, challenges, [hubs](https://build-republic.gitbook.io/build_docs/platform/navigating/hubs) and events.\n\nHubs are physical spaces such as coworking sites, makerspaces and event venues. Each listing shows a development phase that runs from ideation to active, so not every listed hub is open yet.\n\nMembers can [nominate new cities](https://build-republic.gitbook.io/build_docs/platform/engaging/adding-a-new-city). A nomination that reaches 50 upvotes within 90 days is added to the map.",
+  "duration": "The public documentation describes no fixed term, cohort or residency length for build_republic. Members keep an account and take part when they choose, and each event has its own date.",
+  "amenities": [
+    "City communities with members, projects, challenges, hubs and events",
+    "Project pages for sharing work and finding collaborators",
+    "Directory of physical hubs, including coworking spaces and makerspaces",
+    "Events listings covering in-person, virtual and hybrid gatherings",
+    "UdayOS (Udayos), an AI guide for finding people, projects, hubs and jobs",
+    "Economy maps of local companies for many cities",
+    "Video rooms and livestreams",
+    "A smart wallet on the Base network"
+  ],
+  "howToEnter": {
+    "text": "Anyone can browse projects, cities, networks and hubs on [build_cities](https://app.buildcities.com) without an account. To comment, join a city or hub, or post a project, select Sign In and use Discord, Google or email.\n\nThe Terms of Use require account holders to be at least 18. The [onboarding guide](https://build-republic.gitbook.io/build_docs/platform/onboarding) describes no application or interview for creating an account. Some events require the host to approve your request to attend.",
+    "linkText": "sign in on build_cities",
+    "linkUrl": "https://app.buildcities.com"
+  },
+  "faqs": [
+    {
+      "question": "What is build_republic?",
+      "answer": "build_republic is a network and online platform, now presented as build_cities, for joining city communities, sharing projects, finding hubs and attending events. The [documentation](https://build-republic.gitbook.io/build_docs/introduction/what-is-build_republic) calls its approach a Civic Operating System."
+    },
+    {
+      "question": "How do I join build_republic?",
+      "answer": "Go to [app.buildcities.com](https://app.buildcities.com), select Sign In and choose Discord, Google or email. Email sign-up sends you a login link. You can then join a city."
+    },
+    {
+      "question": "Who founded build_republic?",
+      "answer": "A [2022 interview](https://www.startupcities.com/p/interview-building-web3-cities) identifies Angelo Alessio as founder, with Ronald Maduka as co-founder and technical lead and Nick Smoot as co-founder leading real estate and community."
+    },
+    {
+      "question": "How much does build_republic cost?",
+      "answer": "The public documentation reviewed for this page does not list a membership price. The [Terms of Use](https://build-republic.gitbook.io/build_docs/legal/terms-of-use), last updated in July 2023, allow for a subscription tier if the company chooses to offer one, so check current terms before relying on any assumption about cost."
+    },
+    {
+      "question": "Is build_republic a residential community or pop-up city?",
+      "answer": "The documentation does not describe a residency, campus or pop-up cohort. It describes an online platform organised around cities, with physical hubs and events."
+    },
+    {
+      "question": "What events does build_republic run?",
+      "answer": "The [events guide](https://build-republic.gitbook.io/build_docs/get-involved/events) lists weekly coworking and meetups, build_ Circles, showcases and summits. Past gatherings include Building Network States sessions [in Denver during ETH Denver](https://luma.com/29qaszqd) and [in Dubai](https://luma.com/bnsdubai)."
+    },
+    {
+      "question": "How do I add my city to build_republic?",
+      "answer": "Use [City Nominations](https://build-republic.gitbook.io/build_docs/platform/engaging/adding-a-new-city) to submit a city with at least four photos. Each member has three votes, and a city needs 50 upvotes within 90 days to be added."
+    },
+    {
+      "question": "Can I list a coworking space or makerspace?",
+      "answer": "Yes. The [hub listing form](https://build-republic.gitbook.io/build_docs/platform/engaging/listing-a-hub) asks for photos, a name, a description, an address and a development phase. Hubs can also be set to private."
+    },
+    {
+      "question": "What is UdayOS?",
+      "answer": "[UdayOS](https://buildcities.com/meet-udayos) is the platform's AI guide. It suggests people, hubs, projects and jobs that match your profile. The documentation notes that it can make mistakes, so check important information."
+    },
+    {
+      "question": "Do I need a crypto wallet to use build_republic?",
+      "answer": "You can sign in with Discord, Google or email. The [account guide](https://build-republic.gitbook.io/build_docs/platform/engaging/managing-your-account) says every member has a smart wallet on Base, and you can also connect an existing wallet."
+    },
+    {
+      "question": "How do I contact build_republic?",
+      "answer": "Use the Contact button in the app or email collective@buildcities.com, as listed on the [support page](https://build-republic.gitbook.io/build_docs/get-involved/support)."
+    }
+  ]
+}

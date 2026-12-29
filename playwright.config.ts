@@ -1,4 +1,19 @@
+import { existsSync } from 'node:fs';
 import { defineConfig, devices } from '@playwright/test';
+
+const isCI = !!process.env.CI;
+
+// Playwright's 'chrome' channel resolves to a fixed system path (e.g.
+// /opt/google/chrome/chrome on Linux) that exists on GitHub runners but not
+// in every sandbox. Only request the branded channel when that exact binary
+// is present; otherwise fall back to the bundled Chromium, which runs the
+// same tests.
+const CHROME_PATHS: Record<string, string> = {
+  linux: '/opt/google/chrome/chrome',
+  darwin: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+};
+const chromeChannel =
+  isCI && existsSync(CHROME_PATHS[process.platform] ?? '') ? 'chrome' : undefined;
 
 /**
  * Read environment variables from file.
@@ -16,17 +31,17 @@ export default defineConfig({
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
-  forbidOnly: !!process.env.CI,
+  forbidOnly: isCI,
   /* Retry on CI only */
-  retries: process.env.CI ? 2 : 0,
+  retries: isCI ? 2 : 0,
   /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 1 : undefined,
+  workers: isCI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  reporter: isCI ? 'github' : 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
-    // baseURL: 'http://localhost:3000',
+    baseURL: 'http://127.0.0.1:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
@@ -36,17 +51,10 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
-    },
-
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
+      use: {
+        ...devices['Desktop Chrome'],
+        ...(chromeChannel ? { channel: chromeChannel } : {}),
+      },
     },
 
     /* Test against mobile viewports. */
@@ -71,9 +79,10 @@ export default defineConfig({
   ],
 
   /* Run your local dev server before starting the tests */
-  // webServer: {
-  //   command: 'npm run start',
-  //   url: 'http://localhost:3000',
-  //   reuseExistingServer: !process.env.CI,
-  // },
+  webServer: {
+    command: isCI ? 'npm run build && npm run start' : 'npm run dev',
+    url: 'http://127.0.0.1:3000',
+    reuseExistingServer: !process.env.CI,
+    timeout: 180 * 1000,
+  },
 });

@@ -1,0 +1,115 @@
+{
+  "overview": [
+    {
+      "title": "What is Isla de LOBOS?",
+      "text": "Isla de LOBOS is a proposed DAO that aims to collectively buy and govern a 1,250-hectare island in Uruguay. The island has not been bought yet.",
+      "sources": [
+        "https://isladelobos.xyz/",
+        "https://isladelobos.xyz/lobos-whitepaper"
+      ]
+    },
+    {
+      "title": "Who joins Isla de LOBOS?",
+      "text": "Members are called Voyagers. The project describes them as builders rather than buyers, and invites people such as scientists, students, engineers, IT specialists, mothers and artists.\n\nYou apply with a short form, and the active Voyagers vote on who joins. The final step is a two-day visit to the land.",
+      "sources": [
+        "https://isladelobos.xyz/"
+      ]
+    },
+    {
+      "title": "What is planned for the island",
+      "text": "The plan sets aside 750 hectares as a permanent biodiversity reserve, with 250 hectares for residential use and 250 for agriculture. The design has no private cars and includes up to 1,000 units.\n\nThese are plans described in a [draft white paper](https://isladelobos.xyz/lobos-whitepaper), not existing facilities.",
+      "sources": [
+        "https://isladelobos.xyz/",
+        "https://isladelobos.xyz/lobos-whitepaper"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Isla de LOBOS is at the proposal stage. Its [white paper](https://isladelobos.xyz/lobos-whitepaper), version 0.11 dated September 2026, is labelled a draft for discussion, and the project site lists Phase I (foundation and acquisition) as in progress.\n\nThe same river island was the subject of an earlier project called \"The Island\", which also planned a token called Lobo$. In May 2023, [Montevideo Portal reported](https://www.montevideo.com.uy/Noticias/Una-ciudad-en-una-isla-en-Rio-Negro-un-proyecto-que-promete-y-vende-pero-sin-autorizacion-uc854665) that officials said no permit process had been started and that flooding was a serious constraint. The project's operations lead said at the time that authorizations had been started.\n\nIn August 2023, the investor group [formally presented the project](https://rionegroahora.com/2023/08/21/inversores-de-la-isla-de-lobos-se-reunieron-con-autoridades-de-la-intendencia-de-rio-negro/) to the Río Negro departmental government. We found no confirmation of current permit status, or of how the earlier project relates to the current one.",
+    "milestones": [
+      {
+        "label": "White paper",
+        "detail": "Version 0.11 draft | September 2026"
+      },
+      {
+        "label": "Current stage",
+        "detail": "Phase I: foundation and acquisition, in progress"
+      },
+      {
+        "label": "Next gate",
+        "detail": "Escrow released only when Voyager #333 is confirmed"
+      }
+    ],
+    "sources": [
+      "https://isladelobos.xyz/",
+      "https://isladelobos.xyz/lobos-whitepaper",
+      "https://www.montevideo.com.uy/Noticias/Una-ciudad-en-una-isla-en-Rio-Negro-un-proyecto-que-promete-y-vende-pero-sin-autorizacion-uc854665",
+      "https://libreentrerios.com/ciudad-privada-y-una-isla-con-moneda-propia-en-el-rio-uruguay/",
+      "https://rionegroahora.com/2023/08/21/inversores-de-la-isla-de-lobos-se-reunieron-con-autoridades-de-la-intendencia-de-rio-negro/"
+    ]
+  },
+  "location": "Isla de LOBOS is centred on a 1,250-hectare river island in the Río Negro department of Uruguay, where the Río Negro meets the Río Uruguay (about 33°23′S, 58°22′W). It sits about 3 km from Villa Soriano, around 20 minutes by boat, and the project puts Buenos Aires about three hours away.\n\nThe project [states that the island has not yet been purchased](https://isladelobos.xyz/lobos-whitepaper). It is a different place from the Isla de Lobos off the coast of Maldonado.",
+  "duration": "No minimum or maximum stay and no residency terms are published. The one defined visit is Phase 0: two days on the land, including a night on the island.\n\nThe homepage says the LOBO$ attached to a key is staked for 36 months. The project's white paper also refers to 12 months, so confirm the term before paying.",
+  "pricing": "Keys are sold on a rising price ladder, [as listed on the project site](https://isladelobos.xyz/) on 28 December 2026. Key #1 is priced at USD 4.20 and key #555 at USD 160,839, with the price increasing as keys sell. Build costs are separate. The application form currently refers to key #34, and the site's text does not state the price of that key.\n\nThe first 333 keys are meant to raise USD 3,319,575 to acquire the island. Contributions are held in a smart contract until Voyager #333 is confirmed. If the 333 places never fill, funds are returned net of network fees. No closing date was published when we checked; the site says it will be announced when the escrow opens.\n\nThe project warns that acquiring a key can result in total loss of the amount paid. It also says its draft is not an offer to sell any security, token or interest in land.",
+  "amenities": [
+    "A key that carries membership and a vote",
+    "1,000 LOBO$ staked with each key",
+    "Phase 0 basecamp: two days on the land with a night on the island",
+    "Planned: 750-hectare permanent biodiversity reserve",
+    "Planned: 250 hectares of agricultural land",
+    "Planned: marina and airstrip",
+    "Planned: DAO-run eco-tourism bungalows",
+    "Planned: convention and hacker centre"
+  ],
+  "howToEnter": {
+    "text": "Start with the [application form](https://isladelobos.xyz/#apply), which asks what you would build and what you would argue about. The project says a real person reads it, and the active Voyagers then vote on entry. The last step is the Phase 0 basecamp: two days on the land, with the boundary walked and the documents open.\n\nRead the [white paper](https://isladelobos.xyz/lobos-whitepaper) and its risk section before paying anything. The island is not yet owned by the project, and a key can result in total loss.",
+    "linkText": "apply here",
+    "linkUrl": "https://isladelobos.xyz/#apply"
+  },
+  "faqs": [
+    {
+      "question": "What is Isla de LOBOS?",
+      "answer": "It is a proposal to collectively buy and govern a 1,250-hectare river island in Uruguay. Members, called Voyagers, hold keys that carry membership and a vote."
+    },
+    {
+      "question": "Who is behind Isla de LOBOS?",
+      "answer": "No team is named. The [white paper](https://isladelobos.xyz/lobos-whitepaper) describes this as the largest remaining gap."
+    },
+    {
+      "question": "Has Isla de LOBOS bought the island?",
+      "answer": "No. The [white paper](https://isladelobos.xyz/lobos-whitepaper) says the island has not yet been purchased, and that the acquisition may not proceed."
+    },
+    {
+      "question": "Can I live on Isla de LOBOS today?",
+      "answer": "No residential community is described as operating there. Housing and other facilities are planned for later phases, and no residency terms are published."
+    },
+    {
+      "question": "How do I join Isla de LOBOS?",
+      "answer": "Fill in the [application form](https://isladelobos.xyz/#apply). Active Voyagers vote on each applicant, and the process ends with a two-day basecamp on the land."
+    },
+    {
+      "question": "How much does a key cost?",
+      "answer": "The price rises as keys sell. The site lists USD 4.20 for key #1 and USD 160,839 for key #555, with build costs separate. The application form currently refers to key #34, and the site's text does not state the price of that key."
+    },
+    {
+      "question": "How many keys are there?",
+      "answer": "The project site says there are 1,000 keys for the island. The first 333 are intended to fund the land purchase."
+    },
+    {
+      "question": "What happens to my money if the first 333 places do not fill?",
+      "answer": "The project says funds are held in a smart contract and returned, net of the network fees for returning them. No closing date was published when we checked. It also warns that acquiring a key can result in total loss of the amount paid."
+    },
+    {
+      "question": "Does a key give me legal ownership of land?",
+      "answer": "Do not assume so. The project says its draft is not an offer to sell any interest in land, and its white paper says the legal instrument has not been tested in a contested case or reviewed by a regulator."
+    },
+    {
+      "question": "Are there permits to build on the island?",
+      "answer": "We found no confirmation of current permits. In May 2023, officials [told Uruguayan media](https://www.montevideo.com.uy/Noticias/Una-ciudad-en-una-isla-en-Rio-Negro-un-proyecto-que-promete-y-vende-pero-sin-autorizacion-uc854665) that no process had started for an earlier project on the same island, and flagged flooding as a serious constraint."
+    },
+    {
+      "question": "Is this the Isla de Lobos near Punta del Este?",
+      "answer": "No. This project concerns a river island where the Río Negro meets the Río Uruguay, not the island off the coast of Maldonado."
+    }
+  ]
+}

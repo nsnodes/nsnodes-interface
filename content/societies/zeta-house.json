@@ -1,0 +1,124 @@
+{
+  "overview": [
+    {
+      "title": "What is Zeta House?",
+      "text": "Zeta House is a coliving and coworking house in East Austin, Texas, for people working on technology, entrepreneurship and startup society projects.",
+      "sources": [
+        "https://zeta.house/",
+        "https://zeta.house/events/launching-zeta-house-in-austin-texas"
+      ]
+    },
+    {
+      "title": "Who joins Zeta House?",
+      "text": "The house is aimed at residents who want to live and work in the same place and take part in a shared community. The [application](https://zeta.house/apply) asks about your work or projects and lists interests including entrepreneurship, building technology, developing community, arts and music.\n\nThe stated core values are trust, community, growth and a focus on the future.",
+      "sources": [
+        "https://zeta.house/apply",
+        "https://zeta.house/about"
+      ]
+    },
+    {
+      "title": "How Zeta House is set up",
+      "text": "The house has [six furnished rooms](https://zeta.house/rooms), and each comes with a workspace in the on-site office. It describes itself as an experiment in alternative living and governance, and refers to the idea of the network state.",
+      "sources": [
+        "https://zeta.house/rooms",
+        "https://zeta.house/about",
+        "https://zeta.house/events/launching-zeta-house-in-austin-texas"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Zeta House was founded in 2024 by Roger Qiu, and grew out of experience with short-term rentals that lacked reliable places to work. The founder's essay [Why Austin?](https://zeta.house/events/why-austin) traces the idea to early 2023 and explains how Austin was chosen after looking at cities including San Francisco, Los Angeles, Phoenix and Houston.\n\nThe house [opened on September 22, 2024](https://zeta.house/events/zeta-house-opening) with its first residents. By the [first anniversary](https://zeta.house/events/first-year-anniversary-with-texas-bbq) in October 2025, it reported having welcomed more than 50 residents in total.\n\nIn November 2025 it presented [Protocol Embassy](https://zeta.house/events/friendsgiving-2025-presenting-protocol-embassy), a proposed 1-3 month off-season residency to be piloted in Austin.",
+    "milestones": [
+      {
+        "label": "Idea",
+        "detail": "Early 2023, during a search for a US site for Matrix AI"
+      },
+      {
+        "label": "Opening",
+        "detail": "September 22, 2024 | six bedrooms in East Austin"
+      },
+      {
+        "label": "First Anniversary",
+        "detail": "October 2025 | 50+ residents welcomed to date"
+      },
+      {
+        "label": "Protocol Embassy",
+        "detail": "Announced November 2025 as a 1-3 month residency pilot"
+      }
+    ],
+    "sources": [
+      "https://zeta.house/about",
+      "https://zeta.house/events/why-austin",
+      "https://zeta.house/events/zeta-house-opening",
+      "https://zeta.house/events/first-year-anniversary-with-texas-bbq",
+      "https://zeta.house/events/friendsgiving-2025-presenting-protocol-embassy",
+      "https://luma.com/nh7e3re6"
+    ]
+  },
+  "location": "Zeta House is at 1310 E 2nd St, Austin, TX 78702, in the East Cesar Chavez neighborhood. The [location page](https://zeta.house/location) puts Sixth Street about a 5 minute walk away, and Lady Bird Lake about 15 minutes on foot.\n\nDowntown and Capital Factory are around a 20 minute walk. The house itself has a shaded deck, a backyard and a garden.",
+  "duration": "Zeta House offers [1-month rolling, 6-month and 12-month memberships](https://zeta.house/membership). On the rolling plan, written notice is due at least 30 nights before the intended move-out date, otherwise another 30-night cycle begins.",
+  "amenities": [
+    "Furnished private bedroom with a smart lock",
+    "Coworking office with 24/7 access",
+    "Sit/stand desks, smart TVs and whiteboards",
+    "Symmetric 1 Gbps Google Fiber with WiFi 6E",
+    "Fully equipped kitchen",
+    "On-site laundry",
+    "Lounge with library, chess, Go and other games",
+    "Shaded deck, backyard and fruit garden",
+    "Regular cleaning of shared spaces",
+    "Free street parking",
+    "Exterior security cameras and fenced premises"
+  ],
+  "howToEnter": {
+    "text": "Fill in the [online application](https://zeta.house/apply) with your reasons for joining, your work or projects, preferred rooms and desired start date. The form also asks about pets, parking, sharing communal spaces and willingness to take part in community activities.\n\nThe team then arranges a video call to introduce you to the community.",
+    "linkText": "apply now",
+    "linkUrl": "https://zeta.house/apply"
+  },
+  "faqs": [
+    {
+      "question": "What is Zeta House?",
+      "answer": "Zeta House is a coliving and coworking house in East Austin, Texas, founded in 2024. Residents rent a furnished room and use a shared on-site office."
+    },
+    {
+      "question": "How do I apply to Zeta House?",
+      "answer": "Submit the [online application](https://zeta.house/apply). The team then contacts applicants for a video call and introduction to the community."
+    },
+    {
+      "question": "Where is Zeta House located?",
+      "answer": "The address is 1310 E 2nd St, Austin, TX 78702, in the East Cesar Chavez neighborhood. See the [location page](https://zeta.house/location) for walking times to nearby places."
+    },
+    {
+      "question": "How long can I stay at Zeta House?",
+      "answer": "Memberships run on a 1-month rolling basis or as 6-month and 12-month fixed terms. The rolling plan requires written notice at least 30 nights before you move out."
+    },
+    {
+      "question": "How much does it cost to live at Zeta House?",
+      "answer": "The monthly fee depends on the room and is made up of room, office, and utilities and cleaning charges, with lower rates for 6-month and 12-month terms. Check the [membership page](https://zeta.house/membership) for current prices."
+    },
+    {
+      "question": "What types of rooms are available?",
+      "answer": "There are six furnished [rooms](https://zeta.house/rooms). Two have ensuite bathrooms, two share a larger bathroom, and two smaller rooms with skylights share a second bathroom. Ask the team which are currently open."
+    },
+    {
+      "question": "What happens if I leave a fixed-term lease early?",
+      "answer": "The [membership page](https://zeta.house/membership) says early exit responsibility is capped at the lesser of one 30-night cycle or the remaining fixed-term rent. Texas law may allow exit without penalty in certain protected circumstances. The signed lease holds the full terms."
+    },
+    {
+      "question": "Is there coworking space in the house?",
+      "answer": "Yes. The [office](https://zeta.house/office) has sit/stand desks, smart TVs, whiteboards and 1 Gbps symmetric fiber internet, and the office fee is part of each room's monthly total."
+    },
+    {
+      "question": "What community events does Zeta House hold?",
+      "answer": "Past gatherings include a [first anniversary Texas BBQ](https://zeta.house/events/first-year-anniversary-with-texas-bbq), a [2025 Friendsgiving](https://zeta.house/events/friendsgiving-2025-presenting-protocol-embassy) and a [Mardi Gras party](https://zeta.house/events/mardi-gras-at-zeta) on February 13, 2026. The founder has also [written about](https://zeta.house/events/the-first-year-how-to-build-a-durable-community) weekend pickleball and volleyball."
+    },
+    {
+      "question": "Can I bring a pet?",
+      "answer": "The application asks whether you have a pet, emotional support animal or service animal. Confirm the house rules for your situation with the team before applying for a room."
+    },
+    {
+      "question": "Is parking available?",
+      "answer": "The house lists free street parking. The application asks whether you need parking."
+    }
+  ]
+}

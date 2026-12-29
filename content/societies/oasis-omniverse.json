@@ -1,0 +1,110 @@
+{
+  "overview": [
+    {
+      "title": "What is OASIS Omniverse?",
+      "text": "OASIS Omniverse is an online software ecosystem led by founder David Ellams that connects Web2 and Web3 tools, games and apps through one shared API.",
+      "sources": [
+        "https://www.oasisomniverse.one/",
+        "https://founders.oasisomniverse.one/learn.html"
+      ]
+    },
+    {
+      "title": "Who joins OASIS Omniverse?",
+      "text": "The project is aimed at people who build or play inside the ecosystem. Developers can work with the [public OASIS code](https://github.com/NextGenSoftwareUK/OASIS) and the [STAR toolkit](https://star.oasisomniverse.one/), which is used to build apps called OAPPs.\n\nSupporters can also look at the [Founder membership](https://founders.oasisomniverse.one), which the project limits to 170 slots.",
+      "sources": [
+        "https://github.com/NextGenSoftwareUK/OASIS",
+        "https://star.oasisomniverse.one/",
+        "https://founders.oasisomniverse.one"
+      ]
+    },
+    {
+      "title": "Games and apps in the ecosystem",
+      "text": "One of the core apps is [Our World](https://ourworld.oasisomniverse.one/), a geolocation game. The main site also names ODOOM, OQuake, ODAO, ONE WORLD and Noah's Ark.\n\nSeveral of these are still in development, so check each project's page for its current status.",
+      "sources": [
+        "https://www.oasisomniverse.one/",
+        "https://ourworld.oasisomniverse.one/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "OASIS Omniverse grew out of a design that David Ellams started in 2011, first called My World and later named Our World.\n\nAccording to the [project site](https://www.oasisomniverse.one/), OASIS was designed in 2018 and has been in development since 2019. The first alpha is dated 10 October 2020 and the first production-ready release (v2.1) 5 May 2022.",
+    "milestones": [
+      {
+        "label": "2011",
+        "detail": "Design of My World, later Our World, begins"
+      },
+      {
+        "label": "2018-2019",
+        "detail": "OASIS designed, then development starts"
+      },
+      {
+        "label": "October 2020",
+        "detail": "First alpha release"
+      },
+      {
+        "label": "May 2022",
+        "detail": "First production-ready release (v2.1)"
+      },
+      {
+        "label": "2026",
+        "detail": "Ecosystem launch and Founder NFTs announced for 2026"
+      }
+    ],
+    "sources": [
+      "https://www.oasisomniverse.one/"
+    ]
+  },
+  "location": "OASIS Omniverse is an online software ecosystem, and its public pages describe no campus, residence or meeting venue.\n\nThe code is published under the NextGenSoftwareUK account on GitHub, and Ellams is the director of NextGen World Ltd, a company registered in London. Participation takes place online.",
+  "duration": "OASIS Omniverse publishes no cohorts, program dates or minimum stay. People take part online through the code, apps and community channels.",
+  "amenities": [
+    "Public OASIS code repository on GitHub",
+    "Developer documentation for the OASIS API",
+    "STAR toolkit and command line tool for building OAPPs",
+    "OASIS Avatar single sign-on across ecosystem apps",
+    "Community chat on Discord",
+    "Community chat on Telegram"
+  ],
+  "howToEnter": {
+    "text": "There is no published application or cohort. The open route is to join the [OASIS Discord](https://discord.gg/q9gMKU6) or [Telegram group](https://t.me/oasisweb4chat), and developers can start with the [documentation](https://oasis-web4.gitbook.io/oasis-web4-docs/).\n\nA separate [Founder page](https://founders.oasisomniverse.one) lists three NFT membership tiers. When checked, it showed a testnet mode notice saying no real funds would be sent, so confirm the current status with the team before relying on it.",
+    "linkText": "join the Discord",
+    "linkUrl": "https://discord.gg/q9gMKU6"
+  },
+  "faqs": [
+    {
+      "question": "What is OASIS Omniverse?",
+      "answer": "It is an online ecosystem of software, games and apps built around the OASIS API, which is designed to let Web2 and Web3 systems work together. The [project site](https://www.oasisomniverse.one/) gives the full overview."
+    },
+    {
+      "question": "Who founded OASIS Omniverse?",
+      "answer": "David Ellams is listed as founder, CEO and CTO. The [team section](https://founders.oasisomniverse.one/learn.html#team) also lists Sarah Lena Hofer and Goldie Sun as founding ecosystem partners."
+    },
+    {
+      "question": "Is OASIS Omniverse a physical community?",
+      "answer": "No physical campus or residency program is described on its public pages. Participation is online."
+    },
+    {
+      "question": "How do I join OASIS Omniverse?",
+      "answer": "You can join the [Discord server](https://discord.gg/q9gMKU6) or the [Telegram group](https://t.me/oasisweb4chat). Developers can also explore the [GitHub repository](https://github.com/NextGenSoftwareUK/OASIS)."
+    },
+    {
+      "question": "How much does OASIS Omniverse cost?",
+      "answer": "No public price was found for Founder memberships or subscriptions. Ask the team, or check the [Founder page](https://founders.oasisomniverse.one), for current terms."
+    },
+    {
+      "question": "What are the Founder tiers?",
+      "answer": "The [Founder page](https://founders.oasisomniverse.one) lists Genesis Founder (20 slots), Core Builder (50 slots) and Early Supporter (100 slots). Each tier has its own listed perks and monthly quotas."
+    },
+    {
+      "question": "What is Our World?",
+      "answer": "[Our World](https://ourworld.oasisomniverse.one/) is a geolocation game built on the OASIS platform. Its page listed a minimum viable product target of Q3 2026, so check there for the latest status."
+    },
+    {
+      "question": "Has the full ecosystem launched?",
+      "answer": "Parts of the platform are described as live, including the WEB4 OASIS API. The wider launch was announced for 2026, but no confirmation that it has been completed was found. The [project site](https://www.oasisomniverse.one/) is the place to check."
+    },
+    {
+      "question": "Can developers build on OASIS?",
+      "answer": "Yes. The [STAR toolkit](https://star.oasisomniverse.one/) is used to build OAPPs with an OASIS Avatar, and the code is available on [GitHub](https://github.com/NextGenSoftwareUK/OASIS)."
+    }
+  ]
+}

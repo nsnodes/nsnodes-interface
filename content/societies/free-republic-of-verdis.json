@@ -1,0 +1,122 @@
+{
+  "overview": [
+    {
+      "title": "What is Free Republic of Verdis?",
+      "text": "Free Republic of Verdis is a self-declared micronation on the Danube between Croatia and Serbia, offering yearly e-Residency and selective citizenship.",
+      "sources": [
+        "https://verdisgov.org/about/",
+        "https://verdisgov.org/services/e-residency/",
+        "https://verdisgov.org/citizenship/"
+      ]
+    },
+    {
+      "title": "Who joins Free Republic of Verdis?",
+      "text": "People can join as e-Residents through a paid yearly plan, which gives them a Verdis ID and access to online community services. It is not citizenship and does not give a right to live in the territory.\n\nCitizens are selected by the provisional government. [NBC News reported in August 2025](https://www.nbcnews.com/world/europe/viva-verdis-man-declares-country-unclaimed-pocket-land-serbia-croatia-rcna228004) that about 400 people held Verdis passports and IDs.",
+      "sources": [
+        "https://verdisgov.org/services/e-residency/",
+        "https://verdisgov.org/citizenship/",
+        "https://www.nbcnews.com/world/europe/viva-verdis-man-declares-country-unclaimed-pocket-land-serbia-croatia-rcna228004"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Free Republic of Verdis was proclaimed on 30 May 2019 by Daniel Jackson and his administration, on a strip of Danube land that the project says neither Croatia nor Serbia claims. Jackson, born in Australia in 2004, is its [president](https://president.vrdgov.org/).\n\nSettlers began a permanent settlement in October 2023. Croatian police entered within days, detained settlers including Jackson, and Jackson was later barred from Croatia. Verdis says the police action broke international law and runs a [campaign about it](https://standwithverdis.vrdgov.org/).\n\nCroatia [rejects the project's legal basis and exercises control of the area](https://www.vienna.at/21-year-old-founds-own-state-on-the-danube/10039886). Verdis continues under a provisional government, with [Basic Laws](https://verdisgov.org/government/basic-laws/) updated in May 2026.",
+    "milestones": [
+      {
+        "label": "30 May 2019",
+        "detail": "Verdis is proclaimed"
+      },
+      {
+        "label": "October 2023",
+        "detail": "Settlement begins; Croatian police remove settlers"
+      },
+      {
+        "label": "28 May 2026",
+        "detail": "Updated Basic Laws signed"
+      },
+      {
+        "label": "November 2026",
+        "detail": "Digital ID cards for e-Residents and the myGov portal for citizens"
+      },
+      {
+        "label": "December 2026",
+        "detail": "Government says many Plus e-Residents are eligible to apply for citizenship"
+      }
+    ],
+    "sources": [
+      "https://verdisgov.org/about/",
+      "https://president.vrdgov.org/",
+      "https://standwithverdis.vrdgov.org/",
+      "https://www.nbcnews.com/world/europe/viva-verdis-man-declares-country-unclaimed-pocket-land-serbia-croatia-rcna228004",
+      "https://www.vienna.at/21-year-old-founds-own-state-on-the-danube/10039886",
+      "https://verdisgov.org/government/basic-laws/",
+      "https://verdisgov.org/2026/11/05/digital-id-cards-released-for-e-residents/",
+      "https://verdisgov.org/2026/11/20/new-id-and-services-portal-for-citizens/",
+      "https://verdisgov.org/2026/12/10/many-verdisian-e-residents-eligible-for-citizenship/"
+    ]
+  },
+  "location": "Free Republic of Verdis claims about 0.5 km² of land along the Danube between Croatia and Serbia, at [coordinates 45.594642, 18.907913](https://verdisgov.org/about/). The area is also known as Pocket 3.\n\nThe territory is disputed in practice. Croatia exercises control of the area and [NBC News reported](https://www.nbcnews.com/world/europe/viva-verdis-man-declares-country-unclaimed-pocket-land-serbia-croatia-rcna228004) that Croatian authorities have blocked physical access. Verdis says it is seeking international recognition as a sovereign state.\n\nIt is not a place you can currently move to. The government's [visitor guidance](https://verdisgov.org/inhabit-verdis/), on a page it marks as outdated, says visiting requires citizenship or a visa, with tourism planned only after land clearance and development.",
+  "duration": "e-Residency runs as a yearly membership. Plus members can apply for citizenship after at least 11 months as an e-Resident.\n\nThere is no residential stay or cohort program at present.",
+  "pricing": "[e-Residency plans](https://verdisgov.org/services/e-residency/), listed as \"pending VAT included\":\n\ne-Resident Basic: €29.99 per year. Includes the e-Resident ID and community services, without a citizenship pathway.\n\ne-Resident Plus: €59.99 per year. Adds the citizenship-by-e-Residency pathway and the option of a document booklet, which has its own application and fee.\n\nCitizenship application through e-Residency: a one-time €300 processing fee, not refunded if the application is declined.",
+  "amenities": [
+    "e-Resident identity card, with digital and physical versions",
+    "Free .vs.land domain",
+    "Access to community forums",
+    "Access to the Verdis Telegram",
+    "Free access to in-person e-Resident events",
+    "Discounted services for e-Residents",
+    "Early access to new features",
+    "Citizenship application pathway (Plus plan only)"
+  ],
+  "howToEnter": {
+    "text": "Apply through the [e-Residency portal](https://eres-portal.vrdgov.org/): choose Basic or Plus, pay, and complete the identity and security questions. The portal says ministry review typically takes 5 to 14 business days.\n\nPayment is taken before identity review and is not refunded, even if the application is rejected.\n\nFor [citizenship by e-Residency](https://verdisgov.org/services/e-residency/), Plus members need at least 11 months as an e-Resident, forum activity during the year, and willingness to potentially relocate. They also need either two Verdis citizens to vouch for them or a background check from their country of residence. Acceptance is not automatic.",
+    "linkText": "apply for e-Residency",
+    "linkUrl": "https://eres-portal.vrdgov.org/"
+  },
+  "faqs": [
+    {
+      "question": "Is Free Republic of Verdis a real country?",
+      "answer": "Free Republic of Verdis describes itself as a sovereign state, but it is generally described as a micronation. Croatia rejects its legal basis and [controls the area](https://www.vienna.at/21-year-old-founds-own-state-on-the-danube/10039886)."
+    },
+    {
+      "question": "Can I live in Free Republic of Verdis?",
+      "answer": "Not at present. [NBC News reported in August 2025](https://www.nbcnews.com/world/europe/viva-verdis-man-declares-country-unclaimed-pocket-land-serbia-croatia-rcna228004) that Croatian authorities had blocked physical access. The government's own [investment page](https://verdisgov.org/invest-verdis/) refers to \"when we are back on the land\"."
+    },
+    {
+      "question": "Does e-Residency make me a citizen of Verdis?",
+      "answer": "No. e-Residency is not citizenship and gives no right to move to Verdis. Only the Plus plan opens a [citizenship application pathway](https://verdisgov.org/services/e-residency/), and approval is at the government's discretion."
+    },
+    {
+      "question": "How much does Verdis e-Residency cost?",
+      "answer": "Basic is €29.99 per year and Plus is €59.99 per year, listed as pending VAT included. A citizenship application through Plus carries a further €300 non-refundable processing fee."
+    },
+    {
+      "question": "What are the other routes to Verdis citizenship?",
+      "answer": "The government lists [citizenship routes](https://verdisgov.org/citizenship/) by marriage, descent, investment, residency and renewal, as well as by e-Residency. The government says paying a processing fee does not guarantee citizenship, while its [investment page](https://verdisgov.org/invest-verdis/) says investors are offered citizenship immediately."
+    },
+    {
+      "question": "Can I visit Verdis?",
+      "answer": "The [government's guidance](https://verdisgov.org/inhabit-verdis/) says only citizens or visa holders may visit, and that you must be able to transit through Croatia or Serbia. That page is marked as outdated, and Croatian police have acted against people on the land, so check the legal risk before travelling."
+    },
+    {
+      "question": "What happened in October 2023?",
+      "answer": "By Verdis's account, Croatian police detained settlers, including President Jackson, the day after a permanent settlement began. [NBC News reports](https://www.nbcnews.com/world/europe/viva-verdis-man-declares-country-unclaimed-pocket-land-serbia-croatia-rcna228004) that Jackson says he received a permanent entry ban from Croatia. Verdis [disputes the legality of the action](https://standwithverdis.vrdgov.org/)."
+    },
+    {
+      "question": "Who runs Free Republic of Verdis?",
+      "answer": "A provisional government led by President Daniel Jackson. The [government composition page](https://verdisgov.org/government/composition/) also lists Domagoj Budetić (Internal Affairs), Callum Austen (Foreign Affairs and Finance), Mathias Høgsbro (Infrastructure and Tourism), Jeffrey Li (Humanitarian Affairs) and Corbin Placencia (without portfolio)."
+    },
+    {
+      "question": "Can I register a business in Verdis?",
+      "answer": "Not currently. The website says business applications are temporarily closed, and the [application portal](https://eres-portal.vrdgov.org/) says registration is coming soon."
+    },
+    {
+      "question": "What payment methods does Verdis accept for e-Residency?",
+      "answer": "The [e-Residency page](https://verdisgov.org/services/e-residency/) lists Visa, Mastercard, American Express, SOL, USDC and VERDIS."
+    },
+    {
+      "question": "Is Verdis the same as Liberland?",
+      "answer": "No. Liberland is a [separate project on another disputed stretch of the Danube](https://www.ilfoglio.it/en/world/2026/12/10/news/la-terra-che-nessuno-vuole-ma-che-tutti-controllano--416303) between Croatia and Serbia."
+    }
+  ]
+}
