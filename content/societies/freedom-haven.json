@@ -1,0 +1,122 @@
+{
+  "overview": [
+    {
+      "title": "What is Freedom Haven?",
+      "text": "Freedom Haven is a seasteading project planning a floating port city outside the jurisdiction of existing governments. Nothing has been built yet.",
+      "sources": [
+        "https://freedomhaven.org/",
+        "https://freedomhaven.org/plan/",
+        "https://docs.google.com/document/d/1Tr7cSL_vw35JMgSmWmP1y6weyhPXF9D9ltQXCOFMWSY/pub"
+      ]
+    },
+    {
+      "title": "Who joins Freedom Haven?",
+      "text": "The project aims to house 5,000-10,000 people it calls \"liberty immigrants\".\n\nIts [FAQ](https://freedomhaven.org/faq/) describes two ways to hold space on the planned vessel: as an investor who pays for a cabin lease, or as a renter. The project is also looking for businesses that would take space on board.",
+      "sources": [
+        "https://freedomhaven.org/",
+        "https://freedomhaven.org/faq/",
+        "https://www.seasteading.org/business-member-freedom-haven/"
+      ]
+    },
+    {
+      "title": "What is the New Liberty vessel?",
+      "text": "New Liberty is the name of the first planned vessel. The [design page](https://freedomhaven.org/design/) records how the concept has changed, with dated updates from 2020 to 2022.\n\nThe project's longer view is a country made of several floating structures and ships, each acting as its own province.",
+      "sources": [
+        "https://freedomhaven.org/faq/",
+        "https://freedomhaven.org/design/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Freedom Haven dates its start to 2018, when the project set out to build a floating port city outside the jurisdiction of existing governments, according to the timeline in its [April 2023 newsletter](https://docs.google.com/document/d/e/2PACX-1vQv0H3khfsS5p0mjhj_73GeofG5IzxW7RR5dH0RfbQMJJM-80YkTEKmNH8fwLhHbXwRxgRrfDuKARtI/pub).\n\nThe [project plan](https://freedomhaven.org/plan/) marks Phase 1, initial designs and plans, as completed. That work covered a 1:1000 scale model, a constitution, a financial plan and possible locations.\n\nPhase 2 is listed as in progress. It includes finding groups and businesses willing to pay for space, and raising funds for a detailed model of the vessel.",
+    "milestones": [
+      {
+        "label": "Project Start",
+        "detail": "2018"
+      },
+      {
+        "label": "Phase 1",
+        "detail": "Designs and plans | completed"
+      },
+      {
+        "label": "Draft Constitution",
+        "detail": "Version 1.06 | Sep 30, 2024"
+      },
+      {
+        "label": "Phase 2",
+        "detail": "Listed as in progress"
+      },
+      {
+        "label": "Construction Target",
+        "detail": "Ordered by 2037, completed by 2042"
+      }
+    ],
+    "sources": [
+      "https://docs.google.com/document/d/e/2PACX-1vQv0H3khfsS5p0mjhj_73GeofG5IzxW7RR5dH0RfbQMJJM-80YkTEKmNH8fwLhHbXwRxgRrfDuKARtI/pub",
+      "https://freedomhaven.org/plan/",
+      "https://freedomhaven.org/",
+      "https://freedomhaven.org/Tony/FreedomHaven/Constitution.htm",
+      "https://docs.google.com/document/d/1Tr7cSL_vw35JMgSmWmP1y6weyhPXF9D9ltQXCOFMWSY/pub",
+      "https://www.seasteading.org/business-member-freedom-haven/"
+    ]
+  },
+  "location": "Freedom Haven has no physical site or residents today. The plan is for a floating port city that would sit outside the 200 nautical mile Exclusive Economic Zone of any country.\n\nNo final location has been chosen. The [locations page](https://freedomhaven.org/locations/) says the southern end of the Bay of Bengal is under consideration, along with other ocean areas such as shallow seamounts.\n\nThe [project plan](https://freedomhaven.org/plan/) names South Korea as a possible place to design and build the vessel before it is moved to sea.",
+  "duration": "There is no current residency or cohort. The plan is built around 10-year leases on space aboard the vessel, which would fund construction, maintenance, crew and defense for that period.",
+  "amenities": [
+    "Community Discord server listed for monthly project meetings",
+    "Project newsletter with an online archive",
+    "Downloadable vessel designs",
+    "Public draft constitution",
+    "Volunteer roles in web, design and business outreach",
+    "Planned: powered air ventilation included in cabin leases",
+    "Planned: septic services included in cabin leases",
+    "Planned: water, electricity and food from competing providers"
+  ],
+  "howToEnter": {
+    "text": "Freedom Haven has no residency application yet. The current ways to take part are following the project, volunteering and supporting Phase 2.\n\nStart with the [newsletter signup](https://freedomhaven.org/newsletter/) or the [events page](https://freedomhaven.org/events/), which lists monthly project meetings on Discord. Volunteers can write to Volunteers@FreedomHaven.org.\n\nDonation options are listed on the [support page](https://freedomhaven.org/plan/). A donation is not described there as an application to live on the vessel.",
+    "linkText": "join the newsletter",
+    "linkUrl": "https://freedomhaven.org/newsletter/"
+  },
+  "faqs": [
+    {
+      "question": "Can I move to Freedom Haven now?",
+      "answer": "No. The vessel has not been built. The [homepage](https://freedomhaven.org/) says the project plans to order construction by 2037, with completion by 2042."
+    },
+    {
+      "question": "Where will Freedom Haven be located?",
+      "answer": "It has not been decided. The plan is to sit outside any country's Exclusive Economic Zone, and the [locations page](https://freedomhaven.org/locations/) discusses the southern Bay of Bengal as one option."
+    },
+    {
+      "question": "How much will it cost to live on Freedom Haven?",
+      "answer": "We found no recently dated price, so none is quoted here. The project's [FAQ](https://freedomhaven.org/faq/) gives its own estimates for investors and renters, which should be treated as planning figures."
+    },
+    {
+      "question": "Is Freedom Haven accepting applications?",
+      "answer": "We found no residency application on the site. You can [join the newsletter](https://freedomhaven.org/newsletter/), volunteer or support the current phase."
+    },
+    {
+      "question": "Who is behind Freedom Haven?",
+      "answer": "The [about page](https://freedomhaven.org/about-us/) lists Tony Olsen, Gabrielle Gilliland, Jacob Marion and Jia Christopher. It also says some members participate incognito and are not listed."
+    },
+    {
+      "question": "Does Freedom Haven have a constitution?",
+      "answer": "It has a [draft constitution](https://freedomhaven.org/Tony/FreedomHaven/Constitution.htm), marked version 1.06 and dated September 30, 2024."
+    },
+    {
+      "question": "Does Freedom Haven hold meetings?",
+      "answer": "The [events page](https://freedomhaven.org/events/) says public project update meetings are held on Discord on the first Saturday of each month. The latest specific date we found was March 1, 2025, so check before attending."
+    },
+    {
+      "question": "What would be included with a cabin lease?",
+      "answer": "The [FAQ](https://freedomhaven.org/faq/) says powered air ventilation and septic services would be included. Water, electricity and food would be offered by multiple competing companies."
+    },
+    {
+      "question": "How far along is the project?",
+      "answer": "It is at an early stage. The [project plan](https://freedomhaven.org/plan/) marks Phase 1 as completed and Phase 2 as in progress, with design, construction and deployment still ahead. The newest project update we found is dated January 2025."
+    },
+    {
+      "question": "Can a business take part in Freedom Haven?",
+      "answer": "The project has said it is looking for entrepreneurs and market groups that would pay for space on the vessel. The Seasteading Institute published [a call for them](https://www.seasteading.org/business-member-freedom-haven/) in September 2024."
+    }
+  ]
+}
