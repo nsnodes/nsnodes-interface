@@ -1,31 +1,29 @@
 import Image from 'next/image';
+import { getSocietyMedia } from '@/lib/society-media';
 
 /**
- * Cover images for society detail pages.
- * Key: society slug. Value: path to image in /public/societies/.
- * Recommended dimensions: 1200x400 (3:1 aspect ratio).
+ * Cover banner for society detail pages.
+ * Uses public/societies/<slug>-cover.<ext> automatically (see
+ * scripts/build-society-media.mjs). Shown at 3:1, cropped to fill.
  */
-export const SOCIETY_COVERS: Record<string, string> = {
-  'network-school': '/societies/network-school-cover.png',
-};
-
 interface SocietyCoverProps {
   slug: string;
+  name?: string;
 }
 
-export function SocietyCover({ slug }: SocietyCoverProps) {
-  const src = SOCIETY_COVERS[slug];
+export function SocietyCover({ slug, name }: SocietyCoverProps) {
+  const src = getSocietyMedia(slug).cover;
 
   if (!src) return null;
 
   return (
-    <div className="relative w-full overflow-hidden">
+    <div className="relative w-full overflow-hidden border-b-2 border-border">
       <div className="relative w-full" style={{ aspectRatio: '3 / 1' }}>
         <Image
           src={src}
-          alt=""
+          alt={name ? `${name} cover image` : ''}
           fill
-          className="object-cover"
+          className="object-cover object-center"
           priority
           sizes="(max-width: 1152px) 100vw, 1152px"
         />

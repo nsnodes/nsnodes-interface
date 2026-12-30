@@ -2,6 +2,8 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
+import { getSocietyMedia } from '@/lib/society-media';
 import { PanelLeftClose, PanelLeftOpen, Pin, X } from 'lucide-react';
 import shapes from '@/lib/data/map/world-shapes.json';
 import {
@@ -940,9 +942,17 @@ function CountryPanel({
                   (a, b) => (matchBySlug.get(b.slug) ?? 0) - (matchBySlug.get(a.slug) ?? 0) || a.name.localeCompare(b.name)
                 )
                 .map((s) => (
-                  <li key={s.slug} className="flex items-baseline justify-between gap-2 font-mono text-xs">
-                    <Link href={`/societies/${s.slug}`} className="underline hover:no-underline truncate">
-                      {s.name}
+                  <li key={s.slug} className="flex items-center justify-between gap-2 font-mono text-xs">
+                    <Link href={`/societies/${s.slug}`} className="flex items-center gap-2 min-w-0 underline hover:no-underline">
+                      {(() => {
+                        const thumb = getSocietyMedia(s.slug).thumb;
+                        return thumb ? (
+                          <span className="relative block w-8 h-6 shrink-0 overflow-hidden border border-border bg-muted">
+                            <Image src={thumb} alt="" fill sizes="32px" className="object-cover object-center" />
+                          </span>
+                        ) : null;
+                      })()}
+                      <span className="truncate">{s.name}</span>
                     </Link>
                     {matchBySlug.has(s.slug) ? (
                       <span className="tabular-nums shrink-0" style={{ color: DATA_ORANGE }}>
