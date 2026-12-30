@@ -11,7 +11,9 @@ import { societyNamesMatch } from "@/lib/utils/society-matcher";
 import { societyNameToSlug } from "@/lib/utils/slug";
 import { jobsDatabase } from "@/lib/data/jobs-database";
 import { useClientTimezone } from "@/lib/hooks/useClientTimezone";
+import Image from 'next/image';
 import { SocietyLogo } from '@/components/society/society-logo';
+import { getSocietyMedia } from '@/lib/society-media';
 import { SocietyBadges } from '@/components/society/society-badges';
 import { SocietySocialLinks } from '@/components/society/society-social-links';
 import { MiniRadar } from '@/components/society/society-radar';
@@ -442,6 +444,21 @@ export default function SocietiesPageClient({ societies }: { societies: SocietyD
                 {/* Header: Logo, Name + Description, Badges, Mini Radar */}
                 <Link href={`/societies/${societyNameToSlug(society.name)}`} className="block hover:opacity-80 transition-opacity">
                   <div className="flex flex-col sm:flex-row sm:items-start gap-3">
+                    {(() => {
+                      const thumb = getSocietyMedia(societyNameToSlug(society.name)).thumb;
+                      if (!thumb) return null;
+                      return (
+                        <div className="hidden sm:block relative flex-shrink-0 w-32 h-24 border-2 border-border overflow-hidden bg-muted">
+                          <Image
+                            src={thumb}
+                            alt={`${society.name} photo`}
+                            fill
+                            sizes="128px"
+                            className="object-cover object-center"
+                          />
+                        </div>
+                      );
+                    })()}
                     <SocietyLogo name={society.name} icon={society.icon} size="md" />
 
                     <div className="flex-1 min-w-0">
