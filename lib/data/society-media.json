@@ -1,0 +1,482 @@
+{
+  "4seas": {
+    "cover": "/societies/4seas-cover.webp",
+    "thumb": "/societies/4seas-thumb.webp"
+  },
+  "afropolitan": {
+    "cover": "/societies/afropolitan-cover.webp",
+    "thumb": "/societies/afropolitan-thumb.webp"
+  },
+  "agartha": {
+    "cover": "/societies/agartha-cover.webp",
+    "thumb": "/societies/agartha-thumb.webp"
+  },
+  "aleph-citadel": {
+    "cover": "/societies/aleph-citadel-cover.webp",
+    "thumb": "/societies/aleph-citadel-thumb.webp"
+  },
+  "aleph-crecimiento": {
+    "cover": "/societies/aleph-crecimiento-cover.webp",
+    "thumb": "/societies/aleph-crecimiento-thumb.webp"
+  },
+  "alpha-city": {
+    "cover": "/societies/alpha-city-cover.webp",
+    "thumb": "/societies/alpha-city-thumb.webp"
+  },
+  "amagi-life": {
+    "cover": "/societies/amagi-life-cover.webp",
+    "thumb": "/societies/amagi-life-thumb.webp"
+  },
+  "anothernation": {
+    "thumb": "/societies/anothernation-thumb.webp"
+  },
+  "apollo-innovation-commons": {
+    "cover": "/societies/apollo-innovation-commons-cover.webp",
+    "thumb": "/societies/apollo-innovation-commons-thumb.webp"
+  },
+  "arc": {
+    "cover": "/societies/arc-cover.webp",
+    "thumb": "/societies/arc-thumb.webp"
+  },
+  "arkpad": {
+    "cover": "/societies/arkpad-cover.webp",
+    "thumb": "/societies/arkpad-thumb.webp"
+  },
+  "asgardia": {
+    "cover": "/societies/asgardia-cover.webp",
+    "thumb": "/societies/asgardia-thumb.webp"
+  },
+  "atlas-island": {
+    "cover": "/societies/atlas-island-cover.webp",
+    "thumb": "/societies/atlas-island-thumb.webp"
+  },
+  "atopia": {
+    "cover": "/societies/atopia-cover.webp",
+    "thumb": "/societies/atopia-thumb.webp"
+  },
+  "auravana": {
+    "cover": "/societies/auravana-cover.webp",
+    "thumb": "/societies/auravana-thumb.webp"
+  },
+  "buildrepublic": {
+    "cover": "/societies/buildrepublic-cover.webp",
+    "thumb": "/societies/buildrepublic-thumb.webp"
+  },
+  "catawba-cdez": {
+    "cover": "/societies/catawba-cdez-cover.webp",
+    "thumb": "/societies/catawba-cdez-thumb.webp"
+  },
+  "city-of-atlantus": {
+    "cover": "/societies/city-of-atlantus-cover.webp"
+  },
+  "ciudad-morazan": {
+    "cover": "/societies/ciudad-morazan-cover.webp",
+    "thumb": "/societies/ciudad-morazan-thumb.webp"
+  },
+  "cns-labs": {
+    "cover": "/societies/cns-labs-cover.webp",
+    "thumb": "/societies/cns-labs-thumb.webp"
+  },
+  "commons-hub": {
+    "cover": "/societies/commons-hub-cover.webp",
+    "thumb": "/societies/commons-hub-thumb.webp"
+  },
+  "commons-hub-brussels": {
+    "cover": "/societies/commons-hub-brussels-cover.webp",
+    "thumb": "/societies/commons-hub-brussels-thumb.webp"
+  },
+  "cryptocity": {
+    "cover": "/societies/cryptocity-cover.webp",
+    "thumb": "/societies/cryptocity-thumb.webp"
+  },
+  "culdesac": {
+    "cover": "/societies/culdesac-cover.webp",
+    "thumb": "/societies/culdesac-thumb.webp"
+  },
+  "destiny": {
+    "cover": "/societies/destiny-cover.webp",
+    "thumb": "/societies/destiny-thumb.webp"
+  },
+  "dhun": {
+    "cover": "/societies/dhun-cover.webp",
+    "thumb": "/societies/dhun-thumb.webp"
+  },
+  "dont-die": {
+    "cover": "/societies/dont-die-cover.webp",
+    "thumb": "/societies/dont-die-thumb.webp"
+  },
+  "draper-nation": {
+    "cover": "/societies/draper-nation-cover.webp"
+  },
+  "earthaven": {
+    "cover": "/societies/earthaven-cover.webp",
+    "thumb": "/societies/earthaven-thumb.webp"
+  },
+  "ecovillage-findhorn": {
+    "cover": "/societies/ecovillage-findhorn-cover.webp",
+    "thumb": "/societies/ecovillage-findhorn-thumb.webp"
+  },
+  "edge-city": {
+    "cover": "/societies/edge-city-cover.webp",
+    "thumb": "/societies/edge-city-thumb.webp"
+  },
+  "el-pantano": {
+    "cover": "/societies/el-pantano-cover.webp",
+    "thumb": "/societies/el-pantano-thumb.webp"
+  },
+  "elenarda": {
+    "cover": "/societies/elenarda-cover.webp"
+  },
+  "eleutheria": {
+    "cover": "/societies/eleutheria-cover.webp",
+    "thumb": "/societies/eleutheria-thumb.webp"
+  },
+  "esmeralda": {
+    "cover": "/societies/esmeralda-cover.webp",
+    "thumb": "/societies/esmeralda-thumb.webp"
+  },
+  "forma-city": {
+    "cover": "/societies/forma-city-cover.webp",
+    "thumb": "/societies/forma-city-thumb.webp"
+  },
+  "founder-haus": {
+    "cover": "/societies/founder-haus-cover.webp",
+    "thumb": "/societies/founder-haus-thumb.webp"
+  },
+  "free-commune": {
+    "cover": "/societies/free-commune-cover.webp",
+    "thumb": "/societies/free-commune-thumb.webp"
+  },
+  "free-madeira": {
+    "cover": "/societies/free-madeira-cover.webp",
+    "thumb": "/societies/free-madeira-thumb.webp"
+  },
+  "free-republic-of-verdis": {
+    "cover": "/societies/free-republic-of-verdis-cover.webp",
+    "thumb": "/societies/free-republic-of-verdis-thumb.webp"
+  },
+  "free-state-project": {
+    "cover": "/societies/free-state-project-cover.webp",
+    "thumb": "/societies/free-state-project-thumb.webp"
+  },
+  "freedom-haven": {
+    "cover": "/societies/freedom-haven-cover.webp",
+    "thumb": "/societies/freedom-haven-thumb.webp"
+  },
+  "freethm": {
+    "cover": "/societies/freethm-cover.webp",
+    "thumb": "/societies/freethm-thumb.webp"
+  },
+  "frontier-tower": {
+    "cover": "/societies/frontier-tower-cover.webp",
+    "thumb": "/societies/frontier-tower-thumb.webp"
+  },
+  "gelephu-mindfulness-city": {
+    "cover": "/societies/gelephu-mindfulness-city-cover.webp",
+    "thumb": "/societies/gelephu-mindfulness-city-thumb.webp"
+  },
+  "immortalis": {
+    "cover": "/societies/immortalis-cover.webp",
+    "thumb": "/societies/immortalis-thumb.webp"
+  },
+  "infinita": {
+    "cover": "/societies/infinita-cover.webp",
+    "thumb": "/societies/infinita-thumb.webp"
+  },
+  "invisible-garden": {
+    "cover": "/societies/invisible-garden-cover.webp",
+    "thumb": "/societies/invisible-garden-thumb.webp"
+  },
+  "ipe-city": {
+    "cover": "/societies/ipe-city-cover.webp",
+    "thumb": "/societies/ipe-city-thumb.webp"
+  },
+  "isla-de-lobos": {
+    "cover": "/societies/isla-de-lobos-cover.webp",
+    "thumb": "/societies/isla-de-lobos-thumb.webp"
+  },
+  "islanddao": {
+    "cover": "/societies/islanddao-cover.webp",
+    "thumb": "/societies/islanddao-thumb.webp"
+  },
+  "jungli-the-nomad": {
+    "cover": "/societies/jungli-the-nomad-cover.webp",
+    "thumb": "/societies/jungli-the-nomad-thumb.webp"
+  },
+  "liberland": {
+    "cover": "/societies/liberland-cover.webp",
+    "thumb": "/societies/liberland-thumb.webp"
+  },
+  "liberstad": {
+    "cover": "/societies/liberstad-cover.webp",
+    "thumb": "/societies/liberstad-thumb.webp"
+  },
+  "liminal-village": {
+    "cover": "/societies/liminal-village-cover.webp",
+    "thumb": "/societies/liminal-village-thumb.webp"
+  },
+  "loci": {
+    "cover": "/societies/loci-cover.webp",
+    "thumb": "/societies/loci-thumb.webp"
+  },
+  "logos": {
+    "cover": "/societies/logos-cover.webp",
+    "thumb": "/societies/logos-thumb.webp"
+  },
+  "meridia": {
+    "cover": "/societies/meridia-cover.webp",
+    "thumb": "/societies/meridia-thumb.webp"
+  },
+  "metropolis-global": {
+    "cover": "/societies/metropolis-global-cover.webp",
+    "thumb": "/societies/metropolis-global-thumb.webp"
+  },
+  "mirai-tech-city": {
+    "cover": "/societies/mirai-tech-city-cover.webp",
+    "thumb": "/societies/mirai-tech-city-thumb.webp"
+  },
+  "montelibero": {
+    "cover": "/societies/montelibero-cover.webp",
+    "thumb": "/societies/montelibero-thumb.webp"
+  },
+  "moondao": {
+    "cover": "/societies/moondao-cover.webp",
+    "thumb": "/societies/moondao-thumb.webp"
+  },
+  "network-school": {
+    "cover": "/societies/network-school-cover.webp",
+    "thumb": "/societies/network-school-thumb.webp"
+  },
+  "network-state-genesis": {
+    "cover": "/societies/network-state-genesis-cover.webp",
+    "thumb": "/societies/network-state-genesis-thumb.webp"
+  },
+  "netx-gen": {
+    "cover": "/societies/netx-gen-cover.webp",
+    "thumb": "/societies/netx-gen-thumb.webp"
+  },
+  "noma-collective": {
+    "cover": "/societies/noma-collective-cover.webp",
+    "thumb": "/societies/noma-collective-thumb.webp"
+  },
+  "nomad-nation": {
+    "cover": "/societies/nomad-nation-cover.webp",
+    "thumb": "/societies/nomad-nation-thumb.webp"
+  },
+  "nomadx": {
+    "cover": "/societies/nomadx-cover.webp",
+    "thumb": "/societies/nomadx-thumb.webp"
+  },
+  "oasa": {
+    "cover": "/societies/oasa-cover.webp",
+    "thumb": "/societies/oasa-thumb.webp"
+  },
+  "oasis-omniverse": {
+    "cover": "/societies/oasis-omniverse-cover.webp",
+    "thumb": "/societies/oasis-omniverse-thumb.webp"
+  },
+  "odisea": {
+    "cover": "/societies/odisea-cover.webp",
+    "thumb": "/societies/odisea-thumb.webp"
+  },
+  "onchain-city": {
+    "cover": "/societies/onchain-city-cover.webp",
+    "thumb": "/societies/onchain-city-thumb.webp"
+  },
+  "our-world": {
+    "cover": "/societies/our-world-cover.webp",
+    "thumb": "/societies/our-world-thumb.webp"
+  },
+  "oz-city": {
+    "cover": "/societies/oz-city-cover.webp",
+    "thumb": "/societies/oz-city-thumb.webp"
+  },
+  "palestra": {
+    "cover": "/societies/palestra-cover.webp",
+    "thumb": "/societies/palestra-thumb.webp"
+  },
+  "panarmenian": {
+    "cover": "/societies/panarmenian-cover.webp",
+    "thumb": "/societies/panarmenian-thumb.webp"
+  },
+  "pangea-community": {
+    "cover": "/societies/pangea-community-cover.webp",
+    "thumb": "/societies/pangea-community-thumb.webp"
+  },
+  "plumia": {
+    "cover": "/societies/plumia-cover.webp",
+    "thumb": "/societies/plumia-thumb.webp"
+  },
+  "polystate": {
+    "cover": "/societies/polystate-cover.webp",
+    "thumb": "/societies/polystate-thumb.webp"
+  },
+  "portalplace": {
+    "cover": "/societies/portalplace-cover.webp",
+    "thumb": "/societies/portalplace-thumb.webp"
+  },
+  "praxis": {
+    "cover": "/societies/praxis-cover.webp",
+    "thumb": "/societies/praxis-thumb.webp"
+  },
+  "proof-of-retreat": {
+    "cover": "/societies/proof-of-retreat-cover.webp",
+    "thumb": "/societies/proof-of-retreat-thumb.webp"
+  },
+  "prospera": {
+    "cover": "/societies/prospera-cover.webp",
+    "thumb": "/societies/prospera-thumb.webp"
+  },
+  "protopia": {
+    "cover": "/societies/protopia-cover.webp",
+    "thumb": "/societies/protopia-thumb.webp"
+  },
+  "protoville-busan": {
+    "cover": "/societies/protoville-busan-cover.webp",
+    "thumb": "/societies/protoville-busan-thumb.webp"
+  },
+  "samana-group": {
+    "cover": "/societies/samana-group-cover.webp",
+    "thumb": "/societies/samana-group-thumb.webp"
+  },
+  "sealand": {
+    "cover": "/societies/sealand-cover.webp",
+    "thumb": "/societies/sealand-thumb.webp"
+  },
+  "shanhaiwoo": {
+    "cover": "/societies/shanhaiwoo-cover.webp",
+    "thumb": "/societies/shanhaiwoo-thumb.webp"
+  },
+  "small-farm-cities": {
+    "cover": "/societies/small-farm-cities-cover.webp",
+    "thumb": "/societies/small-farm-cities-thumb.webp"
+  },
+  "society-protocol": {
+    "cover": "/societies/society-protocol-cover.webp",
+    "thumb": "/societies/society-protocol-thumb.webp"
+  },
+  "sovrn": {
+    "cover": "/societies/sovrn-cover.webp",
+    "thumb": "/societies/sovrn-thumb.webp"
+  },
+  "spiritdao": {
+    "cover": "/societies/spiritdao-cover.webp",
+    "thumb": "/societies/spiritdao-thumb.webp"
+  },
+  "sri-lanka-startup-zone": {
+    "cover": "/societies/sri-lanka-startup-zone-cover.webp",
+    "thumb": "/societies/sri-lanka-startup-zone-thumb.webp"
+  },
+  "superworld": {
+    "cover": "/societies/superworld-cover.webp",
+    "thumb": "/societies/superworld-thumb.webp"
+  },
+  "the-anthem-initiative": {
+    "cover": "/societies/the-anthem-initiative-cover.webp",
+    "thumb": "/societies/the-anthem-initiative-thumb.webp"
+  },
+  "the-ark": {
+    "cover": "/societies/the-ark-cover.webp",
+    "thumb": "/societies/the-ark-thumb.webp"
+  },
+  "the-bitcoin-district": {
+    "cover": "/societies/the-bitcoin-district-cover.webp",
+    "thumb": "/societies/the-bitcoin-district-thumb.webp"
+  },
+  "the-mu": {
+    "cover": "/societies/the-mu-cover.webp",
+    "thumb": "/societies/the-mu-thumb.webp"
+  },
+  "the-spacers-guild": {
+    "cover": "/societies/the-spacers-guild-cover.webp",
+    "thumb": "/societies/the-spacers-guild-thumb.webp"
+  },
+  "tools-for-the-commons": {
+    "cover": "/societies/tools-for-the-commons-cover.webp",
+    "thumb": "/societies/tools-for-the-commons-thumb.webp"
+  },
+  "traditional-dream-factory": {
+    "cover": "/societies/traditional-dream-factory-cover.webp",
+    "thumb": "/societies/traditional-dream-factory-thumb.webp"
+  },
+  "urbit": {
+    "cover": "/societies/urbit-cover.webp",
+    "thumb": "/societies/urbit-thumb.webp"
+  },
+  "valley-of-the-commons": {
+    "cover": "/societies/valley-of-the-commons-cover.webp",
+    "thumb": "/societies/valley-of-the-commons-thumb.webp"
+  },
+  "vdao": {
+    "cover": "/societies/vdao-cover.webp",
+    "thumb": "/societies/vdao-thumb.webp"
+  },
+  "veritas-villages": {
+    "cover": "/societies/veritas-villages-cover.webp",
+    "thumb": "/societies/veritas-villages-thumb.webp"
+  },
+  "vibe-camp": {
+    "cover": "/societies/vibe-camp-cover.webp",
+    "thumb": "/societies/vibe-camp-thumb.webp"
+  },
+  "vitalist-bay": {
+    "cover": "/societies/vitalist-bay-cover.webp",
+    "thumb": "/societies/vitalist-bay-thumb.webp"
+  },
+  "viva-city": {
+    "cover": "/societies/viva-city-cover.webp",
+    "thumb": "/societies/viva-city-thumb.webp"
+  },
+  "world-community-network": {
+    "cover": "/societies/world-community-network-cover.webp",
+    "thumb": "/societies/world-community-network-thumb.webp"
+  },
+  "xenoria-city": {
+    "cover": "/societies/xenoria-city-cover.webp",
+    "thumb": "/societies/xenoria-city-thumb.webp"
+  },
+  "zelar-city": {
+    "cover": "/societies/zelar-city-cover.webp",
+    "thumb": "/societies/zelar-city-thumb.webp"
+  },
+  "zeta-house": {
+    "cover": "/societies/zeta-house-cover.webp",
+    "thumb": "/societies/zeta-house-thumb.webp"
+  },
+  "zo-village": {
+    "cover": "/societies/zo-village-cover.webp",
+    "thumb": "/societies/zo-village-thumb.webp"
+  },
+  "zu-grama": {
+    "cover": "/societies/zu-grama-cover.webp",
+    "thumb": "/societies/zu-grama-thumb.webp"
+  },
+  "zuafrique": {
+    "cover": "/societies/zuafrique-cover.webp",
+    "thumb": "/societies/zuafrique-thumb.webp"
+  },
+  "zuberlin": {
+    "cover": "/societies/zuberlin-cover.webp",
+    "thumb": "/societies/zuberlin-thumb.webp"
+  },
+  "zucity": {
+    "cover": "/societies/zucity-cover.webp",
+    "thumb": "/societies/zucity-thumb.webp"
+  },
+  "zugeorgia": {
+    "cover": "/societies/zugeorgia-cover.webp",
+    "thumb": "/societies/zugeorgia-thumb.webp"
+  },
+  "zuitzerland": {
+    "cover": "/societies/zuitzerland-cover.webp",
+    "thumb": "/societies/zuitzerland-thumb.webp"
+  },
+  "zukas": {
+    "cover": "/societies/zukas-cover.webp",
+    "thumb": "/societies/zukas-thumb.webp"
+  },
+  "zuzalu": {
+    "cover": "/societies/zuzalu-cover.webp",
+    "thumb": "/societies/zuzalu-thumb.webp"
+  }
+}

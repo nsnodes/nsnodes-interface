@@ -35,6 +35,29 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Society slugs follow the scraper's rules since Dec 2026 ("The Mu" -> the-mu,
+  // "Don't Die" -> dont-die). Keep the old URLs working.
+  async redirects() {
+    const moved: [string, string][] = [
+      ["don-t-die", "dont-die"],
+      ["freeth-m", "freethm"],
+      ["bitcoin-district", "the-bitcoin-district"],
+      ["anthem-initiative", "the-anthem-initiative"],
+      ["spacers-guild", "the-spacers-guild"],
+      ["mu", "the-mu"],
+      ["sovereign-network", "the-sovereign-network"],
+      ["build-republic", "buildrepublic"],
+      // Renamed in Supabase, Dec 2026: Netx State -> NetX Gen (netxgen.world).
+      ["netx-state", "netx-gen"],
+      // Renamed Dec 2026: Our World Game -> OASIS Omniverse (oasisomniverse.one).
+      ["our-world-game", "oasis-omniverse"],
+    ];
+    return moved.map(([from, to]) => ({
+      source: `/societies/${from}`,
+      destination: `/societies/${to}`,
+      permanent: true,
+    }));
+  },
   async headers() {
     if (!isStagingEnv) return [];
     return [

@@ -54,7 +54,7 @@ export default function SocietyDetailClient({
         {/* Hero Section */}
         <div className="border-2 border-border bg-card shadow-brutal-md overflow-hidden">
           {/* Cover Image */}
-          <SocietyCover slug={societyNameToSlug(society.name)} />
+          <SocietyCover slug={societyNameToSlug(society.name)} name={society.name} />
           <div className="space-y-4 p-6">
           <div className="flex flex-col sm:flex-row sm:items-start gap-4">
             <SocietyLogo name={society.name} icon={society.icon} size="lg" />

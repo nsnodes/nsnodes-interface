@@ -3,6 +3,7 @@
 import { Calendar, TrendingUp, ExternalLink, MapPin, Briefcase, DollarSign, BookOpen, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { SocietyLogo } from "@/components/society/society-logo";
 import React, { useState, useEffect } from "react";
 import { getEvents, getPopupCities } from "@/lib/actions/events";
 import { getSocieties } from "@/lib/actions/societies";
@@ -309,15 +310,8 @@ export default function Home() {
                 >
                   {/* Logo - left on mobile (absolute), right on desktop (in title row) */}
                   {society.icon && (
-                    <div className="absolute top-1/2 -translate-y-1/2 left-2 w-12 h-12 sm:hidden flex items-center justify-center">
-                      <Image
-                        src={society.icon}
-                        alt={`${society.name} logo`}
-                        width={48}
-                        height={48}
-                        unoptimized
-                        className="object-contain rounded-full"
-                      />
+                    <div className="absolute top-1/2 -translate-y-1/2 left-2 sm:hidden">
+                      <SocietyLogo name={society.name} icon={society.icon} size="sm" />
                     </div>
                   )}
                   <div className="space-y-2 pl-16 sm:pl-0">
@@ -329,15 +323,8 @@ export default function Home() {
                       </div>
                       {/* Logo on the right - desktop only */}
                       {society.icon && (
-                        <div className="hidden sm:flex w-6 h-6 items-center justify-center flex-shrink-0">
-                          <Image
-                            src={society.icon}
-                            alt={`${society.name} logo`}
-                            width={24}
-                            height={24}
-                            unoptimized
-                            className="object-contain rounded-full"
-                          />
+                        <div className="hidden sm:flex flex-shrink-0">
+                          <SocietyLogo name={society.name} icon={society.icon} size="xs" />
                         </div>
                       )}
                     </div>

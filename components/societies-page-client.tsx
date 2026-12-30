@@ -11,7 +11,9 @@ import { societyNamesMatch } from "@/lib/utils/society-matcher";
 import { societyNameToSlug } from "@/lib/utils/slug";
 import { jobsDatabase } from "@/lib/data/jobs-database";
 import { useClientTimezone } from "@/lib/hooks/useClientTimezone";
+import Image from 'next/image';
 import { SocietyLogo } from '@/components/society/society-logo';
+import { getSocietyMedia } from '@/lib/society-media';
 import { SocietyBadges } from '@/components/society/society-badges';
 import { SocietySocialLinks } from '@/components/society/society-social-links';
 import { MiniRadar } from '@/components/society/society-radar';
@@ -439,12 +441,21 @@ export default function SocietiesPageClient({ societies }: { societies: SocietyD
                 key={index}
                 className="border-2 border-border p-4 bg-card shadow-brutal-md hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all space-y-3"
               >
-                {/* Header: Logo, Name + Description, Badges, Mini Radar */}
-                <Link href={`/societies/${societyNameToSlug(society.name)}`} className="block hover:opacity-80 transition-opacity">
-                  <div className="flex flex-col sm:flex-row sm:items-start gap-3">
+                {/* Header: Logo, Name + Description, Badges, Socials | Mini Radar, Photo.
+                    The whole header opens the society page (stretched link); the social
+                    buttons sit above that link so they stay clickable. */}
+                <div className="group relative flex flex-col sm:flex-row sm:items-start gap-3">
+                  <Link
+                    href={`/societies/${societyNameToSlug(society.name)}`}
+                    aria-label={`${society.name}: open society page`}
+                    className="absolute inset-0 z-0"
+                  />
+                  <div className="pointer-events-none group-hover:opacity-80 transition-opacity">
                     <SocietyLogo name={society.name} icon={society.icon} size="md" />
+                  </div>
 
-                    <div className="flex-1 min-w-0">
+                  <div className="flex-1 min-w-0 pointer-events-none">
+                    <div className="group-hover:opacity-80 transition-opacity">
                       <div className="flex flex-col sm:flex-row sm:items-start sm:gap-4 gap-2">
                         <div className="flex-shrink-0 sm:self-start">
                           <h3 className="text-lg font-bold font-mono leading-snug">
@@ -467,44 +478,57 @@ export default function SocietiesPageClient({ societies }: { societies: SocietyD
                       </div>
                     </div>
 
-                    {(() => {
-                      const { scalability, autonomy, qol, belonging, purpose, economic } = society;
-                      if (
-                        scalability == null ||
-                        autonomy == null ||
-                        qol == null ||
-                        belonging == null ||
-                        purpose == null ||
-                        economic == null
-                      ) {
-                        return null;
-                      }
-                      return (
-                        <div className="hidden sm:block flex-shrink-0">
-                          <MiniRadar
-                            scores={[scalability, autonomy, qol, belonging, purpose, economic]}
-                            size={56}
-                          />
-                        </div>
-                      );
-                    })()}
+                    {/* Social Links */}
+                    <div className="mt-3 relative z-10 pointer-events-auto w-fit">
+                      <SocietySocialLinks
+                        website={society.url}
+                        x={society.x}
+                        discord={society.discord}
+                        telegram={society.telegram}
+                        youtube={society.youtube}
+                        hasOpenPositions={openPositionsBySociety.has(society.name)}
+                        societyName={society.name}
+                      />
+                    </div>
                   </div>
-                </Link>
 
-                {/* Social Links */}
-                <div className="pt-2 border-t border-border mt-2">
-                  <SocietySocialLinks
-                    website={society.url}
-                    x={society.x}
-                    discord={society.discord}
-                    telegram={society.telegram}
-                    youtube={society.youtube}
-                    application={society.application}
-                    hasOpenPositions={openPositionsBySociety.has(society.name)}
-                    societyName={society.name}
-                    applyAlignEnd
-                    slug={societyNameToSlug(society.name)}
-                  />
+                  {(() => {
+                    const { scalability, autonomy, qol, belonging, purpose, economic } = society;
+                    if (
+                      scalability == null ||
+                      autonomy == null ||
+                      qol == null ||
+                      belonging == null ||
+                      purpose == null ||
+                      economic == null
+                    ) {
+                      return null;
+                    }
+                    return (
+                      <div className="hidden sm:block flex-shrink-0 pointer-events-none">
+                        <MiniRadar
+                          scores={[scalability, autonomy, qol, belonging, purpose, economic]}
+                          size={56}
+                        />
+                      </div>
+                    );
+                  })()}
+
+                  {(() => {
+                    const thumb = getSocietyMedia(societyNameToSlug(society.name)).thumb;
+                    if (!thumb) return null;
+                    return (
+                      <div className="hidden sm:block relative flex-shrink-0 w-32 h-24 border-2 border-border overflow-hidden bg-muted pointer-events-none group-hover:opacity-80 transition-opacity">
+                        <Image
+                          src={thumb}
+                          alt={`${society.name} photo`}
+                          fill
+                          sizes="128px"
+                          className="object-cover object-center"
+                        />
+                      </div>
+                    );
+                  })()}
                 </div>
 
                 {/* Events Dropdown */}

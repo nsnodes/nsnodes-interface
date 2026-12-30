@@ -2,6 +2,8 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
+import { getSocietyMedia } from '@/lib/society-media';
 import { ArrowLeft, CalendarDays, ExternalLink, Focus } from 'lucide-react';
 import {
   categories,
@@ -254,6 +256,15 @@ function Detail({ selection, ...p }: Props & { selection: NonNullable<Selection>
 
         {society && (
           <section className={selection.t === 'e' ? 'border-t border-slate-800 pt-4' : ''}>
+            {(() => {
+              const thumb = getSocietyMedia(society.slug).thumb;
+              if (!thumb) return null;
+              return (
+                <div className="relative mb-3 aspect-[16/9] w-full overflow-hidden rounded border border-slate-800 bg-slate-900">
+                  <Image src={thumb} alt={`${society.name} photo`} fill sizes="400px" className="object-cover object-center" />
+                </div>
+              );
+            })()}
             <p className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-500">
               <span className="h-2 w-2 rounded-full" style={{ backgroundColor: colorOf(society.category) }} />
               {society.category}

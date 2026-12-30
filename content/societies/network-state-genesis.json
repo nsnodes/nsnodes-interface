@@ -1,0 +1,101 @@
+{
+  "overview": [
+    {
+      "title": "What is Network State Genesis?",
+      "text": "Network State Genesis is a Passport NFT project that began in 2021, offering digital citizenship of a proposed network state with shared values.",
+      "sources": [
+        "https://genesis.re/",
+        "https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf"
+      ]
+    },
+    {
+      "title": "Who joins Network State Genesis?",
+      "text": "The [2021 founding document](https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf) invites anyone who agrees on two base values, which it calls LIFE and GRAVITY. Its main themes include new forms of governance, blockchain-based agreements and climate adaptation.\n\nThe project describes a digital-first approach: build the community online, and consider land later.",
+      "sources": [
+        "https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf"
+      ]
+    },
+    {
+      "title": "What does Network State Genesis propose?",
+      "text": "The founding document draws on Balaji Srinivasan's network state concept. It proposes voluntary taxation, governance experiments such as citizens' assemblies, and a Planetary Council intended as a successor to the United Nations.\n\nThe authors describe these as broad hypotheses that are not final. They are proposals, not services or institutions that the reviewed sources show in operation.",
+      "sources": [
+        "https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Network State Genesis started in 2021 with a [founding document](https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf) subtitled \"Architecting a New World\". Appendices in that document set out the personal background and principles of Mars Robertson, and the [project code](https://github.com/genesisdotre/network-state-genesis) dates from April 2021.\n\nThe first passport contract was deployed on Ethereum mainnet. In 2024 the team published a V2 update to the founding document and deployed a second contract on Arbitrum.",
+    "milestones": [
+      {
+        "label": "Code Started",
+        "detail": "April 2021 | first commit to the public repository"
+      },
+      {
+        "label": "Mainnet Passport",
+        "detail": "2021 | Passport NFT contract on Ethereum"
+      },
+      {
+        "label": "V2 Update",
+        "detail": "2024 | updated founding document published"
+      },
+      {
+        "label": "Arbitrum Contract",
+        "detail": "May 2024 | V2 passport contract deployed"
+      }
+    ],
+    "sources": [
+      "https://genesis.re/",
+      "https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf",
+      "https://github.com/genesisdotre/network-state-genesis",
+      "https://github.com/genesisdotre/network-state-genesis/commits/master/",
+      "https://etherscan.io/address/0x3ef61d25b2bf303de52efdd5e50698bed8f9eb8d"
+    ]
+  },
+  "location": "Network State Genesis is a digital-first project with no campus, residency site or special economic zone listed on its website.\n\nThe [founding document](https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf) floats ideas for physical land, including a property in Scotland and a suggestion about Kazakhstan. These were 2021 proposals, and the reviewed sources do not show that any site was acquired.",
+  "duration": "No length of stay, cohort calendar or membership term is published. The passport is issued as an NFT, and there is no residential program to attend.",
+  "amenities": [
+    "Digital passport issued as an NFT",
+    "Citizenship of Network State Genesis, as described on the project site",
+    "Membership of the Planetary Council, as described on the project site",
+    "Physical passport planned for the 1st batch (the site says it is digital only for now)"
+  ],
+  "howToEnter": {
+    "text": "There is no published application form or cohort. The [official site](https://genesis.re/) instructs visitors to buy a Passport NFT by sending ETH on Ethereum mainnet, and says each purchase raises the price. The price amount did not load when the page was checked.\n\nThe site also tells visitors that a wallet warning is safe to proceed past. Do not rely on that: read any warning yourself, confirm that the sale is still running and check the contract and network before sending funds. Crypto transfers are generally irreversible.",
+    "linkText": "on the official site",
+    "linkUrl": "https://genesis.re/"
+  },
+  "faqs": [
+    {
+      "question": "What is the Network State Genesis passport?",
+      "answer": "It is an NFT that the project presents as a passport. The [official site](https://genesis.re/) says buyers become citizens of Network State Genesis. The reviewed sources show no government recognition or validity for travel."
+    },
+    {
+      "question": "Is there a physical Network State Genesis passport?",
+      "answer": "Not according to the [official site](https://genesis.re/), which says passports are currently digital only. It mentions a physical passport for the 1st batch but gives no delivery date."
+    },
+    {
+      "question": "How much does a Network State Genesis passport cost?",
+      "answer": "The [official site](https://genesis.re/) has a current price field, but the amount did not load when we checked. It says the price increases with each purchase, so confirm the amount there before buying."
+    },
+    {
+      "question": "Where is Network State Genesis located?",
+      "answer": "It has no physical location. The [founding document](https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf) describes a digital nation first approach, with land as a possible later step."
+    },
+    {
+      "question": "What is the Planetary Council?",
+      "answer": "The founding document describes the Planetary Council as a proposed successor to the United Nations. The Network State Genesis site lists membership as a passport benefit. The separate [Planetary Council site](https://planetarycouncil.org/) did not mention Network State Genesis when checked."
+    },
+    {
+      "question": "How would taxes work in Network State Genesis?",
+      "answer": "The 2021 [founding document](https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf) proposes voluntary contributions, such as 2 hours of time per month to a DAO in exchange for tokens usable for government services. This is a proposal, not an operating tax system."
+    },
+    {
+      "question": "Is the Network State Genesis code public?",
+      "answer": "Yes. The passport smart contracts are published in a [public GitHub repository](https://github.com/genesisdotre/network-state-genesis). The most recent commits seen there date from May 2024."
+    },
+    {
+      "question": "Where can I learn more about Network State Genesis?",
+      "answer": "Start with the [official site](https://genesis.re/) and the [founding document](https://genesis.re/Network-State-Genesis-WHITEPAPER-compressed.pdf). The project's code and contact details are on its [GitHub profile](https://github.com/genesisdotre)."
+    }
+  ]
+}

@@ -34,7 +34,7 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "cyberia": { lat: -8.65, lng: 115.17 }, // Cyberia · Indonesia
   "destiny": { lat: 17.3, lng: -62.72, approximate: true }, // Destiny · Saint Kitts and Nevis
   "dhun": { lat: 26.91, lng: 75.79 }, // Dhun · Jaipur, India
-  "don-t-die": { lat: 34.05, lng: -118.24, approximate: true }, // Don't Die · USA
+  "dont-die": { lat: 34.05, lng: -118.24, approximate: true }, // Don't Die · USA
   "edge-catskills": { lat: 42.1, lng: -74.4, approximate: true }, // Edge Catskills · Catskills, United States
   "el-pantano": { lat: -34.3, lng: -58.6 }, // El Pantano · Paraná Delta, Argentina
   "elenarda": { lat: 39.5, lng: -98, approximate: true }, // Elenarda · USA
@@ -50,7 +50,7 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "free-madeira": { lat: 32.65, lng: -16.91 }, // FREE Madeira · Madeira, Portugal
   "free-republic-of-verdis": { lat: 45.6, lng: 19 }, // Free Republic of Verdis · Croatia / Serbia
   "free-state-project": { lat: 43.21, lng: -71.54 }, // Free State Project · New Hampshire, USA
-  "freeth-m": { lat: 39.4, lng: -8.2, approximate: true }, // Freeth'm · Portugal, Spain
+  "freethm": { lat: 39.4, lng: -8.2, approximate: true }, // Freeth'm · Portugal, Spain
   "freo-neuhaus": { lat: -32.06, lng: 115.75 }, // Freo Neuhaus · Fremantle, Australia
   "frontier-hub": { lat: -27.62, lng: -48.5 }, // Frontier Hub · Florianópolis, Brazil
   "frontier-tower": { lat: 37.78, lng: -122.41 }, // Frontier Tower · San Francisco, USA
@@ -73,12 +73,12 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "monasteryx": { lat: 19.91, lng: 99.83, approximate: true }, // MonasteryX · Northern Thailand
   "montelibero": { lat: 42.1, lng: 19.1, approximate: true }, // Montelibero · Montenegro
   "network-school": { lat: 51.09, lng: 71.41 }, // Network School · Astana, Kazakhstan
-  "netx-state": { lat: -31.4, lng: -64.18, approximate: true }, // Netx State · Argentina
+  "netx-gen": { lat: -31.4, lng: -64.18, approximate: true }, // NetX Gen (was Netx State) · Argentina
   "nomad-nation": { lat: 14.07, lng: -87.2, approximate: true }, // Nomad Nation · Honduras, USA
   "oasa": { lat: 47.37, lng: 8.54, approximate: true }, // OASA · Switzerland
   "open-source-village": { lat: 50.85, lng: 4.35 }, // Open Source Village · Brussels, Belgium
   "our-world": { lat: -6.16, lng: 39.2, approximate: true }, // Our World · Zanzibar, Tanzania
-  "our-world-game": { lat: 51.5, lng: -0.12, approximate: true }, // Our World (game) · UK
+  "oasis-omniverse": { lat: 51.5, lng: -0.12, approximate: true }, // OASIS Omniverse (was Our World Game) · UK
   "palestra": { lat: 13.69, lng: -89.22, approximate: true }, // Palestra · El Salvador
   "panarmenian": { lat: 40.18, lng: 44.51, approximate: true }, // Panarmenian · Armenia
   "plumia": { lat: 31.63, lng: -8, approximate: true }, // Plumia · Morocco
@@ -95,8 +95,8 @@ export const SOCIETY_COORDINATES: Record<string, SocietyCoordinate> = {
   "shanhaiwoo": { lat: 18.81, lng: 98.95 }, // ShanhaiWoo · Chiang Mai, Thailand
   "small-farm-cities": { lat: -13.96, lng: 33.79, approximate: true }, // Small Farm Cities · Malawi
   "sri-lanka-startup-zone": { lat: 6.93, lng: 79.86, approximate: true }, // Sri Lanka Startup Zone · Sri Lanka
-  "bitcoin-district": { lat: 38.9, lng: -77.04 }, // The Bitcoin District · Washington, DC, USA
-  "spacers-guild": { lat: 41, lng: -90, approximate: true }, // The Spacers Guild · USA
+  "the-bitcoin-district": { lat: 38.9, lng: -77.04 }, // The Bitcoin District · Washington, DC, USA
+  "the-spacers-guild": { lat: 41, lng: -90, approximate: true }, // The Spacers Guild · USA
   "venus-project": { lat: 27.07, lng: -81.36 }, // The Venus Project · Venus, Florida, USA
   "toyota-woven-city": { lat: 35.17, lng: 138.91 }, // Toyota Woven City · Susono, Japan
   "traditional-dream-factory": { lat: 38, lng: -8.56 }, // Traditional Dream Factory · Abela, Portugal

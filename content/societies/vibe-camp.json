@@ -1,0 +1,128 @@
+{
+  "overview": [
+    {
+      "title": "What is Vibe Camp?",
+      "text": "Vibe Camp (styled vibecamp) is a four-day gathering for internet communities with attendee-hosted events, held each June at Camp Ramblewood in Maryland.",
+      "sources": [
+        "https://vibe.camp/",
+        "https://manifund.org/projects/vibecamp"
+      ]
+    },
+    {
+      "title": "Who joins Vibe Camp?",
+      "text": "Attendees come mostly from internet-adjacent communities. The organizers name rationalists, post-rationalists and the online scene around them among the [event's roots](https://vibe.camp/history/).\n\nCapacity for the 2027 edition is limited to 800 people. If you don't know anyone yet, the organizers point newcomers to the [community Discord](https://discord.gg/uRFTfbFt8U).",
+      "sources": [
+        "https://vibe.camp/faq/",
+        "https://vibe.camp/history/"
+      ]
+    },
+    {
+      "title": "What happens at Vibe Camp",
+      "text": "Much of the program is made by the people who attend. Anyone with an account can [list an event](https://vibe.camp/posts/hosting-events-at-vibecamp/). The organizers also plan rolling, first-come grants for attendee projects, with 2027 details still to come.\n\nThe venue has a theater, a gym with a stage, a dance pavilion, an attendee-run teahouse and an amphitheater used for opening and closing ceremonies.",
+      "sources": [
+        "https://vibe.camp/posts/hosting-events-at-vibecamp/",
+        "https://vibe.camp/posts/explainer-vibecamp-venue-cabins-event-spaces/",
+        "https://vibe.camp/faq/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Vibe Camp began as an idea on Twitter. In July 2021, organizer Brooke Bowman [posted about holding a festival](https://vibe.camp/history/) for their online scene, and the name was chosen through a poll that August.\n\nPeople who replied or sent messages formed the first team, which met weekly and found a venue by the end of 2021. The first Vibecamp ran in March 2022 at a children's summer camp outside Austin, Texas.\n\nThe event has since been held in Maryland each June. The organizers have also run Vibeclipse, a gathering for a total solar eclipse.",
+    "milestones": [
+      {
+        "label": "July 2021",
+        "detail": "Brooke Bowman posted the call for a festival on Twitter"
+      },
+      {
+        "label": "March 2022",
+        "detail": "First Vibecamp, at a summer camp outside Austin, Texas"
+      },
+      {
+        "label": "2022-2026",
+        "detail": "Six events covered by the organizers' attendee surveys"
+      },
+      {
+        "label": "June 2026",
+        "detail": "Vibecamp 5 was held"
+      },
+      {
+        "label": "June 17-20, 2027",
+        "detail": "Vibecamp 6 scheduled at Camp Ramblewood, Maryland"
+      }
+    ],
+    "sources": [
+      "https://vibe.camp/history/",
+      "https://vibe.camp/",
+      "https://stats.vibe.camp/",
+      "https://manifund.org/projects/vibecamp",
+      "https://www.thenewatlantis.com/publications/the-garden-at-the-end-of-the-world"
+    ]
+  },
+  "location": "Vibe Camp takes place at Camp Ramblewood, 2564 Silver Rd, Darlington, Maryland 21034. The site is a former children's summer camp of about 200 acres, mostly forest, with the buildings clustered in one area.\n\nThe [venue guide](https://vibe.camp/posts/explainer-vibecamp-venue-cabins-event-spaces/) covers cabins, event spaces, the pool and camping areas. Parking is free, and shuttles from Philadelphia airport (PHL) can be booked for Thursday and Sunday.",
+  "duration": "Vibecamp 6 runs June 17-20, 2027. Check-in opens at noon on Thursday, and everyone must be off-site by noon on Sunday.\n\nIt is a once-a-year gathering running Thursday to Sunday, not a long-term residency.",
+  "pricing": "The [ticket FAQ](https://vibe.camp/faq/) lists two adult tiers, Camping and Cabin. After June 1, 2027, Camping is $600 and Cabin is $840. Lower rates apply before then, so check the FAQ for the current figure.\n\nBoth tiers include entry and six meals. A Camping ticket lets you sleep in a tent, car or on the grass, and a Cabin ticket guarantees a cabin bed. Bedding is not included.\n\nChildren aged 2 and under attend free. A limited number of discounted Basic tickets will be offered to low-income attendees by application, with details still to come.",
+  "amenities": [
+    "Six meals: Thursday dinner, Friday and Saturday brunch and dinner, and Sunday brunch",
+    "A campsite of your choosing, or a cabin bed with the Cabin ticket",
+    "Swimming pool, open 24/7 for adults",
+    "Showers (bring your own towel and toiletries)",
+    "Event spaces including a theater, gym, pavilion and amphitheater",
+    "Paid medics stationed outside the Teahouse every night",
+    "Free parking"
+  ],
+  "howToEnter": {
+    "text": "Tickets are sold through the [Vibecamp portal](https://my.vibe.camp/), where you create an account with your email address. Gift tickets are available.\n\nSales close on June 13, 2027 at 11:59 PM EST, or earlier if the event sells out.",
+    "linkText": "get tickets",
+    "linkUrl": "https://my.vibe.camp/"
+  },
+  "faqs": [
+    {
+      "question": "When is the next Vibe Camp?",
+      "answer": "Vibecamp 6 is scheduled for June 17-20, 2027, at Camp Ramblewood in Darlington, Maryland. See the [official FAQ](https://vibe.camp/faq/) for arrival and departure times."
+    },
+    {
+      "question": "How do I get tickets to Vibe Camp?",
+      "answer": "Create an account with your email at [my.vibe.camp](https://my.vibe.camp/) and buy a ticket there. Sales close on June 13, 2027, or sooner if the event sells out."
+    },
+    {
+      "question": "Can I get a refund on a Vibe Camp ticket?",
+      "answer": "You can get 90% back if you request it before 11:59 PM EST on June 1, 2027. No refunds are given after that. Requests go by email to support, as described in the [FAQ](https://vibe.camp/faq/)."
+    },
+    {
+      "question": "Where do I sleep at Vibe Camp?",
+      "answer": "You can camp in a tent, car or RV (without hookups), or buy a Cabin ticket for a bed. Cabins have bare extra-long twin mattresses, so bring sheets and blankets. The [cabin guide](https://vibe.camp/posts/explainer-cabins/) explains the setup."
+    },
+    {
+      "question": "What if I don't know anyone at Vibe Camp?",
+      "answer": "The organizers point newcomers to Discord, where people connect before the event. You can join through the [community Discord](https://discord.gg/uRFTfbFt8U)."
+    },
+    {
+      "question": "Can I bring children?",
+      "answer": "Yes. Children aged 2 and under attend free. No childcare is provided, and children may only swim with a certified lifeguard on duty. Families have organized a kids' camp among themselves in past years."
+    },
+    {
+      "question": "Can I host my own event or project?",
+      "answer": "Yes. You can create an event through your account. The organizers plan rolling, first-come grants for attendee projects, with 2027 details still to come. The [hosting guide](https://vibe.camp/posts/hosting-events-at-vibecamp/) sets out the steps and safety guidelines."
+    },
+    {
+      "question": "Who organizes Vibe Camp?",
+      "answer": "The [team page](https://vibe.camp/team/) lists Brooke (CEO), Lithros (Finance & Legal), Regan (Safety Council Lead), Brendan (Operations Lead), universe (Communications Lead), Talia (Tech Lead), Christian (head of A/V) and Mattias (spiritual advisor). The founding advisors are Buddhi, Colby, Orb and grin."
+    },
+    {
+      "question": "Is Vibe Camp accessible by wheelchair?",
+      "answer": "Access is limited. The FAQ says only one cabin is built for wheelchair access, so check the [FAQ](https://vibe.camp/faq/) and contact the organizers before buying."
+    },
+    {
+      "question": "Is there internet at Vibe Camp?",
+      "answer": "Connectivity is weak. Wifi costs $9 for 1 GB with patchy coverage, and the organizers rate cell data 3 out of 10."
+    },
+    {
+      "question": "What are the main rules at Vibe Camp?",
+      "answer": "Attending without a ticket and bringing firearms are prohibited, and only licensed service dogs are allowed. Nudity is not allowed in public areas, except at the pool from 12 AM to 4 AM. Read the full [policies](https://vibe.camp/policies/)."
+    },
+    {
+      "question": "What do past attendees think of Vibe Camp?",
+      "answer": "The organizers report an average overall rating of 4.52 out of 5 from 669 survey responses, with 86% saying they would recommend it. Survey results are published at [stats.vibe.camp](https://stats.vibe.camp/)."
+    }
+  ]
+}

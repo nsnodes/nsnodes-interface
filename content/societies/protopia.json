@@ -1,0 +1,129 @@
+{
+  "overview": [
+    {
+      "title": "What is Protopia?",
+      "text": "Protopia is a regenerative farm and co-living community near La Cabanga, Costa Rica, where guests, digital nomads and volunteers live and work together.",
+      "sources": [
+        "https://www.protopia.community/",
+        "https://www.protopia.community/stay-with-us"
+      ]
+    },
+    {
+      "title": "Who joins Protopia?",
+      "text": "The community is aimed at nomads, artists, entrepreneurs and activists. Protopia says around 30 people are working from the site at any time.\n\nThere are several ways to take part: a short guest visit, a [digital nomad stay](https://www.protopia.community/digital-nomad) of 1 to 12 months, a [volunteer work exchange](https://www.protopia.community/volunteer) or a [six-month apprenticeship](https://www.protopia.community/apprentice-program).",
+      "sources": [
+        "https://www.protopia.community/",
+        "https://www.protopia.community/aboutus",
+        "https://www.protopia.community/stay-with-us"
+      ]
+    },
+    {
+      "title": "Daily life at Protopia",
+      "text": "The week has a shared rhythm: daily practice, a daily sync-up, a weekly logistics meeting and a weekly community circle. Meals are shared, and there are yoga and movement sessions, bonfires, coworking jams, workshops and local trips.\n\nThe [farm](https://www.protopia.community/farm) includes agroforestry, greenhouses, a chicken coop, bio-ferments and cacao production.",
+      "sources": [
+        "https://www.protopia.community/",
+        "https://www.protopia.community/digital-nomad",
+        "https://www.protopia.community/farm"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Protopia began with Alban and Ken, who searched for two years across three continents before finding a piece of jungle in Costa Rica. They bought a 14 hectare property in the mountains of La Cabanga in 2018.\n\nBuilding started in 2019 and they moved in during 2020, three months before Covid arrived. Construction continued in 2021, including doors and windows made on site. Retreats and a collaboration with Cohere Network followed in 2022 and 2023.\n\nIn 2024 and 2025 Alban, Ken and Diego went to Kosovo while others stewarded the land. According to the [community's own timeline](https://www.protopia.community/aboutus), Alban, Vita and Diego returned in 2026, with new work on private accommodation, social media built on ActivityPub, and chocolate and reforestation.",
+    "milestones": [
+      {
+        "label": "Land purchased",
+        "detail": "2018 | 14 hectares in La Cabanga"
+      },
+      {
+        "label": "Building begins",
+        "detail": "2019"
+      },
+      {
+        "label": "Move-in",
+        "detail": "2020"
+      },
+      {
+        "label": "Retreats",
+        "detail": "2022-23 | including a Cohere Network collaboration"
+      },
+      {
+        "label": "New projects",
+        "detail": "2026 | private accommodation, ActivityPub social media, chocolate and reforestation"
+      }
+    ],
+    "sources": [
+      "https://www.protopia.community/aboutus"
+    ]
+  },
+  "location": "Protopia is a 14 hectare property in Alajuela Province, Costa Rica, about 3 km from the village of La Cabanga and about 15 km northeast of Nuevo Arenal. The site sits at roughly 500 m elevation, with temperatures of about 18-30°C and distinct wet and dry seasons.\n\nThe property lies between two rivers, with primary forest, natural springs and a waterfall nearby. The community describes the land as 60% primary forest and 38% reforested.\n\nBy private car it is about 2 hours from Liberia airport (LIR) and 3.5 hours from San José airport (SJO). The road to La Cabanga is paved, and the last stretch to the farm is gravel and concrete strips. A 4x4 is helpful but not required. [Travel directions](https://www.protopia.community/stay-with-us) cover car, bus and taxi.",
+  "duration": "Stays range from one week to a year. Guest visits run year-round with a one-week minimum. Digital nomad stays run 1 to 12 months, and volunteers commit to at least 1 month.\n\nThe apprenticeship lasts six months. Themed events have their own dates, such as the [Artist Residency](https://www.protopia.community/event-details/artist-residency-2027) from January 6 to February 3, 2027, with stays of 1 to 4 weeks.\n\nThe homepage mentions a two-week minimum, so confirm the minimum for your dates when booking.",
+  "pricing": "Guest visits, per night, plus 13% tax: private cabin $100 ($130 for two), private room $70 ($90 for two), shared room $50. The [booking portal](https://portal.protopia.community/book?via=website) also lists campsites at $30 per person per night.\n\nDigital nomad stays, per month, plus 13% tax: shared room $1,200, private room $1,700, private cabin $2,500, room for two $2,300, couple's cabin $3,200. There are discounts for stays of 3 months or more.\n\nThe apprenticeship is $500 per month including food, accommodation and mentorship, with scholarships available. Volunteers pay $20 a day and work 20 hours a week in exchange for accommodation and meals.\n\nGuest room and nomad rates include three meals a day.",
+  "amenities": [
+    "Three meals a day, farm-first and buffet style, with dietary needs accommodated",
+    "Starlink internet with off-grid solar power",
+    "Coworking space in the Honey House, which also holds the kitchen, dining and living areas",
+    "Play House, a 150 m2 open-air platform for yoga, boxing, dance and training",
+    "Fire circle seating more than 40 people",
+    "Private cabins, private rooms and dorms",
+    "Morning movement and evening community programming",
+    "Access to 14 hectares of jungle, rivers and farmland",
+    "Weekly laundry service, charged by weight"
+  ],
+  "discount": {
+    "text": "Guests and digital nomads who contribute 5 hours a week to the community get 10% off their stay.",
+    "linkText": "See stay options",
+    "linkUrl": "https://www.protopia.community/digital-nomad"
+  },
+  "longtermer": "Protopia's long-stay option is the digital nomad tier, which runs from 1 to 12 months. Many guests stay 3, 6 or 12 months, and stays of 3 months or more are discounted.\n\nFor stays over 90 days, the community points to Costa Rica's Digital Nomad Visa. It asks for proof of remote income of about $3,000 a month, insurance and a passport, and the team says it will help with the process.",
+  "howToEnter": {
+    "text": "Guests and digital nomads choose a room, dates and details through the [booking portal](https://portal.protopia.community/book?via=website). Volunteers use the same portal, and the program prioritizes skills such as tropical farming, cooking, natural building, content creation and regenerative arts.\n\nApprentices apply through the [apprenticeship page](https://www.protopia.community/apprentice-program), in cohorts of 3 to 5 people.\n\nFacilitators who want to run a retreat can send an inquiry on the [host an event page](https://www.protopia.community/host-a-event). Protopia says it replies within 48 hours and then arranges a 30-minute call.",
+    "linkText": "book or apply here",
+    "linkUrl": "https://portal.protopia.community/book?via=website"
+  },
+  "faqs": [
+    {
+      "question": "What is Protopia in Costa Rica?",
+      "answer": "Protopia is a jungle-based regenerative farm and co-living community near La Cabanga in Alajuela Province. People staying there combine their own work with shared meals, community life and caring for the land."
+    },
+    {
+      "question": "How much does it cost to stay at Protopia?",
+      "answer": "Guest stays run from $50 a night for a shared room to $100 a night for a private cabin, with campsites at $30 per person. Digital nomad stays run from $1,200 to $3,200 a month. Both are subject to 13% tax. See the [guest rates](https://www.protopia.community/guestvisit) and [monthly rates](https://www.protopia.community/digital-nomad)."
+    },
+    {
+      "question": "Can I volunteer at Protopia?",
+      "answer": "Yes. The [volunteer program](https://www.protopia.community/volunteer) asks for 20 hours a week (4 hours a day, weekends off) and $20 a day, with a one-month minimum. Accommodation and three meals are included."
+    },
+    {
+      "question": "Does Protopia have an apprenticeship?",
+      "answer": "Yes. The [apprenticeship](https://www.protopia.community/apprentice-program) is a six-month program at $500 a month with scholarships available. Tracks include permaculture, natural building, creative cooking, hospitality and resource management."
+    },
+    {
+      "question": "How good is the internet at Protopia?",
+      "answer": "Protopia uses Starlink on off-grid solar power. It advertises 100 Mbps, while its travel FAQ states a minimum download speed of 50 Mbps. Battery and mobile data backup are also listed."
+    },
+    {
+      "question": "What is the food like?",
+      "answer": "Three meals a day are included in guest and nomad stays. Vegetarian, vegan and meat options are offered, so mention your preferences when you apply."
+    },
+    {
+      "question": "How do I get to Protopia?",
+      "answer": "It is about 2 hours from Liberia airport and 3.5 hours from San José airport by private car. Buses also run via Quesada and San Rafael de Guatuso, followed by a taxi. Full [directions are here](https://www.protopia.community/stay-with-us)."
+    },
+    {
+      "question": "Can I bring a pet?",
+      "answer": "Friendly pets are considered case by case, so contact the team before booking. Animals are not allowed in rooms or some other areas, and there are dogs and cats living on site."
+    },
+    {
+      "question": "Where does the water come from?",
+      "answer": "Drinking water comes from a natural spring and is filtered. Water for cabins, showers and toilets comes from the river."
+    },
+    {
+      "question": "Is there an upcoming event at Protopia?",
+      "answer": "The [Artist Residency](https://www.protopia.community/event-details/artist-residency-2027), hosted by Soul Circus, runs January 6 to February 3, 2027. Four-week rates are $1,200 (shared room), $1,700 (private room) and $2,500 (private cabin) before 13% tax. Apply through the event page; a $500 deposit secures a spot."
+    },
+    {
+      "question": "Who is behind Protopia?",
+      "answer": "The [about page](https://www.protopia.community/aboutus) tells the story of Alban and Ken finding the land. It currently lists Alban Geci (community member), Xenia (problem solver), Lynne and River (the vibe) and Marcos (everything fixer)."
+    }
+  ]
+}

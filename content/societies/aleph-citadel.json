@@ -1,0 +1,98 @@
+{
+  "overview": [
+    {
+      "title": "What is Aleph Citadel?",
+      "text": "Aleph Citadel is an Argentine Bitcoin citadel project. Its official website currently presents an urban bed and breakfast that guests can book.",
+      "sources": [
+        "https://alephcitadel.com/"
+      ]
+    },
+    {
+      "title": "The Aleph Citadel Urban Edition",
+      "text": "The Urban Edition Bed & Breakfast is described as a physical space in the city meant to foster freedom and grow Bitcoin culture. The project calls it part of building Argentina's first Bitcoin Citadel.\n\nThe site also lists urban experiences as a service. It says that booking a stay supports the wider project.",
+      "sources": [
+        "https://alephcitadel.com/"
+      ]
+    },
+    {
+      "title": "Who is Aleph Citadel for?",
+      "text": "The project is aimed at Bitcoiners. Press coverage from 2022 and 2024 describes plans for a self-sufficient, privately operated community in Argentina for people who want to live around Bitcoin.\n\nThose plans describe a future settlement. No current resident count or completed citadel is confirmed by the sources used for this page.",
+      "sources": [
+        "https://shows.acast.com/somosbitcoin/episodes/aleph-citadel",
+        "https://cryptoast.fr/decouverte-aleph-citadel-havre-ideal-pour-bitcoiners-libertariens/"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Aleph Citadel appears in public coverage from August 2022, when it was presented as a [plan for a privately operated city](https://alertacripto.com/blockchain-argentina/conoce-el-proyecto-de-una-ciudadela-de-la-patagonia-argentina-pensada-en-bitcoiners/) in Argentine Patagonia. The reported target was about 730 km² with room for up to 30,000 people. The land had not been bought at that time.\n\nThe project is associated with Camilo Jorajuría de León, an Argentine lawyer and Bitcoiner. A [July 2024 Cryptoast report](https://cryptoast.fr/decouverte-aleph-citadel-havre-ideal-pour-bitcoiners-libertariens/) described a tourism pilot in Bavio that had hosted four groups.\n\nThe same report said the next step was to secure 80 to 200 hectares about two hours from Buenos Aires for a smaller site. The sources used here do not confirm that this land was acquired.",
+    "milestones": [
+      {
+        "label": "August 2022",
+        "detail": "Public coverage of a planned Bitcoin citadel in Patagonia"
+      },
+      {
+        "label": "Tourism Pilot",
+        "detail": "Aleph Tourism, Bavio Edition: four groups hosted, as reported in July 2024"
+      },
+      {
+        "label": "Next Step (2024 plan)",
+        "detail": "Secure 80 to 200 hectares for a small community site"
+      },
+      {
+        "label": "Long-Term Goal",
+        "detail": "About 730 km² for up to 30,000 people (planned, not built)"
+      }
+    ],
+    "sources": [
+      "https://alertacripto.com/blockchain-argentina/conoce-el-proyecto-de-una-ciudadela-de-la-patagonia-argentina-pensada-en-bitcoiners/",
+      "https://cryptoast.fr/decouverte-aleph-citadel-havre-ideal-pour-bitcoiners-libertariens/",
+      "https://www.criptonoticias.com/comunidad/bitcoin-naturaleza-vida-campestre-fusionaran-ciudad-patagonia-argentina/"
+    ]
+  },
+  "location": "Aleph Citadel is based in Argentina. Its official website describes the Urban Edition Bed & Breakfast as being in a city, but does not publish the city or street address. Ask for the location when you [inquire about a stay](https://alephcitadel.com/).\n\nThe larger rural citadel is a separate, planned stage. Coverage from 2022 placed it in Patagonia, while a 2024 report also described a plan for a smaller site about two hours from Buenos Aires.",
+  "duration": "No minimum stay, maximum stay or program calendar is published for the Urban Edition. Stay dates are arranged by contacting the project.",
+  "amenities": [
+    "Bed and breakfast accommodation",
+    "Urban experiences (details not published)",
+    "Direct booking and inquiries by Telegram, Signal, WhatsApp or email"
+  ],
+  "howToEnter": {
+    "text": "No formal application, cohort or membership tier is published. To visit, contact the project through the [official website](https://alephcitadel.com/) to ask about availability, location and price, then book a stay.",
+    "linkText": "book a stay",
+    "linkUrl": "https://alephcitadel.com/"
+  },
+  "faqs": [
+    {
+      "question": "What is Aleph Citadel?",
+      "answer": "Aleph Citadel is a Bitcoin citadel project in Argentina. Its official website currently presents an Urban Edition Bed & Breakfast as part of building that citadel."
+    },
+    {
+      "question": "Has the Aleph Citadel rural community been built?",
+      "answer": "The sources used for this page do not confirm a built rural citadel or full-time residents. The large Patagonia settlement described in 2022 and 2024 coverage was a plan."
+    },
+    {
+      "question": "Where is the Aleph Citadel bed and breakfast?",
+      "answer": "It is described as being in a city in Argentina, but the official website does not name the city or give an address. You can [ask the project directly](https://alephcitadel.com/)."
+    },
+    {
+      "question": "How do I book a stay?",
+      "answer": "Use the contact options on the [official website](https://alephcitadel.com/), which include Telegram, Signal, WhatsApp and email."
+    },
+    {
+      "question": "How much does it cost to stay at Aleph Citadel?",
+      "answer": "The official website does not publish prices. Ask for a current quote when you [contact the project](https://alephcitadel.com/)."
+    },
+    {
+      "question": "Who is behind the project?",
+      "answer": "Press coverage identifies Camilo Jorajuría de León, an Argentine lawyer and Bitcoiner, as the person leading it. A [2024 Cryptoast report](https://cryptoast.fr/decouverte-aleph-citadel-havre-ideal-pour-bitcoiners-libertariens/) calls Jorajuría the founder and administrator."
+    },
+    {
+      "question": "What was the Aleph Tourism pilot?",
+      "answer": "It was a tourism trial called the Bavio Edition, meant to let visitors experience the planned rural way of life. A [2024 report](https://cryptoast.fr/decouverte-aleph-citadel-havre-ideal-pour-bitcoiners-libertariens/) said it had hosted four groups."
+    },
+    {
+      "question": "Is Aleph Citadel the same as the Aleph pop-up city in Buenos Aires?",
+      "answer": "No. [Aleph, Ciudad de Crecimiento](https://crecimiento.build/blog/aleph-ciudad-de-crecimiento-august-2024) was a separate month-long pop-up city held in Buenos Aires in August 2024."
+    }
+  ]
+}

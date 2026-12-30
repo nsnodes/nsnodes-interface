@@ -1,3 +1,4 @@
+import { getSocietyMedia } from '@/lib/society-media';
 import { getSocieties } from '@/lib/actions/societies';
 import { findSocietyBySlug, societyNameToSlug } from '@/lib/utils/slug';
 import SocietyDetailClient from '@/components/society-detail-client';
@@ -141,6 +142,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     'network-school': 'Network School — Balajis ns.com Network State | nsnodes.com',
   };
 
+  // Link previews: the cover photo when there is one, else the icon, else the site image
+  const cover = getSocietyMedia(societyNameToSlug(society.name)).cover;
+  const shareImage = cover
+    ? { url: `https://nsnodes.com${cover}`, alt: `${society.name} cover image` }
+    : { url: society.icon || '/featured-image.png', width: 400, height: 400, alt: society.name };
+
   const title = TITLE_OVERRIDES[slug] ?? `${society.name} — ${society.category || 'Network Society'} | nsnodes.com`;
 
   return {
@@ -154,14 +161,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description,
       url: pageUrl,
       siteName: 'NSNodes',
-      images: [
-        {
-          url: society.icon || '/featured-image.png',
-          width: 400,
-          height: 400,
-          alt: society.name,
-        },
-      ],
+      images: [shareImage],
       locale: 'en_US',
       type: 'article',
     },
@@ -169,7 +169,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       card: 'summary_large_image',
       title,
       description,
-      images: [society.icon || '/featured-image.png'],
+      images: [shareImage.url],
     },
   };
 }

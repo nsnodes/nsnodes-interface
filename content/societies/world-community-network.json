@@ -1,0 +1,106 @@
+{
+  "overview": [
+    {
+      "title": "What is World Community Network?",
+      "text": "World Community Network is an online community and social platform, currently in beta, that aims to later extend its work into the physical world.",
+      "sources": [
+        "https://worldcommunitynetwork.org/",
+        "https://worldcommunitynetwork.org/the-plan.php",
+        "https://worldcommunitynetwork.org/values.php"
+      ]
+    },
+    {
+      "title": "What is World Community Network planning to build?",
+      "text": "[The Plan](https://worldcommunitynetwork.org/the-plan.php) sets out five phases: a social platform, video production, community-building programs, a digital currency and financial system, and Universal Basic Income.\n\nThe social platform is in beta testing. The later phases are roadmap goals, not services that members can rely on today.",
+      "sources": [
+        "https://worldcommunitynetwork.org/the-plan.php",
+        "https://worldcommunitynetwork.org/"
+      ]
+    },
+    {
+      "title": "Who runs World Community Network?",
+      "text": "Brent N. Hunter is Chairman, CEO and CIO, and Dea Shandera-Hunter is President of Entertainment, Marketing, and Communications. The organization describes an 80-person team that spans six continents and communicates in 57 languages.\n\nThe [team page](https://worldcommunitynetwork.org/team.php) lists strategic advisors, including Dr. Elisabet Sahtouris, Dr. Ashok Gangadean and Dr. Kurt Johnson, along with media, technology and translation staff.",
+      "sources": [
+        "https://worldcommunitynetwork.org/team.php"
+      ]
+    }
+  ],
+  "history": {
+    "text": "World Community Network is led by Brent N. Hunter, whose [team biography](https://worldcommunitynetwork.org/team-member.php?id=1) says he founded an earlier online community, The Park, in 1994. The same biography describes The Park as the first intentionally global online community.\n\n[The Plan](https://worldcommunitynetwork.org/the-plan.php) starts with a global community online and intends to extend it into the physical world. The organization's investor page identifies it as World Community Network, Inc., a Delaware C Corporation.\n\nThe website does not publish a founding date for the network.",
+    "milestones": [
+      {
+        "label": "Earlier project (1994)",
+        "detail": "Brent N. Hunter founded The Park, an online community that preceded World Community Network"
+      },
+      {
+        "label": "Beta platform",
+        "detail": "First version of the social platform opened for beta testing"
+      },
+      {
+        "label": "June 2026",
+        "detail": "Hunter named World Community Network as a distribution channel for The Daily Bridge articles"
+      }
+    ],
+    "sources": [
+      "https://worldcommunitynetwork.org/team-member.php?id=1",
+      "https://worldcommunitynetwork.org/the-plan.php",
+      "https://worldcommunitynetwork.org/investor-information.php",
+      "https://dev.worldcommunitynetwork.org/",
+      "https://brentnhunter.substack.com/p/a-new-chapter-the-daily-uplift-becomes"
+    ]
+  },
+  "location": "World Community Network is an online network, with its contact address listed as Los Angeles, California.\n\nThe organization describes a team spread across six continents. It has not published a campus, residence or meeting site.\n\nExtending the community into the physical world is a [stated goal](https://worldcommunitynetwork.org/values.php), with no location or date announced.",
+  "duration": "World Community Network is not a residency or fixed-term program. No cohort length, minimum stay or membership term is published, and participation currently centers on an online beta account.",
+  "amenities": [
+    "Communities, public or private (beta)",
+    "Status updates (beta)",
+    "Discussions (beta)",
+    "Member messaging (beta)",
+    "Member search (beta)",
+    "Videos and streams (beta)",
+    "Event creation for online and in-person events (beta)"
+  ],
+  "howToEnter": {
+    "text": "The official website links to a [beta sign-up form](https://dev.worldcommunitynetwork.org/signup.php?ref=brent-n-hunter) with separate options for individuals and organizations.\n\nIndividuals are asked for details including name, gender, email, city, primary language, birth month and day, and a profile photo. The form is hosted on a development subdomain, so features and requirements may change.",
+    "linkText": "join the beta",
+    "linkUrl": "https://dev.worldcommunitynetwork.org/signup.php?ref=brent-n-hunter"
+  },
+  "faqs": [
+    {
+      "question": "What is World Community Network?",
+      "answer": "World Community Network is an online community and social platform in beta, with a longer-term plan to extend into the physical world. The roadmap is described in [The Plan](https://worldcommunitynetwork.org/the-plan.php)."
+    },
+    {
+      "question": "How do I join World Community Network?",
+      "answer": "You can register through the [beta sign-up form](https://dev.worldcommunitynetwork.org/signup.php?ref=brent-n-hunter). It offers separate registration for individuals and organizations."
+    },
+    {
+      "question": "How much does World Community Network cost?",
+      "answer": "World Community Network does not publish a membership fee, and the beta sign-up form has no payment field. A feedback menu on the beta site mentions a VIP upgrade, but no price is listed."
+    },
+    {
+      "question": "Is the platform fully launched?",
+      "answer": "No. The [official website](https://worldcommunitynetwork.org/) describes the social platform as being in beta testing."
+    },
+    {
+      "question": "Does World Community Network have a physical location?",
+      "answer": "World Community Network lists Los Angeles, California as its contact address, but it has not published a campus or residence for members. Building a physical community is a future goal."
+    },
+    {
+      "question": "Is there a World Community Network app?",
+      "answer": "The [official website](https://worldcommunitynetwork.org/) says the first version of an iOS app is finished. The pages reviewed do not link to an app store listing."
+    },
+    {
+      "question": "Can members earn money on the platform?",
+      "answer": "[The Plan](https://worldcommunitynetwork.org/the-plan.php) says members are rewarded for activity and that revenue is shared with active members. It does not publish rates or eligibility rules, so treat this as a stated intention rather than expected income."
+    },
+    {
+      "question": "Does World Community Network offer Universal Basic Income?",
+      "answer": "Universal Basic Income is not a current benefit. It is the fifth phase of the roadmap, where it is described as compensation in exchange for community service."
+    },
+    {
+      "question": "Can organizations partner with the network?",
+      "answer": "Yes. The [partner program](https://worldcommunitynetwork.org/partners.php) covers mutual promotion, collaboration on projects and resource sharing, and asks interested organizations to get in touch by email."
+    }
+  ]
+}

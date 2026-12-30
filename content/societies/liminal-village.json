@@ -1,0 +1,121 @@
+{
+  "overview": [
+    {
+      "title": "What is Liminal Village?",
+      "text": "Liminal Village is an intentional community and eco-tech hub in Ascoli Piceno, Italy, where temporary communities live and build together by lunar cycle.",
+      "sources": [
+        "https://liminalvillage.com/llms.txt",
+        "https://liminalvillage.com/dna"
+      ]
+    },
+    {
+      "title": "Who joins Liminal Village?",
+      "text": "People who want to live in community for a while and work on regeneration, open-source technology and new ways of organising. A [2025 article in Communities magazine](https://liminalvillage.com/media/code-care-and-regeneration-communities-209.pdf) notes that many arrive for the tech and regenerative work and have limited experience of community living.\n\nThere are ways to take part as a member, volunteer, sponsor or short-stay visitor. Taking part in a lunation is reserved for members and supporters.",
+      "sources": [
+        "https://liminalvillage.com/media/code-care-and-regeneration-communities-209.pdf",
+        "https://liminalvillage.com/dna",
+        "https://liminalvillage.com/llms.txt"
+      ]
+    },
+    {
+      "title": "How daily life works",
+      "text": "Time is organised in lunations, the cycle from one new moon to the next. The [community rhythms](https://docs.liminalvillage.com/protocols/community) include a daily morning circle, shared meals and work sessions, with a members' gathering at each full moon.\n\nWork is shared across circles that cover areas such as food, sustainability, space and logistics, wellness, and technology and finance.",
+      "sources": [
+        "https://docs.liminalvillage.com/protocols/community",
+        "https://docs.liminalvillage.com/onboarding/financial-contribution",
+        "https://liminalvillage.com/dna"
+      ]
+    }
+  ],
+  "history": {
+    "text": "Liminal Village was co-founded by Roberto Valenti and Laura van Wijngaarden. While living in Amsterdam they pictured a place where personal growth, technology and nature could meet, and in 2018 they [moved to a property in Valenti's home province of Ascoli Piceno](https://liminalvillage.com/media/code-care-and-regeneration-communities-209.pdf).\n\nThe project grew as a regenerative tech hub, with a changing group of guests testing social and digital tools in daily life. By 2022 the founders had also [helped start a Waldorf kindergarten](https://liminalvillage.com/media/how-we-contribute-permaculture-economics-pcd126.pdf) with other local families, a few kilometres from the village.\n\nIn a [2026 essay](https://liminalvillage.com/media/the-weight-of-invisible-regulation-communities-212.pdf#page=3), van Wijngaarden wrote that an intense period in late 2023 showed the need for clearer boundaries, including slower onboarding, clearer expectations and defined ways to handle conflict.",
+    "milestones": [
+      {
+        "label": "2018",
+        "detail": "Founders move to Ascoli Piceno and begin developing the site"
+      },
+      {
+        "label": "2021",
+        "detail": "Hosts a design session for the Co:Do connection platform"
+      },
+      {
+        "label": "2022",
+        "detail": "Waldorf kindergarten with local families described in Permaculture Design"
+      },
+      {
+        "label": "2025",
+        "detail": "Casa Selva introduced as an emerging companion project"
+      }
+    ],
+    "sources": [
+      "https://liminalvillage.com/media/code-care-and-regeneration-communities-209.pdf",
+      "https://liminalvillage.com/media/how-we-contribute-permaculture-economics-pcd126.pdf",
+      "https://liminalvillage.com/media/the-weight-of-invisible-regulation-communities-212.pdf"
+    ]
+  },
+  "location": "Liminal Village is in the Tronto Valley, in the province of Ascoli Piceno in the Marche region of central Italy, about 20 minutes from both the Adriatic Sea and the Sibillini mountains. The [site is a three-hectare property](https://liminalvillage.com/llms.txt) with three houses.\n\nThe [travel guide](https://docs.liminalvillage.com/onboarding/travel-info) lists Spinetoli - Colli as the nearest train station. Ancona and Pescara airports are about an hour away by car, and Rome Fiumicino about 2.5 hours. Shops are about 10 minutes away by car.",
+  "duration": "Stays follow the moon. Guests are encouraged to arrive with the new moon and stay for a lunation, about one month. A shorter [phase stay](https://docs.liminalvillage.com/onboarding/financial-contribution) is typically about a week, and visitors can come for short stays.\n\nThe [lunations page](https://liminalvillage.com/lunations) is the place to check the current cycle. Members and guests are asked to give three days' notice before leaving.",
+  "pricing": "Liminal Village has no fixed room price, and its contribution guide lists no euro amounts. Instead, [costs are shared](https://docs.liminalvillage.com/onboarding/financial-contribution): a lunation contribution for about a month or a phase contribution for about a week, plus a utilities contribution for water and electricity.\n\nThe amount is agreed with the stewards before arrival and slides with each person's means. The guide points to [Open Collective](https://opencollective.com/liminal) for the village's published costs.\n\nA volunteer stay is an exchange where no money is asked, for about half a day of shared work. These places depend on the month's costs already being covered.",
+  "amenities": [
+    "Private and shared rooms, caravans and tents",
+    "Co-working space and indoor and outdoor co-creation spaces",
+    "Internet access across the site",
+    "Pool, plus a biopool that is being transformed",
+    "Permaculture garden and composting",
+    "100% renewable energy",
+    "Open-source FarmBot and water purification system",
+    "Shared kitchen, with an optional cost-shared food commons",
+    "Outdoor presentation facilities"
+  ],
+  "howToEnter": {
+    "text": "Start by [applying to visit](https://liminalvillage.com/apply). Staying requires membership of ReGenerativa APS, a non-profit association. You apply before you arrive, and membership includes the insurance cover Italian law requires.\n\nNon-members can make a short visit as the guest of a member in residence. Before booking travel, agree your dates, arrival point and contribution with the stewards.",
+    "linkText": "Apply to visit",
+    "linkUrl": "https://liminalvillage.com/apply"
+  },
+  "faqs": [
+    {
+      "question": "How do I apply to Liminal Village?",
+      "answer": "Use the [application page](https://liminalvillage.com/apply). Membership of the ReGenerativa APS association is by application before arrival and is not given at the door."
+    },
+    {
+      "question": "How much does it cost to stay at Liminal Village?",
+      "answer": "There is no fixed room price. Guests share the village's running costs, and the amount is agreed with the stewards before arrival according to their means. See the [contribution guide](https://docs.liminalvillage.com/onboarding/financial-contribution)."
+    },
+    {
+      "question": "Can I volunteer instead of paying?",
+      "answer": "The [contribution guide](https://docs.liminalvillage.com/onboarding/financial-contribution) describes a volunteer stay where no money is asked, for about half a day of shared work. Places are limited. The [village DNA page](https://liminalvillage.com/dna) instead describes volunteering as 4 hours a day with a lower contribution, so confirm the terms with the stewards."
+    },
+    {
+      "question": "How much work are members expected to do?",
+      "answer": "The [village DNA page](https://liminalvillage.com/dna) sets out 2 hours a day for members, alongside a lunation or phase contribution. Shared tasks include cooking, cleaning, maintenance, gardening and childcare."
+    },
+    {
+      "question": "How long can I stay?",
+      "answer": "The usual units are a lunation of about a month or a phase of about a week. Short visits are also possible."
+    },
+    {
+      "question": "Do people live at Liminal Village permanently?",
+      "answer": "The village is built around temporary communities, with the cofounding family at its core. A [2025 magazine article](https://liminalvillage.com/media/code-care-and-regeneration-communities-209.pdf) by participants and founders described people regularly coming and going."
+    },
+    {
+      "question": "What accommodation is available?",
+      "answer": "The [accommodation guide](https://docs.liminalvillage.com/onboarding/accommodation-details) lists double and single rooms, a shared room with bunk beds, a tiny house, two caravans and camper space. Stewards allocate spaces, putting need first."
+    },
+    {
+      "question": "Can families stay at Liminal Village?",
+      "answer": "Stewards allocate space by need first, and the [contribution guide](https://docs.liminalvillage.com/onboarding/financial-contribution) names families and elders as examples. Contact them before planning a family stay. Separately, the founders described in 2022 a Waldorf kindergarten a few kilometres away."
+    },
+    {
+      "question": "How do I get to Liminal Village?",
+      "answer": "The nearest train station is Spinetoli - Colli. Ancona and Pescara airports are about an hour away by car. The [travel guide](https://docs.liminalvillage.com/onboarding/travel-info) lists transport options."
+    },
+    {
+      "question": "How is the village governed?",
+      "answer": "The village uses [a soft version of Holacracy](https://docs.liminalvillage.com/onboarding/governance), with work organised into circles that hold tactical meetings. Stewards handle arrivals, space allocation and contributions."
+    },
+    {
+      "question": "Can I support Liminal Village without staying?",
+      "answer": "Yes. You can contribute through the village's [Open Collective page](https://opencollective.com/liminal). A gift does not buy a place to stay, priority or a say in decisions."
+    }
+  ]
+}
